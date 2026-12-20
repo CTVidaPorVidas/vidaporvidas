@@ -26,3 +26,29 @@ Não registrar diagnóstico, substâncias utilizadas, prontuários, histórico m
 
 ## Relação com as unidades
 A unidade confirma serviços, critérios, capacidade, disponibilidade e condições. A central registra quando e por quem a informação foi confirmada. Contratos devem definir responsabilidades, dados compartilhados, remuneração, atendimento e reclamações.
+
+## Segunda jornada comercial — rede de serviços profissionais
+
+O CRM da central de encaminhamento de internação não deve ser usado como pipeline único para a rede profissional. A rede de terapeutas, psicanalistas e psicopedagogos atende dois públicos:
+
+### Pipeline institucional (B2B)
+1. Instituição prospectada.
+2. Necessidade institucional identificada (acolhidos, familiares ou programa específico).
+3. Escopo e modalidade levantados.
+4. Profissionais, credenciais e disponibilidade verificados.
+5. Proposta e orçamento enviados.
+6. Contrato e responsabilidades formalizados.
+7. Agenda/programa implantado.
+8. Execução acompanhada por indicadores administrativos agregados.
+9. Renovação, ajuste ou encerramento.
+
+### Pipeline externo (B2C)
+1. Pessoa ou familiar solicita informações.
+2. Identifica modalidade pretendida (individual, familiar, psicopedagógica ou outra oferta validada).
+3. Recebe informações sobre profissional, qualificação, modalidade, valor e disponibilidade.
+4. Autoriza contato/agendamento.
+5. Contratação e pagamento são formalizados pela estrutura responsável.
+6. Atendimento agendado e confirmação administrativa.
+7. Acompanhamento limitado a agenda, pagamento, suporte e satisfação.
+
+Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhes íntimos no CRM comercial. Dados de saúde e registros profissionais devem permanecer em ambiente adequado, com acesso restrito e finalidade definida. A central não faz avaliação clínica nem escolhe conduta terapêutica.
