@@ -212,3 +212,7 @@ O responsável confirmou que **Thales Wallison e Rodrigo Tumas também são tera
 - Coutinho — atuação terapêutica informada; demais dados profissionais ainda não detalhados nesta fonte.
 
 Não inferir especialidade, abordagem, formação, certificação, registro, habilitação, experiência, modalidade ou disponibilidade. Cada perfil deve ser validado documentalmente. Não apresentar os três como equivalentes nem limitar a rede a eles.
+
+
+## Regra de organização da oferta — prioridade aos serviços (2026-12-20)
+O catálogo, o site, as campanhas, o CRM e as jornadas comerciais devem ser organizados **pelos serviços e pelas necessidades dos públicos**, e não por uma lista fixa ou fechada de nomes de profissionais. Os profissionais são a capacidade de execução associada a cada serviço e devem ser apresentados quando houver compatibilidade e dados individuais validados. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não constituem a lista completa da rede. O responsável informou que a relação completa está distribuída em grupos de WhatsApp e contatos; a consolidação dessa relação ainda é pendente. Não inventar, presumir ou apresentar os três como totalidade da rede. Antes de anunciar disponibilidade, validar qualificação, escopo, agenda e autorização do profissional.
