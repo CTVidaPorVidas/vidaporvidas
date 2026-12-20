@@ -1,32 +1,28 @@
 # Atendimento, captação, CRM e relacionamento
 
-## Objetivo
-Oferecer primeiro atendimento humano, claro, respeitoso e organizado; registrar o mínimo necessário; confirmar informações com a unidade; encaminhar corretamente e acompanhar o resultado administrativo.
+## Papel da central
+O atendimento da Vida por Vida recebe interessados, oferece orientação administrativa inicial, esclarece o papel de intermediadora independente, coleta apenas dados necessários e conecta a pessoa à instituição parceira adequada conforme informações confirmadas.
+
+A central não é a unidade que prestará o acolhimento/tratamento. Deve identificar com transparência qual instituição receberá o encaminhamento e não prometer vaga, admissão, resultado ou condição não confirmada.
 
 ## Fluxo
 1. Contato chega por canal identificado.
-2. Registrar origem, data/hora, responsável e unidade/região de interesse.
-3. Responder com acolhimento, sem pressão.
-4. Identificar apenas informações necessárias para orientação e encaminhamento.
-5. Confirmar com a unidade critérios, disponibilidade e informações atualizadas.
-6. Apresentar opções com transparência e respeitar a decisão da pessoa/família.
-7. Registrar encaminhamento e retorno administrativo.
-8. Encerrar ou acompanhar conforme autorização e finalidade informada.
+2. Informar de forma clara que o atendimento é realizado pela central Vida por Vida.
+3. Registrar origem, data/hora, responsável e região/unidade de interesse.
+4. Acolher sem pressão e identificar a necessidade administrativa mínima.
+5. Confirmar com a unidade serviços, critérios administrativos, disponibilidade e condições atuais.
+6. Explicar opções, relação entre central e unidade e próximos passos.
+7. Compartilhar dados com a unidade somente com base legal, transparência e controles adequados.
+8. Registrar encaminhamento e retorno administrativo.
+9. Encerrar ou acompanhar conforme finalidade e autorização aplicáveis.
 
 ## Limites
-Atendimento comercial não diagnostica, não prescreve, não decide elegibilidade clínica e não promete vaga. Questões clínicas ou de risco devem ser encaminhadas a profissionais e serviços competentes. Nunca pressionar alguém em situação vulnerável.
+Atendimento comercial não diagnostica, não prescreve, não faz triagem clínica autônoma e não decide elegibilidade clínica. Questões clínicas devem ser direcionadas à equipe habilitada. Situações emergenciais devem receber orientação para procurar serviços de emergência competentes.
 
 ## CRM mínimo
-- Identificador interno do contato.
-- Data e canal de origem.
-- Responsável pelo atendimento.
-- Região/unidade de interesse.
-- Status do atendimento.
-- Próxima ação e data.
-- Consentimentos/avisos aplicáveis.
-- Resultado administrativo do encaminhamento.
+ID interno, data/canal de entrada, origem, responsável, região/unidade de interesse, etapa, primeira resposta, próxima ação, status do encaminhamento e motivo administrativo de encerramento.
 
-Evitar registrar diagnóstico, substâncias utilizadas, prontuários, histórico médico ou detalhes íntimos em CRM de marketing. Se uma unidade precisar de dados clínicos, isso ocorre em sistema próprio, sob responsabilidade apropriada e fora da base de marketing.
+Não registrar diagnóstico, substâncias utilizadas, prontuários, histórico médico ou detalhes íntimos no CRM de marketing. Dados de saúde são sensíveis e exigem tratamento específico, base legal, controles e finalidade apropriada.
 
-## Qualidade
-Acompanhar tempo de primeira resposta, contatos respondidos, encaminhamentos concluídos, motivos administrativos de perda e satisfação, sem transformar vulnerabilidade em pressão de venda.
+## Relação com as unidades
+A unidade confirma serviços, critérios, capacidade, disponibilidade e condições. A central registra quando e por quem a informação foi confirmada. Contratos devem definir responsabilidades, dados compartilhados, remuneração, atendimento e reclamações.
