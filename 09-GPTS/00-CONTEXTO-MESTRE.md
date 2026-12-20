@@ -64,3 +64,15 @@ Acolhimento, esperança responsável, dignidade, respeito, clareza, transparênc
 - Separar formalmente a operação da central das funções profissionais desempenhadas nas unidades.
 
 Consulte README.md, documentos de gestão, MODELO-DE-NEGOCIO.md, estratégia, unidades, marketing, tecnologia, atendimento, análise e governança. Use o arquivo especializado da sua função.
+
+
+## 10. Receita secundária e negócios próprios de Thales
+A receita secundária pretendida vem dos serviços profissionais de Thales, que é o principal responsável comercial e executor:
+- **Hands Up Consultoria:** marketing, vendas, atendimento, negócios e empreendedorismo.
+- **Tehkné Solutions:** tecnologia e soluções digitais — https://www.tehknesolutions.com.br/
+- **Simpleway Academy:** educação, design instrucional, geração de conteúdos, livros, consultoria em educação, psicopedagogia dentro dos limites aplicáveis, treinamentos e palestras — https://simplewayacademy.com.br/
+- **Consultoria terapêutica holística e espiritualidade.**
+- **Gestão e consultoria administrativa e de negócios.**
+- **Sistematização de processos operacionais, terapêuticos e gerenciais.**
+
+Rodrigo poderá receber comissão pelas indicações comerciais que resultem em contratação, com percentuais, evento gerador e regras ainda a formalizar. Não confundir esta receita secundária com a receita principal da central, proveniente da captação e encaminhamento de interessados para internação. Cada serviço precisa de escopo, contrato, faturamento e responsabilidades definidos. Consulte `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
