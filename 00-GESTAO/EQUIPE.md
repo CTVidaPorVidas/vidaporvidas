@@ -74,3 +74,7 @@ Este registro confirma a informação de atuação terapêutica relatada, mas n�
 
 ### Organização da frente terapêutica
 Os três nomes acima integram a identificação inicial da capacidade terapêutica informada para o ecossistema. A rede coletiva pode incluir outros terapeutas, psicanalistas e psicopedagogos; portanto, não limitar a rede a esses três nomes. Manter cadastro individual de qualificações, escopo, documentos, agenda, capacidade e condições comerciais.
+
+
+## Atualização transversal — equipe terapêutica (2026-12-20)
+O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam como terapeutas**. Coutinho já havia sido identificado como terapeuta. Assim, os três profissionais identificados nesta etapa são Thales Wallison, Rodrigo Tumas e Coutinho. Esta informação não define especialidade, abordagem, formação, certificação, registro, habilitação, modalidade, disponibilidade ou escopo individual. Esses dados devem ser cadastrados e validados antes de divulgar ou ofertar serviços. A rede pode incluir outros profissionais e não se limita aos três nomes.
