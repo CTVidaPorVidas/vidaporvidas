@@ -2,6 +2,11 @@
 
 # Estratégia e modelo de negócio
 
+## Catálogo comercial
+- [Catálogo comercial — central, rede profissional B2B/B2C e soluções](CATALOGO-COMERCIAL-SERVICOS.md)
+- [Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos](REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md)
+
+
 ## Modelo central
 Vida por Vida é uma central independente de CTs e instituições parceiras. Sua atividade principal é conectar pessoas interessadas em internação com instituições que possam atender, realizando marketing, captação de contatos, primeiro atendimento, informação e encaminhamento comercial responsável.
 
