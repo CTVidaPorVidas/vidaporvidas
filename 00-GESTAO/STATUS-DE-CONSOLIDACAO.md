@@ -55,7 +55,7 @@
 - [ ] Implementar analytics sem transmitir dados pessoais ou sensíveis.
 - [ ] Definir indicadores e linha de base.
 
-### P4 — Rede profissional de atendimentos e consultoria
+### P4 — Rede profissional de atendimentos e consultoria (fase posterior — não executar agora)
 - [ ] Cadastrar a rede de terapeutas, psicanalistas e psicopedagogos, com credenciais, documentos, escopo, região, modalidade e disponibilidade.
 - [ ] Desenhar catálogo B2B para clínicas, com serviços voltados a acolhidos e familiares.
 - [ ] Desenhar catálogo B2C de atendimentos individuais e familiares para público externo, sem vínculo com clínica.
@@ -66,7 +66,7 @@
 - [ ] Validar qualificações, limites técnicos, registros quando aplicáveis, sigilo e proteção de dados.
 - [ ] Organizar catálogo de consultoria por público e problema atendido, com escopo, entregáveis, capacidade, preço e custos.
 
-### P5 — Formalização e GPTs (trilhas paralelas)
+### P5 — Formalização e GPTs (fase posterior / trilhas próprias)
 - [ ] Formalizar relação societária/contratual entre participantes, poderes, responsabilidades e remuneração.
 - [ ] Validar contratos e remuneração da atividade principal.
 - [ ] Sincronizar manualmente os arquivos dos oito GPTs em suas configurações, quando houver acesso.
@@ -129,3 +129,9 @@ O catálogo, o site, as campanhas, o CRM e as jornadas comerciais devem ser orga
 
 ## Regra de organização da oferta — prioridade aos serviços (2026-12-20)
 O catálogo, o site, as campanhas, o CRM e as jornadas comerciais devem ser organizados **pelos serviços e pelas necessidades dos públicos**, e não por uma lista fixa ou fechada de nomes de profissionais. Os profissionais são a capacidade de execução associada a cada serviço e devem ser apresentados quando houver compatibilidade e dados individuais validados. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não constituem a lista completa da rede. O responsável informou que a relação completa está distribuída em grupos de WhatsApp e contatos; a consolidação dessa relação ainda é pendente. Não inventar, presumir ou apresentar os três como totalidade da rede. Antes de anunciar disponibilidade, validar qualificação, escopo, agenda e autorização do profissional.
+
+
+## Decisão de sequência — 20/12/2026
+O responsável definiu que **todas as informações e cadastros de profissionais, sociedade e parcerias serão levantados posteriormente**. Não solicitar nem iniciar agora coleta de nomes completos da rede, documentos, credenciais individuais, dados societários, percentuais, contratos ou confirmação de parcerias. A matriz de serviços permanece como estrutura de referência, mas sua operacionalização com dados de executores e parceiros fica suspensa até nova autorização.
+
+**Prioridade imediata:** continuar o desenvolvimento empresarial sem depender desses cadastros: pesquisa de mercado e concorrência, validação da proposta de valor e dos públicos, desenho da jornada e da experiência, posicionamento, arquitetura da marca/site, hipóteses de aquisição e estrutura financeira preliminar baseada em premissas explicitadas. Qualquer validação institucional ou jurídica que dependa de dados de parceiros deve ser identificada como pendência futura, não presumida.
