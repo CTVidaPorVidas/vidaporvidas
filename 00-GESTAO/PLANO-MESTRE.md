@@ -1,45 +1,67 @@
-# Plano mestre do projeto
+# Plano mestre do projeto — Vida por Vidas
 
-## Direção
-Desenvolver uma operação central e escalável de marketing e relacionamento para unidades participantes, com processos e indicadores compartilhados, preservando a autonomia e identidade de cada estabelecimento.
+**Direção atual:** desenvolver um negócio completo, sustentável, operacional e apresentável. A formalização entre participantes é uma trilha paralela e posterior, não o eixo do desenvolvimento estratégico neste momento.
+
+## Objetivo empresarial
+Construir uma central independente de relacionamento, informação e conexão entre pessoas que procuram apoio para tratamento relacionado à dependência química e instituições parceiras verificadas. A central atua na presença digital, geração de contatos, atendimento inicial, organização de informações e encaminhamento transparente. Cada instituição mantém sua autonomia e responsabilidade pela própria operação e prestação de serviços.
+
+A linha principal do negócio é a atividade de conexão e encaminhamento, com modelo de remuneração sujeito a validação jurídica e contábil. A linha complementar é a oferta de serviços profissionais de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos, com escopos e contratações separados.
+
+## Base inicial
+- Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
+- Abrangência inicial: estado de São Paulo, especialmente Grande São Paulo e litoral, condicionada à cobertura real de cada instituição.
+- Marca Vida por Vidas própria e independente; as instituições preservam suas identidades.
+- Site de referência informado: https://vidaporvidastratamentos.lovable.app/, ainda sujeito a auditoria.
 
 ## Frentes de trabalho
-1. Estratégia e gestão: objetivos, prioridades, orçamento, decisões e expansão.
-2. Marca: posicionamento, identidade visual, manual e aplicações.
-3. Conteúdo e social: calendário editorial, vídeos, publicações e comunidade.
-4. SEO e conteúdo orgânico: pesquisa de intenção, páginas locais, blog e SEO técnico.
-5. Tecnologia: website, landing pages, formulários, integrações, analytics e manutenção.
-6. Atendimento e comercial: canais, acolhimento inicial, CRM, qualificação factual, encaminhamento e acompanhamento.
-7. Dados e otimização: indicadores, relatórios, experimentos e melhoria contínua.
-8. Governança: privacidade, publicidade em saúde, validação de informações e controle de acesso.
+1. **Estratégia e modelo de negócio:** proposta de valor, segmentos, serviços, posicionamento, fontes de receita, custos e sustentabilidade.
+2. **Mercado e rede:** pesquisa de demanda, análise de alternativas, cadastro e critérios de entrada de instituições.
+3. **Operação:** jornada do contato, atendimento, encaminhamento, atualização de informações, reclamações e acompanhamento administrativo.
+4. **Comercial e CRM:** canais, pipeline, padrões de atendimento, indicadores e governança de dados.
+5. **Marca e marketing:** identidade, website, SEO, conteúdo, redes sociais e aquisição responsável.
+6. **Tecnologia:** site, formulários, integrações, CRM, segurança, analytics e automações.
+7. **Serviços profissionais complementares:** catálogo, pacotes, preços, escopos, capacidade de entrega e contratos próprios.
+8. **Finanças:** custos, orçamento, projeções, cenários, fluxo de caixa e critérios de viabilidade.
+9. **Governança e conformidade:** privacidade, publicidade, transparência, responsabilidades e validação jurídica/contábil.
+10. **GPTs e conhecimento:** manutenção dos oito perfis, contexto mestre e registro das decisões.
 
-## Modelo operacional
-Estrutura inicial enxuta de três pessoas:
-- Responsável estratégico e executor multidisciplinar (usuário), com apoio contínuo de GPTs.
-- Profissional de videomaker e captação de fotos/vídeos. Edição final e escopo exato devem ser confirmados.
-- Profissional de atendimento e relacionamento/coordenação com gestores das unidades. Limites de responsabilidade e cobertura devem ser definidos.
+## Princípios operacionais
+- A central não é proprietária, filial, mantenedora ou administradora das instituições por simplesmente encaminhar contatos.
+- Não garantir vaga, admissão, tratamento ou resultado.
+- Não realizar diagnóstico, prescrição, triagem clínica ou decisão de admissão.
+- Não compartilhar dados sem base legal, transparência e controles.
+- Não divulgar serviços, vagas, preços, licenças ou qualificações sem confirmação.
+- Separar a receita principal da central da receita dos serviços profissionais complementares.
+- Separar a construção do negócio da formalização societária e dos acordos pessoais.
 
-## Prioridades
-- Confirmar cadastro e situação de cada unidade.
-- Reunir ativos institucionais e materiais autorizados.
-- Definir posicionamento e identidade da Vida por Vida.
-- Auditar site e canais existentes.
-- Implantar processo de atendimento e CRM com minimização de dados.
-- Publicar presença digital inicial com conteúdo validado.
-- Medir e melhorar antes de ampliar investimento.
-
-## Aquisição
-Começar com estrutura orgânica e ferramentas gratuitas ou de baixo custo. Investimento em mídia não está definido. Campanhas pagas somente após verificar elegibilidade das plataformas, conformidade regulatória, capacidade de atendimento, rastreamento e orçamento aprovado.
+## Estrutura de execução
+Equipe enxuta é a hipótese operacional inicial. Estratégia, tecnologia e marketing podem ser centralizados; equipes internas das instituições podem apoiar a produção de imagens mediante autorização; atendimento e relacionamento exigem cobertura, padrões e responsabilidades definidos. A disponibilidade e os vínculos de cada pessoa permanecem pendentes.
 
 ## Critérios de sucesso
-Indicadores e metas numéricas ainda precisam ser estabelecidos após linha de base. Medir volume e qualidade dos contatos, tempo de resposta, encaminhamentos adequados, resultados por unidade e desempenho dos canais.
+Estabelecer linha de base e acompanhar:
+- volume e origem dos contatos;
+- tempo e qualidade do primeiro atendimento;
+- encaminhamentos aceitos/recebidos;
+- atualização e qualidade dos dados das instituições;
+- satisfação e reclamações;
+- custos por canal e por etapa;
+- receita, custos, margem e sustentabilidade de cada linha.
+
+Metas numéricas somente após levantamento de dados e capacidade.
+
+## Sequência prioritária
+1. Completar o plano de negócio e validar proposta de valor.
+2. Pesquisar mercado e entender a jornada de pessoas/familiares e instituições.
+3. Validar as três unidades-base e mapear a oferta real.
+4. Desenhar fluxo operacional, atendimento e CRM.
+5. Auditar site, marca, canais e ativos.
+6. Construir estrutura financeira e cenários.
+7. Validar enquadramento jurídico, regulatório e tributário da atividade.
+8. Implantar piloto controlado, medir e corrigir.
+9. Estruturar expansão e novos serviços.
+10. Tratar formalização societária e acordos entre participantes em trilha própria, antes de assumir compromissos que dependam deles.
 
 ## Governança
-Toda decisão estratégica relevante deve ser aprovada pelo responsável e registrada em HISTORICO-DE-DECISOES.md. GPTs podem recomendar e preparar alternativas, mas não aprovar compromissos, orçamento, alegações clínicas ou mudanças institucionais.
+Decisões, orçamento, compromissos, publicação de informações sensíveis e mudanças institucionais exigem aprovação humana. GPTs apoiam pesquisa, planejamento e produção, mas não aprovam contratos, alegações clínicas ou compromissos financeiros.
 
-
-## Duas linhas de receita
-1. **Receita principal da Vida por Vida:** captação e encaminhamento comercial de interessados para instituições parceiras, sujeita à validação jurídica e contábil.
-2. **Receita secundária de serviços profissionais:** Thales como principal prestador, por meio de Hands Up Consultoria, Tehkné Solutions, Simpleway Academy e frentes de consultoria terapêutica/espiritual, administrativa, gerencial e de negócios. Rodrigo poderá participar das indicações como comissionado, conforme política ainda a definir.
-
-A contratação dos serviços deve separar central, empresas pessoais, unidades clientes e profissionais responsáveis. Ver `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
+**Documento de referência:** [Plano de negócio e apresentação institucional](../01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md).
