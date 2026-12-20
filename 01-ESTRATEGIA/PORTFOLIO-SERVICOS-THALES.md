@@ -10,7 +10,7 @@ Essas atividades não devem ser confundidas com a receita principal da central V
 
 ## 1. Tehkné Solutions
 **Propriedade:** Thales Wallison informa ser o proprietário.  
-**Website:** https://www.tehkn esolutions.com.br/ (endereço informado pelo responsável; confirmar URL oficial antes de publicar).
+**Website:** https://www.tehknesolutions.com.br/ (endereço informado pelo responsável; confirmar URL oficial antes de publicar).
 
 Atuação: prestação de serviços de tecnologia e soluções digitais. O catálogo específico de serviços, escopo técnico, condições comerciais e dados empresariais deve ser levantado diretamente com Thales e com os materiais oficiais da empresa.
 
