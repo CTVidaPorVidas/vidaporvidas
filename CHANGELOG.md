@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-20 — Modelo independente e unidades-base
+- Registrado que Vida por Vida é uma central independente de CTs, não uma rede proprietária ou administradora das unidades.
+- Identificadas Projeto Lázaro, A Chave e Nova Jornada como unidades-base iniciais, informadas como pertencentes ao mesmo proprietário.
+- Documentadas as funções relatadas de Thales Wallison (Funcionário 1), equipes internas das unidades (Funcionário 2) e Rodrigo Tumas (Funcionário 3), com formalização societária e trabalhista pendente.
+- Documentada a receita principal pretendida por captação/encaminhamento e a frente complementar de serviços de marketing, sujeitas a validação jurídica e contábil.
+- Criados registros individuais das três unidades e documento de separação entre atuação profissional nas unidades e operação da central.
+- Atualizados contexto mestre e perfis GPT para preservar o modelo de negócio e os papéis.
+
+
 ## 2026-12-19 — Segunda etapa: operacionalização inicial
 - Criado quadro de execução com prioridades, dependências e critérios de conclusão.
 - Criado painel para cadastro e validação das unidades participantes.
