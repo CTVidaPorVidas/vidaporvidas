@@ -68,3 +68,25 @@ Modelo informado:
 - Definir regra de indicação e comissão de Rodrigo, percentuais, evento gerador, prazo e forma de pagamento.
 - Definir faturamento, tributos, responsabilidades e tratamento de dados.
 - Definir quais serviços podem ser oferecidos às unidades e quais dependem de autorização técnica ou profissional.
+
+
+## 8. Experiência, formação e capacidade de entrega de Thales
+Informações declaradas pelo profissional para orientar o posicionamento comercial:
+- **Tehkné Solutions:** mais de 7 anos em agências e empresas de software, com atuação como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
+- **Simpleway Academy:** mais de 5 anos como professor de inglês e criador de cursos e livros didáticos.
+- **Ministério Amor e Verdade:** criador do ministério cristão; 3 anos de atuação relatada como pastor e professor teológico.
+- **Hands Up Consultoria:** mais de 5 anos de experiência em gestão, marketing e vendas.
+- **Terapeuta Thales:** certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica; 3 anos de atuação em instituições religiosas e atendimento autônomo.
+- **Formação:** bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia.
+- **Cursos complementares:** cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+
+### Aplicação comercial
+A proposta integrada às unidades pode contemplar gestão administrativa, projetos, tecnologia, sistemas, marketing, vendas, atendimento, educação corporativa, materiais didáticos, treinamentos, conteúdos, apoio holístico complementar e atividades de espiritualidade.
+
+### Regras de apresentação e contratação
+- Diferenciar experiência, formação acadêmica, certificações e cursos livres.
+- Não inventar datas, instituições de ensino, clientes, cases, resultados ou registros profissionais.
+- Confirmar certificados e escopo oficial da FEBRACI antes de publicidade.
+- Não apresentar atuação holística/espiritual como serviço médico, psicológico ou psicoterapia, nem prometer cura.
+- Definir contratante, escopo, entregáveis, preço, faturamento, propriedade intelectual e responsabilidade por cada serviço.
+- A proposta de parceria profissional está documentada em 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md.
