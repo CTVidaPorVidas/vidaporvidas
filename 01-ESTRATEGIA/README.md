@@ -1,6 +1,12 @@
-> **Prioridade atual:** desenvolver o plano empresarial completo e sua apresentação. A formalização societária e os acordos pessoais entre participantes permanecem em trilha separada. Documento principal: [Plano de negócio e apresentação institucional](PLANO-DE-NEGOCIO-APRESENTACAO.md).
+> **Prioridade atual:** pesquisa de mercado e análise estratégica antes de qualquer cadastro de profissionais, formalização societária ou levantamento/negociação de parcerias. Documento em andamento: [Pesquisa de mercado e análise estratégica](PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md). O plano empresarial permanece como documento central: [Plano de negócio e apresentação institucional](PLANO-DE-NEGOCIO-APRESENTACAO.md).
 
 # Estratégia e modelo de negócio
+
+## Pesquisa e referências
+- [Pesquisa de mercado e análise estratégica — versão 0.1](PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md)
+- [Pesquisa preliminar e referências regulatórias](PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
+
+A pesquisa de mercado registra indicadores públicos, concorrentes comparáveis, hipóteses de jornada, proposta de valor, canais de aquisição, riscos regulatórios e estrutura financeira preliminar. Não constitui dimensionamento de mercado, pesquisa primária ou parecer jurídico.
 
 ## Catálogo comercial
 - [Catálogo comercial — central, rede profissional B2B/B2C e soluções](CATALOGO-COMERCIAL-SERVICOS.md)
@@ -56,3 +62,6 @@ A proposta apresenta seis frentes de contribuição e quatro etapas de trabalho.
 - [Matriz mestre de serviços](MATRIZ-MESTRE-DE-SERVICOS.md)
 
 A oferta da rede deve ser organizada por serviços e necessidades, não por uma relação nominal fechada. A frente de serviços profissionais atende B2B e B2C e permanece separada da central de conexão/encaminhamento. Thales e Rodrigo Tumas também são terapeutas; Coutinho é terapeuta da clínica. Não inferir especialidades ou disponibilidade. A relação mais ampla de profissionais permanece pendente de consolidação a partir de grupos de WhatsApp e contatos.
+
+## Decisão de sequência — 20/12/2026
+O levantamento de profissionais, informações societárias e parcerias foi adiado para fase posterior. Não iniciar agora cadastros, coleta de documentos, definição de percentuais, contratos ou confirmações de parceria. A etapa imediata é desenvolver o negócio com pesquisa de mercado, proposta de valor, jornada, posicionamento, aquisição e estrutura financeira preliminar.
