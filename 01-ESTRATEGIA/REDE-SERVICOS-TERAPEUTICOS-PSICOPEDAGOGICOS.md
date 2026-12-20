@@ -194,3 +194,12 @@ Metas numéricas serão definidas após levantamento da capacidade real da rede 
 A rede de serviços profissionais deve ser apresentada como uma das principais frentes de crescimento e geração de receita do Vida por Vidas, ao lado da central de conexão e encaminhamento. Ela permite atender dois mercados complementares — instituições e público externo — e ampliar o relacionamento com clínicas, acolhidos e famílias antes, durante e depois do tratamento, sem condicionar o atendimento externo à internação.
 
 O tamanho da oportunidade deve ser demonstrado com dados reais: número de profissionais ativos, capacidade mensal, demanda, contratos institucionais, preço médio, taxa de ocupação, custos e margem. Até que esses dados sejam levantados, não divulgar projeções ou faturamento estimado como fato.
+
+
+## 10. Profissionais já identificados — atualização de 2026-12-20
+O responsável confirmou que **Thales Wallison e Rodrigo Tumas também são terapeutas**. Coutinho já havia sido identificado como terapeuta. Os três nomes formam a identificação inicial de profissionais terapeutas relacionados ao projeto:
+- Thales Wallison — atuação terapêutica informada; também possui frentes profissionais em gestão, tecnologia, marketing e educação, descritas separadamente no portfólio próprio.
+- Rodrigo Tumas — atuação terapêutica informada; também identificado como diretor administrativo do Projeto Lázaro e responsável pela captação/relacionamento inicial.
+- Coutinho — atuação terapêutica informada; demais dados profissionais ainda não detalhados nesta fonte.
+
+A identificação como terapeuta não autoriza inferir especialidade, abordagem, formação, certificação, registro, habilitação, experiência, modalidade ou disponibilidade. Cada perfil deve ser validado documentalmente e descrito de forma individual. Não apresentar os três como equivalentes nem limitar a rede a eles: a rede pode incorporar outros profissionais.
