@@ -84,3 +84,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - As três unidades-base permanecem Projeto Lázaro, A Chave e Nova Jornada; a central continua independente.
 - A receita principal pretendida permanece associada à captação/encaminhamento, sujeita a validação jurídica e contábil. A linha complementar de serviços profissionais permanece separada.
 - A jornada operacional, proposta de valor, custos, projeções, demanda, preços, capacidade e metas descritos como propostas ou pendências ainda precisam de validação.
+
+## Atualização do modelo de serviços profissionais — rede B2B e B2C (2026-12-20)
+- O responsável corrigiu a descrição da frente de serviços: Vida por Vidas conta com uma rede de terapeutas, psicanalistas e psicopedagogos, e não apenas com o portfólio individual de consultoria de Thales.
+- A rede atende dois mercados: **B2B institucional**, com serviços contratados por clínicas para acolhidos e familiares; e **B2C externo**, com atendimentos individuais e familiares contratados diretamente por pessoas e famílias, sem necessidade de internação ou vínculo com clínica.
+- Essa rede deve ser tratada como uma frente estratégica relevante de geração de receita, ao lado da atividade de captação/encaminhamento e da consultoria/serviços profissionais.
+- O portfólio individual de Thales (Hands Up, Tehkné, Simpleway e demais frentes) permanece distinto da rede de profissionais.
+- Criado 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md para estruturar públicos, catálogo, modelos comerciais, jornadas B2B/B2C, governança profissional, agenda, faturamento e indicadores.
+- Atualizados plano de negócio, modelo de negócio, portfólio de Thales, plano mestre, status, roadmap, CRM, indicadores, contexto mestre dos GPTs e índices.
+- Quantidade de profissionais, credenciais, disponibilidade, capacidade, preços, custos, contratos, repasses e estrutura de faturamento continuam pendentes de cadastro e validação.
