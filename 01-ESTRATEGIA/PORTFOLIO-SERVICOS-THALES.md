@@ -72,11 +72,11 @@ Modelo informado:
 
 ## 8. Experiência, formação e capacidade de entrega de Thales
 Informações declaradas pelo profissional para orientar o posicionamento comercial:
-- **Tehkné Solutions:** mais de 7 anos em agências e empresas de software, com atuação como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
+- **Tehkné Solutions:** mais de 8 anos em agências e empresas de software, com atuação como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
 - **Simpleway Academy:** mais de 5 anos como professor de inglês e criador de cursos e livros didáticos.
 - **Ministério Amor e Verdade:** criador do ministério cristão; 3 anos de atuação relatada como pastor e professor teológico.
 - **Hands Up Consultoria:** mais de 5 anos de experiência em gestão, marketing e vendas.
-- **Terapeuta Thales:** certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica; 3 anos de atuação em instituições religiosas e atendimento autônomo.
+- **Terapeuta Thales:** certificação informada pela FEBRACI como terapeuta holístico e em dependência química; 3 anos de atuação em instituições religiosas e atendimento autônomo.
 - **Formação:** bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia.
 - **Cursos complementares:** cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
 
@@ -93,6 +93,20 @@ A proposta integrada às unidades pode contemplar gestão administrativa, projet
 
 
 ## Experiência e formação ampliadas de Thales
-Thales informa: mais de 7 anos em tecnologia e software (desenvolvimento, análise de TI, arquitetura de soluções, design, web design, UX/UI, gestão de projetos, Product Management e Product Design); mais de 5 anos como professor de inglês e criador de cursos/livros didáticos; 3 anos como pastor e professor teológico, sendo criador do Ministério Amor e Verdade; mais de 5 anos em gestão, marketing e vendas; certificação FEBRACI informada como terapeuta holístico e em dependência clínica, com 3 anos de atuação em instituições religiosas e atendimento autônomo. Formação declarada: bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia, além de cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+Thales informa: mais de 8 anos em tecnologia e software (desenvolvimento, análise de TI, arquitetura de soluções, design, web design, UX/UI, gestão de projetos, Product Management e Product Design); mais de 5 anos como professor de inglês e criador de cursos/livros didáticos; 3 anos como pastor e professor teológico, sendo criador do Ministério Amor e Verdade; mais de 5 anos em gestão, marketing e vendas; certificação FEBRACI informada como terapeuta holístico e em dependência clínica, com 3 anos de atuação em instituições religiosas e atendimento autônomo. Formação declarada: bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia, além de cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
 
 Esses dados são declarações do profissional, a comprovar documentalmente. Diferenciar experiência, formação acadêmica, certificações e cursos. Não inventar clientes, resultados, datas ou registros. Respeitar limites profissionais e não apresentar práticas holísticas/espirituais como substitutas de serviços regulamentados. Documento de referência: 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md.
+
+
+## 9. Fonte canônica e consistência das informações
+O documento oficial de currículo e proposta profissional é `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`, acompanhado do original formatado `01-ESTRATEGIA/CURRÍCULO E PROPOSTA DE PARCERIA PROFISSIONAL - THALES.docx`.
+
+Dados alinhados ao documento recebido em 2026-12-20:
+- Tecnologia e software: mais de 8 anos.
+- Gestão, marketing e vendas: mais de 5 anos.
+- Agências de marketing e publicidade: mais de 7 anos.
+- Ensino de inglês e criação de cursos/livros didáticos: mais de 5 anos.
+- Ministério Amor e Verdade: 3 anos de atuação relatada como pastor e professor teológico.
+- Terapia holística e dependência química: certificação informada pela FEBRACI e 3 anos de experiência relatada em instituições religiosas e atendimento autônomo.
+
+Tratar qualificações e experiências como informações declaradas por Thales, sem acrescentar credenciais, registros ou resultados não comprovados. Diferenciar experiência profissional, formação acadêmica, certificações e cursos livres. A proposta de parceria é inicial e não confirma contratação ou remuneração.
