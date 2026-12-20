@@ -53,3 +53,6 @@ Repositório privado, branch principal `main`. A documentação inicial e os pri
 - Não inserir dados pessoais ou clínicos de pacientes no repositório.
 - Registrar decisões relevantes, responsáveis, data, status e próximos passos.
 - Trabalhar de forma profissional mesmo com orçamento inicial reduzido.
+
+## Atualização documental — currículo-proposta de Thales
+A versão Markdown de referência está em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Ela foi alinhada ao DOCX revisado recebido em 2026-12-20. Consulte também o portfólio profissional e os documentos de atuação nas unidades. A proposta permanece inicial, sujeita a negociação e formalização.
