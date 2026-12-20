@@ -82,12 +82,28 @@ Rodrigo poderá receber comissão pelas indicações comerciais que resultem em 
 ## Perfil profissional ampliado de Thales Wallison — informações declaradas
 Thales apresenta experiência multidisciplinar e formação nas seguintes frentes. Trate estas informações como declarações fornecidas pelo próprio profissional, sem inventar datas, empresas, clientes, resultados, certificações adicionais ou registros não apresentados.
 
-- **Tehkné Solutions — tecnologia e soluções digitais:** mais de 7 anos de experiência em agências e empresas de software, com atuação relatada como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
+- **Tehkné Solutions — tecnologia e soluções digitais:** mais de 8 anos de experiência em agências e empresas de software, com atuação relatada como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
 - **Simpleway Academy — educação:** mais de 5 anos como professor de inglês e experiência na criação de cursos e livros didáticos.
 - **Ministério Amor e Verdade — espiritualidade e teologia:** fundador/criador do ministério cristão, com atuação relatada como pastor e professor de teologia por 3 anos. Não presumir URL oficial; confirmar endereço antes de divulgar.
 - **Hands Up Consultoria — gestão, marketing e vendas:** mais de 5 anos de experiência em gestão, marketing e vendas.
-- **Terapeuta Thales — atuação terapêutica:** certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica; 3 anos de experiência como terapeuta em instituições religiosas e em atendimento autônomo. Descrever com precisão a certificação e seus limites; não apresentar essa formação como habilitação médica, psicológica ou autorização para diagnóstico/prescrição.
+- **Terapeuta Thales — atuação terapêutica:** certificação informada pela FEBRACI como terapeuta holístico e em dependência química; 3 anos de experiência como terapeuta em instituições religiosas e em atendimento autônomo. Descrever com precisão a certificação e seus limites; não apresentar essa formação como habilitação médica, psicológica ou autorização para diagnóstico/prescrição.
 - **Formação acadêmica:** bacharelado em Administração; MBI em Gestão de Projetos e Metodologias Ágeis; pós-graduação em Psicopedagogia.
 - **Formação complementar:** diversos cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
 
 Ao elaborar propostas, currículos, apresentações ou ofertas, valorize a integração dessas competências. Diferencie formação acadêmica, certificações, cursos livres e experiência prática. Não invente instituições de ensino, datas de conclusão, registros profissionais, nomes de clientes ou resultados mensuráveis. Consulte 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md e 01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md.
+
+## 11. Currículo-proposta profissional atualizado de Thales — 2026-12-20
+A versão canônica e detalhada está em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Consultar esse documento sempre que a tarefa envolver currículo, apresentação, formação, competências, experiência ou proposta de parceria às unidades.
+
+O documento recebido apresenta:
+- Formação declarada: bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia.
+- Certificação informada pela FEBRACI como terapeuta holístico e em dependência química; cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+- Tehkné Solutions: mais de 8 anos em agências e empresas de software, com atividades de desenvolvimento, análise de TI, arquitetura, design, UX/UI, gestão de projetos, Product Management e Product Design.
+- Simpleway Academy: mais de 5 anos como professor de inglês e criador de cursos e livros didáticos.
+- Ministério Amor e Verdade: criador, com 3 anos de atuação relatada como pastor e professor teológico.
+- Hands Up Consultoria: mais de 5 anos em gestão, marketing e vendas; o documento também declara mais de 7 anos em agências de marketing e publicidade.
+- Terapeuta Thales: certificação informada e 3 anos de experiência em instituições religiosas e atendimento autônomo; atuação complementar sujeita aos limites de formação, autorização e supervisão.
+
+A proposta para Projeto Lázaro, A Chave e Nova Jornada contém seis frentes: gestão administrativa; tecnologia e transformação digital; marketing e comunicação institucional; atendimento e desenvolvimento comercial; educação e capacitação; apoio terapêutico complementar e espiritualidade. O modelo sugerido tem quatro etapas: diagnóstico, planejamento, implantação e acompanhamento.
+
+A proposta é inicial: escopo, valores, disponibilidade e contratação dependem de alinhamento e formalização. Não presume sociedade, vínculo empregatício ou exclusividade. Decisões clínicas, admissões, prescrições e condutas técnicas permanecem sob responsabilidade de profissionais legalmente habilitados. As informações são declarações do profissional; não inventar comprovações, datas, clientes, resultados, registros ou disponibilidade.
