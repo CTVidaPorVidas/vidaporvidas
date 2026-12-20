@@ -1,42 +1,40 @@
-# Pipeline inicial de atendimento e CRM
+# Pipeline inicial de atendimento e CRM — Vida por Vida
 
 **Status:** modelo proposto para validação  
-**Objetivo:** organizar contatos sem transformar atendimento em pressão comercial e sem misturar CRM de marketing com prontuário clínico.
+**Objetivo:** organizar captação e encaminhamento feitos pela central independente, sem misturar CRM comercial com prontuário clínico.
 
 ## Etapas sugeridas
-1. **Novo contato:** chegou por WhatsApp, telefone, site, rede social ou indicação.
-2. **Primeira resposta:** atendimento acolhedor iniciado; registrar horário.
-3. **Entendimento administrativo:** identificar região/unidade de interesse e informações estritamente necessárias.
-4. **Validação com unidade:** confirmar modalidade, critérios administrativos, disponibilidade e condições atuais.
-5. **Opção apresentada:** compartilhar informações corretas e explicar próximos passos.
-6. **Encaminhado:** contato direcionado à unidade com ciência da pessoa.
-7. **Retorno pendente:** aguardar resposta da unidade ou da pessoa, conforme combinado.
-8. **Concluído:** encaminhamento finalizado ou contato encerrado.
-9. **Não convertido / não encaminhado:** registrar motivo administrativo objetivo, sem julgamento.
+1. **Novo contato:** recebido pela central via WhatsApp, telefone, site, rede social ou indicação.
+2. **Identificação da central:** explicar que Vida por Vida conecta interessados a instituições parceiras independentes.
+3. **Primeira resposta:** acolhimento e registro do tempo de resposta.
+4. **Entendimento administrativo:** região e preferência de unidade; coletar somente o necessário.
+5. **Validação com unidade:** confirmar modalidade, critérios administrativos, disponibilidade e condições.
+6. **Informação transparente:** explicar qual unidade poderá receber o contato e a relação comercial de encaminhamento, conforme política e orientação jurídica aprovadas.
+7. **Encaminhado:** compartilhar os dados mínimos com ciência e base legal adequada.
+8. **Retorno pendente:** acompanhar resposta da unidade ou da pessoa.
+9. **Concluído:** encaminhamento administrativo finalizado.
+10. **Não encaminhado:** registrar motivo administrativo objetivo, sem julgamento.
 
-## Campos mínimos propostos
-- ID interno do contato.
-- Data e hora de entrada.
-- Canal e campanha/origem, quando conhecidos.
+## Campos mínimos
+- ID interno.
+- Data/hora e canal de entrada.
+- Origem/campanha, quando conhecida.
 - Responsável pelo atendimento.
 - Região e unidade de interesse.
-- Etapa atual.
+- Etapa e próxima ação.
 - Data/hora da primeira resposta.
-- Próxima ação e prazo.
+- Unidade que confirmou disponibilidade e data da confirmação.
 - Status do encaminhamento.
-- Motivo administrativo de encerramento, se aplicável.
-- Registro de aviso/consentimento quando necessário.
+- Registro de transparência/aviso e base legal aplicável, conforme orientação especializada.
+- Motivo administrativo de encerramento.
 
-## SLA proposto
-Definir horário de cobertura e meta de primeira resposta após mapear equipe e volume. Não assumir atendimento 24 horas sem capacidade comprovada. Mensagens automáticas devem informar horário e expectativa realista de retorno.
-
-## Regras de segurança
-- Não registrar diagnóstico, medicação, histórico de consumo, prontuário ou detalhes clínicos no CRM de marketing.
-- Não solicitar documentos pessoais antes de existir necessidade legítima e canal adequado.
-- Restringir acesso por função e registrar quem consulta/edita.
-- Definir base legal, transparência, retenção e descarte com orientação adequada.
-- Encaminhar dúvidas clínicas à equipe habilitada; atendimento não faz triagem clínica.
-- Vaga, preço, transporte e condições devem ser confirmados com a unidade no momento do contato.
+## Regras
+- Não registrar diagnóstico, medicação, histórico de consumo, prontuário ou detalhes clínicos.
+- Não coletar documentos pessoais sem necessidade legítima e canal adequado.
+- Não compartilhar dados com unidade sem avaliar base legal, transparência e segurança.
+- A central não determina admissão ou tratamento.
+- Vaga, preço, transporte e condições são confirmados com a unidade no momento do contato.
+- O modelo de remuneração e a forma de transparência ao interessado precisam de validação jurídica antes de implantação.
 
 ## Indicadores
-Contatos recebidos, tempo de resposta, taxa de resposta, encaminhamentos concluídos, retorno da unidade e motivos administrativos de encerramento. Resultados clínicos não são métricas de marketing.
+Contatos recebidos, tempo de resposta, taxa de resposta, contatos encaminhados, confirmações da unidade, encaminhamentos concluídos, receita comercial por contrato/unidade quando juridicamente validada e motivos administrativos de encerramento. Não usar resultados clínicos como KPI comercial.
