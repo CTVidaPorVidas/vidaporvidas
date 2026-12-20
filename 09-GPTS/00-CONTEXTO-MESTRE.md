@@ -100,3 +100,16 @@ A proposta para Projeto Lázaro, A Chave e Nova Jornada organiza seis frentes: g
 A proposta é inicial: escopo, valores, disponibilidade e contratação dependem de alinhamento e formalização. Não presume sociedade, vínculo empregatício ou exclusividade. Decisões clínicas, admissões, prescrições e condutas técnicas permanecem sob responsabilidade de profissionais legalmente habilitados.
 
 Tratar as qualificações como declarações do profissional. Não inventar comprovações, instituições de ensino, datas, clientes, resultados, registros ou disponibilidade. Diferenciar experiência profissional, formação acadêmica, certificações e cursos livres. Não apresentar atividades holísticas ou espirituais como substitutas de atendimento médico, psicológico ou psicoterapia, nem como autorização para diagnóstico ou prescrição.
+
+## 12. Rede de profissionais e serviços terapêuticos — frente estratégica
+O responsável informa que Vida por Vidas conta com uma rede de terapeutas, psicanalistas e psicopedagogos. Não reduzir a frente profissional ao portfólio individual de Thales.
+
+A rede possui dois públicos e canais de receita:
+- **B2B institucional:** clínicas e Comunidades Terapêuticas podem contratar profissionais e programas para atender pessoas acolhidas e familiares.
+- **B2C externo:** pessoas e famílias podem contratar diretamente atendimentos individuais e familiares, mesmo sem internação ou vínculo com clínica.
+
+A oferta a estruturar inclui atendimentos individuais, familiares, orientação a familiares, psicopedagogia, psicanálise e atividades educativas ou coletivas, sempre dentro da qualificação e competência de cada profissional. Quantidade, nomes, credenciais, disponibilidade, capacidade, preços e contratos ainda precisam ser cadastrados e validados.
+
+Separar esta rede do currículo e serviços pessoais de Thales, da consultoria de gestão/marketing/tecnologia e da receita de encaminhamento de internação. Cada modalidade exige jornada comercial, agenda, contratação, pagamento, faturamento e indicadores próprios. Não inserir conteúdo de sessões ou dados clínicos no CRM de marketing.
+
+Documento obrigatório para tarefas desta frente: 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md.
