@@ -101,3 +101,11 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Para fins de registro inicial da equipe, considerar Thales Wallison, Rodrigo Tumas e Coutinho como os três profissionais identificados como terapeutas até esta atualização.
 - Esta informação não comprova nem especifica especialidades, formações, certificações, registros, habilitações, abordagens, escopos, disponibilidade ou vínculo contratual. Cada dado deve ser validado individualmente antes de divulgação ou oferta comercial.
 - A rede profissional continua sendo mais ampla como conceito de negócio e pode incluir outros terapeutas, psicanalistas e psicopedagogos; não restringir a rede aos três nomes.
+
+
+## Atualização — identificação de profissionais terapeutas (2026-12-20)
+- O responsável confirmou que **Thales Wallison e Rodrigo Tumas também são terapeutas**.
+- Coutinho já havia sido identificado como terapeuta na continuidade do projeto.
+- Para fins de registro inicial, considerar Thales Wallison, Rodrigo Tumas e Coutinho como os três profissionais identificados como terapeutas até esta atualização.
+- A informação não especifica nem comprova especialidades, formação, certificações, registros, habilitações, abordagens, escopos, disponibilidade ou vínculo contratual. Validar cada dado individualmente antes de divulgação ou oferta comercial.
+- A rede pode incluir outros terapeutas, psicanalistas e psicopedagogos; não restringi-la aos três nomes.
