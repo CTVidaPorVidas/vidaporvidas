@@ -20,3 +20,25 @@ Medir qualidade e adequação dos contatos, não apenas volume. Comparar canais 
 - Não atribuir causalidade a um canal sem evidência.
 - Definir linha de base antes de estabelecer metas numéricas.
 - Não usar métricas para incentivar encaminhamentos inadequados.
+
+## Indicadores da rede profissional — B2B e B2C
+
+Acompanhar separadamente da captação e encaminhamento de internações.
+
+### Institucional (B2B)
+- Instituições prospectadas, propostas enviadas e contratos ativos.
+- Receita recorrente por instituição.
+- Profissionais alocados e horas contratadas.
+- Sessões/atividades programadas e realizadas, em dados agregados.
+- Ocupação da capacidade, custo de entrega e margem por contrato.
+- Renovação, satisfação institucional e motivos de encerramento.
+
+### Externo (B2C)
+- Procura por modalidade e região.
+- Tempo para oferta de agenda.
+- Agendamentos, comparecimentos e cancelamentos.
+- Ocupação da agenda por profissional.
+- Receita bruta, repasses, custos e margem por modalidade.
+- Recorrência e satisfação, sem registrar conteúdo clínico nos painéis comerciais.
+
+Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados identificáveis como indicadores de marketing. Estabelecer linha de base antes de definir metas.
