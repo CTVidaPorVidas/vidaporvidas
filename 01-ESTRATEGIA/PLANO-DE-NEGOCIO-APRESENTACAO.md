@@ -269,3 +269,6 @@ Este plano consolida informações declaradas em conversas e documentos já exis
 - **Pendente de validação:** dimensão da demanda, enquadramento jurídico, remuneração, custos, preços, capacidade, licenças, disponibilidade, orçamento, metas e resultados.
 
 A formalização societária e os acordos pessoais entre participantes são uma trilha separada. Não constituem pré-requisito para desenvolver e apresentar o conceito do negócio, mas deverão ser resolvidos antes de assumir obrigações ou iniciar atividades que dependam deles.
+
+## 18. Referências externas e atualização regulatória
+A pesquisa preliminar de mercado e referências regulatórias está documentada em [PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md](PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md). Ela registra, entre outros pontos, a publicação em 18/12/2026 da notícia do MDS sobre a Portaria MDS nº 1.233/2026, aplicável ao regulamento das Comunidades Terapêuticas Acolhedoras contratadas pelo Ministério; a orientação da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024; e a referência à Resolução CONAD nº 10/2024. As fontes não validam o modelo de remuneração da central nem substituem análise jurídica individual.
