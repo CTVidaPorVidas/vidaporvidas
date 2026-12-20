@@ -1,37 +1,42 @@
 # Histórico de decisões e definições
 
-Atualizar com data ISO (AAAA-MM-DD). Diferenciar decisões relatadas, propostas e assuntos ainda abertos.
+Atualizar com data ISO (AAAA-MM-DD). Diferenciar informações relatadas, decisões formalizadas, propostas e assuntos pendentes.
 
-## Definições relatadas pelo responsável
-- O projeto se chama Vida por Vida.
-- Repositório oficial: https://github.com/CTVidaPorVidas/vidaporvidas.
-- Início estimado com 3 a 5 unidades participantes; objetivo de atrair outras unidades.
-- Região inicial: estado de São Paulo, especialmente Grande São Paulo e litoral, com foco nas cidades efetivamente atendidas por cada unidade.
-- Arquitetura: marca central Vida por Vida e marcas individuais preservadas para cada unidade.
-- Equipe inicial de três pessoas, conforme EQUIPE.md.
-- Orçamento ainda não definido; prioridade em ferramentas gratuitas e ações orgânicas/de baixo custo.
-- Há materiais variados das unidades, especialmente registros do cotidiano; inventário e autorização de uso pendentes.
+## Informações e definições relatadas pelo responsável — 2026-12-20
+- O projeto se chama Vida por Vida e seu repositório oficial é https://github.com/CTVidaPorVidas/vidaporvidas.
+- Vida por Vida deve operar como uma **central independente de CTs**, conectando interessados em internação a instituições parceiras.
+- A central é independente do Projeto Lázaro, A Chave, Nova Jornada e de quaisquer outras unidades. Não é filial, proprietária, mantenedora ou administradora delas por definição.
+- As três unidades-base iniciais são Projeto Lázaro, A Chave e Nova Jornada.
+- Segundo informação fornecida, as três unidades-base pertencem ao mesmo proprietário.
+- A principal fonte de receita pretendida pela central é a remuneração comercial relacionada à captação e ao encaminhamento de interessados para internação em instituições parceiras.
+- Existe também a intenção de oferecer serviços profissionais de marketing às unidades participantes e a outras instituições que venham a integrar a rede.
+- Rodrigo Tumas foi identificado como proprietário atual da Vida por Vida, diretor administrativo do Projeto Lázaro e responsável pela captação (Funcionário 3).
+- Thales Wallison foi identificado como Funcionário 1 e responsável por criar a infraestrutura do negócio; está ingressando como uma espécie de sócio/parceiro de Rodrigo. A formalização da participação societária, poderes, remuneração e responsabilidades está pendente.
+- Thales também trabalha nas unidades, especialmente no Projeto Lázaro, e pretende sistematizar processos operacionais, terapêuticos e gerenciais, além de aplicar sua experiência de marketing.
+- O Funcionário 2 é composto por membros das equipes internas de cada unidade, que fazem fotos e filmagens de atividades diárias e reuniões.
+- A estrutura de três funções é operacional e não determina, por si só, vínculos trabalhistas ou societários.
+
+## Informações anteriores mantidas
+- O projeto começa com três unidades-base, com possibilidade de expansão para outras instituições.
+- Região inicial de interesse: estado de São Paulo, especialmente Grande São Paulo e litoral, condicionada à cobertura real das unidades.
+- A marca Vida por Vida será desenvolvida do zero e as unidades manterão suas marcas próprias.
+- Orçamento ainda não definido; prioridade inicial em ferramentas gratuitas/de baixo custo e ações orgânicas.
 - Site informado: https://vidaporvidastratamentos.lovable.app/ (auditoria pendente).
-- Marca Vida por Vida será desenvolvida do zero, com pesquisa e planejamento profissional.
-- O usuário é bacharel em Administração, analista e desenvolvedor de sistemas, analista de marketing; relata experiência como desenvolvedor pleno, web designer, professor, pedagogo e escritor, com atuação em escolas, agências e empresas de software.
-- O usuário também é terapeuta holístico e pastor de espiritualidade.
-- O usuário assume direção e execução das frentes estratégicas, marketing e tecnologia, com GPT como copiloto permanente. O título formal do cargo ainda não foi aprovado; “Diretor de Estratégia, Marketing e Tecnologia” foi sugestão.
-- Perfis GPT solicitados: Estrategista, Designer, Social Media, SEO, Desenvolvedor, Analista e Atendimento e Comercial. Foi proposta também a criação de GPT Coordenador.
+- Thales é bacharel em Administração, analista e desenvolvedor de sistemas, analista de marketing; tem experiência como desenvolvedor pleno, web designer, professor, pedagogo e escritor, em escolas, agências e empresas de software. Também é terapeuta holístico e pastor de espiritualidade.
+- Thales atua em gestão, marketing, tecnologia e sistematização; GPT deve reconhecê-lo como profissional experiente, não iniciante.
+- Perfis GPT solicitados: Estrategista, Designer, Social Media, SEO, Desenvolvedor, Analista e Atendimento e Comercial. GPT Coordenador foi proposto e incluído na primeira versão documental.
 
-## Propostas ainda sujeitas à aprovação
-- GPT Coordenador como integrador.
-- Roadmap de implantação em 90 dias.
-- Stack inicial: Google Drive/Docs/Sheets, Trello, Canva, CapCut, Lovable, Search Console, Analytics, Looker Studio, CRM simples e WhatsApp Business, sujeitos a disponibilidade, custo e validação.
-- Estrutura documental deste repositório.
+## Propostas e pendências de formalização
+- Formalizar participação societária e poderes entre Rodrigo e Thales.
+- Definir contratos de intermediação/encaminhamento com cada unidade.
+- Validar juridicamente e contabilmente o modelo de remuneração, seu fato gerador, emissão fiscal e transparência ao interessado.
+- Delimitar responsabilidades da central e das instituições em publicidade, atendimento, compartilhamento de dados, transporte, admissão e reclamações.
+- Validar base legal, avisos de privacidade, retenção e compartilhamento de dados pessoais.
+- Formalizar escopo e remuneração de serviços de marketing prestados às unidades.
+- Confirmar cadastro completo, endereços, cidades, classificação, serviços, licenças, critérios, capacidade, vagas e contatos das três unidades.
+- Definir governança dos materiais de imagem produzidos pelas equipes internas.
+- Definir orçamento, canais, metas, público prioritário e personalidade visual da marca.
+- Auditar o website e decidir sobre sua arquitetura.
 
-## Pendências
-- Lista oficial de unidades, endereços, CNPJ, natureza jurídica, classificação sanitária/assistencial, serviços, equipe técnica, licenças, critérios de admissão, capacidade, vagas e contatos.
-- Relação jurídica e comercial entre Vida por Vida e unidades.
-- Público prioritário, proposta de valor, diferenciais comprováveis e metas.
-- Orçamento, canais e plataformas elegíveis.
-- Escopo exato do videomaker e do profissional de atendimento.
-- Auditoria do website e decisão de arquitetura.
-- Preferências de personalidade e direção visual da marca.
-
-## Regra
-Não transformar propostas ou pendências em decisões confirmadas sem aprovação expressa.
+## Regra de registro
+A central deve ser descrita como independente, mas não se deve afirmar que essa independência elimina automaticamente qualquer responsabilidade legal decorrente de suas próprias atividades. Não tratar propostas como formalmente aprovadas sem aprovação expressa.
