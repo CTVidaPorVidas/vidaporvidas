@@ -98,3 +98,8 @@ O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estr
 - Criado 01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md com referências oficiais consultadas em 2026-12-20.
 - Incluídas referências do MDS à Portaria nº 1.233/2026 (regulamento para CTs contratadas pelo MDS), da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024, e da Resolução CONAD nº 10/2024.
 - O levantamento não dimensiona o mercado nem valida remuneração por encaminhamento; pesquisa regional, concorrência e validação jurídica continuam pendentes.
+
+## 8. Rede de serviços profissionais
+- Criado 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md para estruturar a rede de terapeutas, psicanalistas e psicopedagogos em dois mercados: B2B institucional e B2C externo.
+- A oferta institucional pode atender acolhidos e familiares; a oferta externa contempla atendimentos individuais e familiares sem depender de internação.
+- A existência da rede foi informada pelo responsável; quantidade de profissionais, credenciais, agenda, capacidade, contratos, preços e estrutura de faturamento ainda precisam de cadastro e validação.
