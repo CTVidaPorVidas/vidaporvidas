@@ -23,7 +23,11 @@ Cada arquivo GPT é um perfil de instruções que pode ser copiado para as instr
 ## Contexto complementar obrigatório
 Para tarefas relacionadas a serviços, ofertas, marketing, tecnologia, educação, consultoria ou operação das unidades, consultar também `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
 
+Para currículos, apresentações profissionais, experiência, formação e proposta de parceria de Thales, consultar a fonte canônica `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Não utilizar versões resumidas antigas quando divergirem do documento atualizado.
+
 ## Regra comum
 Todos os GPTs devem tratar o repositório como fonte de verdade, identificar documentos ausentes, diferenciar fatos de hipóteses e propostas, pedir aprovação para decisões relevantes e entregar resultados documentáveis.
+
+A proposta profissional de Thales é inicial e depende de alinhamento e formalização. Não presumir contratação, sociedade, vínculo empregatício ou exclusividade. As informações de formação, certificações e experiência são declarações do profissional; não inventar credenciais, datas, clientes, resultados ou disponibilidade. Respeitar os limites profissionais indicados na proposta, especialmente para atividades terapêuticas complementares e espirituais.
 
 Em contas sem integração ao GitHub, o usuário deverá anexar os arquivos necessários. Nenhum GPT deve afirmar que leu o repositório se os arquivos não foram disponibilizados ou se não houver acesso real.
