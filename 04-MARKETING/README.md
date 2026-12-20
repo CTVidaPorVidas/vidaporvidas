@@ -26,3 +26,7 @@ Organizar ativos por marca, unidade, campanha e data. Categorias: identidade, ap
 - Depoimentos e imagens de pacientes exigem análise ética e autorização válida; não presumir que consentimento resolve toda restrição de publicidade em saúde.
 - Evitar direcionamento de anúncios baseado em inferência de condição de saúde.
 - Confirmar políticas atuais de cada plataforma antes de anunciar.
+
+
+## Atualização transversal — serviços e equipe terapêutica (2026-12-20)
+A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
