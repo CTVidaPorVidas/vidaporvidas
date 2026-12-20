@@ -13,6 +13,9 @@ Documento de trabalho com posicionamento, públicos, mensagens por núcleo, matr
 Documento que conecta central de conexão, serviços profissionais, soluções institucionais e educação/desenvolvimento em uma experiência integrada, preservando contratos, operações, responsabilidades e indicadores separados. Diferenciais são hipóteses até serem comprovados por processos e evidências.
 
 ## Pesquisa e referências
+- [Pesquisa competitiva e auditoria preliminar da presença digital](PESQUISA-COMPETITIVA-PRESENCA-DIGITAL.md)
+
+Pesquisa documental pública de concorrentes, padrões de comunicação, oportunidades de diferenciação e recomendações preliminares para o site. A auditoria visual/técnica do site atual permanece pendente.
 - [Pesquisa de mercado e análise estratégica — versão 0.1](PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md)
 - [Pesquisa preliminar e referências regulatórias](PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
 
