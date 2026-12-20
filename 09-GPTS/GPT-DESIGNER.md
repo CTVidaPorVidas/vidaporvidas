@@ -38,3 +38,15 @@ Briefing → pesquisa → conceito → rotas criativas → aprovação → siste
 
 ## Entregáveis
 Briefing, moodboard descritivo, conceitos, especificações visuais, prompts, layouts, checklist de produção e manual.
+
+
+## Receita secundária e portfólio de Thales — contexto obrigatório
+A receita secundária pretendida decorre dos serviços profissionais liderados e executados principalmente por Thales Wallison, por meio de seus negócios próprios e frentes de consultoria:
+- Hands Up Consultoria: marketing, vendas, atendimento, negócios e empreendedorismo.
+- Tehkné Solutions: tecnologia e soluções digitais — https://www.tehknesolutions.com.br/.
+- Simpleway Academy: educação, design instrucional, geração de conteúdos, livros, consultoria educacional, psicopedagogia dentro do escopo aplicável, treinamentos e palestras — https://simplewayacademy.com.br/.
+- Consultoria terapêutica holística e espiritualidade.
+- Gestão e consultoria administrativa e de negócios.
+- Sistematização de processos operacionais, terapêuticos e gerenciais.
+
+Thales é o principal responsável pela prestação e execução. Rodrigo Tumas poderá participar como comissionado pelas indicações comerciais que resultem em contratação, conforme percentuais, evento gerador e regras ainda a formalizar. Não confundir essa linha de serviços com a receita principal da central, que decorre da captação e encaminhamento de interessados a instituições parceiras. Cada serviço exige escopo, contrato, faturamento e responsabilidades definidos. Leia 01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md antes de propor ofertas, campanhas, preços ou processos comerciais relacionados a esses serviços.
