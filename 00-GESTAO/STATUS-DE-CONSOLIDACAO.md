@@ -53,11 +53,16 @@
 - [ ] Implementar analytics sem transmitir dados pessoais ou sensíveis.
 - [ ] Definir indicadores e linha de base.
 
-### P4 — Linha complementar de serviços
-- [ ] Organizar catálogo de serviços profissionais por público e problema atendido.
-- [ ] Definir escopo, entregáveis, capacidade, preço e custos.
-- [ ] Separar propostas, contratos, faturamento e responsabilidades de cada negócio prestador.
-- [ ] Validar qualificações e limites de serviços educacionais, psicopedagógicos, holísticos e espirituais.
+### P4 — Rede profissional de atendimentos e consultoria
+- [ ] Cadastrar a rede de terapeutas, psicanalistas e psicopedagogos, com credenciais, documentos, escopo, região, modalidade e disponibilidade.
+- [ ] Desenhar catálogo B2B para clínicas, com serviços voltados a acolhidos e familiares.
+- [ ] Desenhar catálogo B2C de atendimentos individuais e familiares para público externo, sem vínculo com clínica.
+- [ ] Definir agenda, triagem administrativa, contratação, pagamentos, faturamento e repasses.
+- [ ] Definir modelos de contrato institucional, sessão individual, sessão familiar e pacotes.
+- [ ] Definir capacidade, preço, custos, margem e indicadores separados por B2B e B2C.
+- [ ] Separar a rede de profissionais do portfólio individual de Thales e da consultoria de gestão/marketing/tecnologia.
+- [ ] Validar qualificações, limites técnicos, registros quando aplicáveis, sigilo e proteção de dados.
+- [ ] Organizar catálogo de consultoria por público e problema atendido, com escopo, entregáveis, capacidade, preço e custos.
 
 ### P5 — Formalização e GPTs (trilhas paralelas)
 - [ ] Formalizar relação societária/contratual entre participantes, poderes, responsabilidades e remuneração.
