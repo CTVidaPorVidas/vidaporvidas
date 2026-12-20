@@ -29,7 +29,9 @@
 - Configurar canais e CRM de teste.
 - Criar biblioteca de conteúdo e fluxo de aprovação.
 - Definir rotina de atualização de informações por unidade.
-- Organizar catálogo inicial da linha complementar de serviços.
+- Organizar catálogo da rede de terapeutas, psicanalistas e psicopedagogos em duas frentes: atendimento institucional B2B (acolhidos e familiares) e atendimento externo B2C (individual e familiar).
+- Mapear profissionais, credenciais, serviços, disponibilidade e capacidade.
+- Estruturar em paralelo o catálogo de consultoria de gestão, marketing, tecnologia e educação.
 
 **Entregáveis:** briefing de marca; sitemap; CRM configurado em ambiente de teste; calendário editorial; catálogo preliminar.
 
