@@ -3,101 +3,88 @@
 **Data da revisão:** 2026-12-20  
 **Repositório:** https://github.com/CTVidaPorVidas/vidaporvidas  
 **Branch:** `main`  
-**Natureza deste documento:** fotografia documental do que foi conferido nesta revisão; não substitui contratos, cadastros oficiais ou validação jurídica.
+**Direção atual:** estruturar o negócio completo e sua apresentação; formalização entre participantes permanece em trilha separada.
 
-## 1. Estado confirmado no repositório
+## 1. Estado documental confirmado
+- Repositório mantém a estrutura principal de gestão, estratégia, marca, unidades, marketing, tecnologia, atendimento, análise, governança e GPTs.
+- Oito perfis GPT estão documentados.
+- DOCX curricular original e versão Markdown estão publicados.
+- Vida por Vidas está descrita como central independente.
+- Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
+- Há duas linhas distintas: atividade principal de conexão/encaminhamento e serviços profissionais complementares.
+- Criado o documento [Plano de negócio e apresentação institucional](../01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md), versão de trabalho 0.1.
 
-- Estrutura documental principal mantida.
-- DOCX original do currículo e proposta de parceria de Thales publicado em `01-ESTRATEGIA/CURRÍCULO E PROPOSTA DE PARCERIA PROFISSIONAL - THALES.docx`.
-- Versão Markdown correspondente publicada em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`.
-- README principal, índice estratégico, contexto mestre, equipe, portfólio, histórico e changelog alinhados ao documento curricular.
-- Oito perfis de GPT mantidos e com referência à fonte curricular oficial:
-  - Coordenador
-  - Estrategista
-  - Designer
-  - Social Media
-  - SEO
-  - Desenvolvedor
-  - Analista
-  - Atendimento e Comercial
-- Modelo central documentado como central independente de CTs e instituições parceiras.
-- Unidades-base identificadas: Projeto Lázaro, A Chave e Nova Jornada.
-- Receita principal pretendida da central distinguida da receita secundária dos serviços profissionais de Thales.
+## 2. Premissas do negócio a preservar
+1. A central conecta pessoas interessadas e instituições parceiras; não é proprietária, filial, mantenedora ou administradora das unidades.
+2. A instituição identificada é responsável por sua própria operação, avaliação, admissão e prestação dos serviços.
+3. A receita principal pretendida decorre da captação e do encaminhamento, mas sua forma de remuneração depende de validação jurídica, contábil e regulatória.
+4. A receita complementar decorre de serviços profissionais de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos, com contratação separada.
+5. Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
+6. Abrangência inicial pretendida: São Paulo, especialmente Grande São Paulo e litoral, limitada à cobertura real das instituições.
+7. Não transformar informações declaradas em comprovação de licenças, qualificações, capacidade, resultados ou disponibilidade.
 
-## 2. Decisões e informações que devem permanecer consistentes
+## 3. Prioridades atuais — negócio
+### P0 — Plano empresarial e validação da proposta
+- [ ] Refinar proposta de valor e segmentos prioritários.
+- [ ] Pesquisar mercado, demanda, alternativas e concorrência.
+- [ ] Validar necessidades de pessoas/familiares e instituições por entrevistas.
+- [ ] Definir escopo do piloto, regiões e critérios de sucesso.
+- [ ] Elaborar estrutura de custos, orçamento e cenários financeiros.
 
-1. Vida por Vidas é uma central independente; não descrever como proprietária, filial, mantenedora ou administradora das unidades.
-2. A atividade principal pretendida é captar e encaminhar interessados para instituições parceiras, com remuneração a validar jurídica e contabilmente.
-3. A frente secundária é composta por serviços profissionais de Thales, por meio da Hands Up Consultoria, Tehkné Solutions, Simpleway Academy e frentes de consultoria terapêutica/espiritual, administrativa e gerencial.
-4. Thales é o principal responsável pela execução dos serviços de seu portfólio. Rodrigo poderá receber comissão por indicações que resultem em contratação, mas percentuais e regras ainda não foram definidos.
-5. Thales também informa atuar profissionalmente nas unidades, especialmente no Projeto Lázaro; essa atividade deve permanecer separada da operação de intermediação da central.
-6. Os rótulos Funcionário 1, 2 e 3 são identificadores operacionais, não prova de vínculo empregatício ou societário.
-7. Informações sobre formação, experiência e certificações são declarações profissionais; não criar comprovações, registros, resultados ou datas que não estejam documentados.
+### P1 — Rede e oferta institucional
+- [ ] Confirmar razão social, CNPJ, endereço e natureza jurídica de cada unidade.
+- [ ] Confirmar classificação, serviços, responsáveis, licenças e documentação aplicáveis.
+- [ ] Confirmar modalidades, critérios administrativos, área de atendimento, capacidade e disponibilidade.
+- [ ] Definir rotina de atualização de valores, vagas e condições.
+- [ ] Formalizar autorização para marcas, fotos, vídeos e materiais.
 
-## 3. Dados curriculares alinhados ao DOCX recebido
+### P2 — Operação e experiência
+- [ ] Mapear jornada real de contato, atendimento e encaminhamento.
+- [ ] Definir protocolo de acolhimento inicial e transparência da central.
+- [ ] Aprovar CRM mínimo, acessos, retenção e compartilhamento de dados.
+- [ ] Definir confirmação de recebimento, acompanhamento administrativo e reclamações.
+- [ ] Testar operação piloto e medir gargalos.
 
-- Tecnologia e software: mais de 8 anos.
-- Agências de marketing e publicidade: mais de 7 anos.
-- Gestão, marketing e vendas: mais de 5 anos.
-- Ensino de inglês e criação de cursos/livros: mais de 5 anos.
-- Ministério Amor e Verdade: 3 anos de atuação relatada como pastor e professor teológico.
-- Terapia holística: certificação informada pela FEBRACI em terapia holística e dependência química, com 3 anos de experiência relatada em instituições religiosas e atendimento autônomo.
-- Formação: bacharelado em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia.
+### P3 — Marca, aquisição e tecnologia
+- [ ] Auditar o website existente e os ativos digitais.
+- [ ] Definir posicionamento, identidade e arquitetura do site.
+- [ ] Preparar conteúdo informativo, SEO local e canais de contato.
+- [ ] Validar políticas de plataformas e capacidade antes de mídia paga.
+- [ ] Implementar analytics sem transmitir dados pessoais ou sensíveis.
+- [ ] Definir indicadores e linha de base.
 
-## 4. Pendências prioritárias
+### P4 — Linha complementar de serviços
+- [ ] Organizar catálogo de serviços profissionais por público e problema atendido.
+- [ ] Definir escopo, entregáveis, capacidade, preço e custos.
+- [ ] Separar propostas, contratos, faturamento e responsabilidades de cada negócio prestador.
+- [ ] Validar qualificações e limites de serviços educacionais, psicopedagógicos, holísticos e espirituais.
 
-### P0 — Formalização e segurança do modelo
-- [ ] Formalizar por escrito a relação entre Thales e Rodrigo na Vida por Vidas, incluindo participação, poderes, responsabilidades, remuneração e propriedade intelectual.
-- [ ] Obter revisão jurídica e contábil do modelo de remuneração por captação/encaminhamento.
-- [ ] Definir contratos de parceria/intermediação com as unidades.
-- [ ] Definir a política de comissão de Rodrigo sobre indicações dos serviços profissionais de Thales.
-- [ ] Definir contratante, faturamento, impostos, escopo e responsabilidade de cada negócio/serviço.
+### P5 — Formalização e GPTs (trilhas paralelas)
+- [ ] Formalizar relação societária/contratual entre participantes, poderes, responsabilidades e remuneração.
+- [ ] Validar contratos e remuneração da atividade principal.
+- [ ] Sincronizar manualmente os arquivos dos oito GPTs em suas configurações, quando houver acesso.
+- [ ] Manter histórico e contexto mestre atualizados.
 
-### P1 — Cadastro das unidades
-- [ ] Confirmar razão social, CNPJ, endereço, cidade e natureza jurídica de cada unidade.
-- [ ] Confirmar classificação institucional e serviços efetivamente prestados.
-- [ ] Confirmar responsáveis técnicos, licenças, autorizações e modalidades.
-- [ ] Confirmar critérios administrativos, área de atendimento, capacidade e disponibilidade.
-- [ ] Obter autorização formal para uso de marca, fotos, vídeos e demais materiais.
-
-### P2 — Operação e atendimento
-- [ ] Mapear o fluxo atual de captação, atendimento, validação e encaminhamento.
-- [ ] Aprovar CRM mínimo, acesso, retenção e base legal para compartilhamento de dados.
-- [ ] Definir procedimento para confirmar vagas, valores, transporte e condições antes de divulgar.
-- [ ] Definir responsável e frequência de atualização de informações por unidade.
-- [ ] Validar mensagens de transparência sobre a função independente da central.
-
-### P3 — Marca, marketing e tecnologia
-- [ ] Auditar o website existente e decidir se será evoluído ou reconstruído.
-- [ ] Aprovar posicionamento, identidade visual e arquitetura de marca.
-- [ ] Completar inventário de ativos e autorizações.
-- [ ] Validar calendário editorial e fluxo de revisão técnica.
-- [ ] Verificar políticas atuais de anúncios e elegibilidade antes de mídia paga.
-- [ ] Definir indicadores e linha de base antes de estabelecer metas numéricas.
-
-### P4 — GPTs e documentação
-- [ ] Sincronizar manualmente as instruções atualizadas nos oito GPTs personalizados, quando houver acesso às respectivas configurações.
-- [ ] Anexar o contexto mestre, protocolo de continuidade e perfil especializado em cada GPT, conforme procedimento de inicialização.
-- [ ] Revisar este status após cada etapa concluída e registrar evidências no histórico.
-- [ ] Não marcar tarefas como concluídas apenas porque foram descritas em um chat ou sugeridas por um GPT.
+## 4. Informações profissionais documentadas
+O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estratégica. As experiências e qualificações são declarações documentais; não criar registros, comprovações, resultados ou escopos não confirmados.
 
 ## 5. Guardrails permanentes
-
 - Não incluir dados pessoais ou clínicos de pacientes no repositório, CRM de marketing, GPTs, pixels ou públicos de anúncios.
 - Não diagnosticar, prescrever, decidir admissões ou prometer resultados clínicos.
 - Não apresentar atividades holísticas ou espirituais como substitutas de atendimento médico ou psicológico.
-- Não publicar vagas, preços, serviços, licenças, qualificações ou resultados sem confirmação atual e responsável identificado.
+- Não divulgar vagas, preços, serviços, licenças, qualificações ou resultados sem confirmação atual e responsável identificado.
 - Não usar imagens de pessoas acolhidas sem avaliação de autorização, finalidade, contexto e regras aplicáveis.
-- Distinguir fato confirmado, informação declarada, proposta, hipótese e pendência.
+- Distinguir fato informado, decisão confirmada, proposta, hipótese e pendência.
 - A aprovação final de decisões, orçamento, compromissos e publicações sensíveis pertence aos responsáveis humanos.
 
 ## 6. Próxima sequência recomendada
+1. Desenvolver pesquisa de mercado e validação da proposta de valor.
+2. Completar o cadastro das unidades-base.
+3. Desenhar a operação, CRM e política de dados.
+4. Construir orçamento e modelo financeiro.
+5. Auditar e desenvolver marca, site e aquisição.
+6. Executar piloto controlado e medir.
+7. Refinar e preparar apresentação executiva.
+8. Tratar formalização societária e acordos pessoais na trilha própria, sem transformar isso no foco do plano empresarial.
 
-1. Formalização do modelo e dos papéis.
-2. Cadastro e validação das três unidades-base.
-3. Desenho do fluxo comercial e CRM com privacidade desde a origem.
-4. Auditoria de site, marca e ativos.
-5. Implantação de conteúdo e aquisição orgânica.
-6. Medição, revisão e expansão gradual.
-
-**Regra de atualização:** sempre registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação.
+**Regra de atualização:** registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação.
