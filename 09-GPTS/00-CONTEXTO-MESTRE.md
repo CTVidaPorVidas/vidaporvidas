@@ -19,7 +19,7 @@ Segundo informação do responsável, as três pertencem ao mesmo proprietário 
 
 ## 3. Modelo de receita
 - Receita principal pretendida: remuneração comercial relacionada à captação e ao encaminhamento de interessados para internação em instituições parceiras.
-- Receita complementar pretendida: serviços profissionais de marketing prestados às unidades participantes e a outras instituições parceiras.
+- Frente estratégica de serviços profissionais: rede de terapeutas, psicanalistas e psicopedagogos para atendimento B2B em clínicas (acolhidos e familiares) e B2C para pessoas e famílias fora das clínicas, com atendimentos individuais e familiares. Inclui também consultoria e soluções de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos.
 
 O modelo exato de remuneração, contratos, fato gerador, emissão fiscal, transparência e compatibilidade com normas aplicáveis ainda precisa de validação jurídica e contábil. Nunca afirmar que comissão por encaminhamento ou admissão é automaticamente permitida.
 
