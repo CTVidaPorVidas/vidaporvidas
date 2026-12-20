@@ -2,6 +2,11 @@
 
 # Estratégia e modelo de negócio
 
+## Arquitetura integrada e diferenciais
+- [Arquitetura do ecossistema e diferenciais competitivos](ARQUITETURA-DO-ECOSSISTEMA-E-DIFERENCIAIS.md)
+
+Documento que conecta central de conexão, serviços profissionais, soluções institucionais e educação/desenvolvimento em uma experiência integrada, preservando contratos, operações, responsabilidades e indicadores separados. Diferenciais são hipóteses até serem comprovados por processos e evidências.
+
 ## Pesquisa e referências
 - [Pesquisa de mercado e análise estratégica — versão 0.1](PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md)
 - [Pesquisa preliminar e referências regulatórias](PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
