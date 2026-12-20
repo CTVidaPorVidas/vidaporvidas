@@ -78,3 +78,17 @@ A receita secundária pretendida decorre dos serviços profissionais liderados e
 - Sistematização de processos operacionais, terapêuticos e gerenciais.
 
 Thales é o principal responsável pela prestação e execução. Rodrigo Tumas poderá participar como comissionado pelas indicações comerciais que resultem em contratação, conforme percentuais, evento gerador e regras ainda a formalizar. Não confundir essa linha de serviços com a receita principal da central, que decorre da captação e encaminhamento de interessados a instituições parceiras. Cada serviço exige escopo, contrato, faturamento e responsabilidades definidos. Leia 01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md antes de propor ofertas, campanhas, preços ou processos comerciais relacionados a esses serviços.
+
+
+## Perfil profissional ampliado de Thales Wallison — informações declaradas
+Thales apresenta experiência multidisciplinar e formação nas seguintes frentes. Trate estas informações como declarações fornecidas pelo próprio profissional, sem inventar datas, empresas, clientes, resultados, certificações adicionais ou registros não apresentados.
+
+- **Tehkné Solutions — tecnologia e soluções digitais:** mais de 7 anos de experiência em agências e empresas de software, com atuação relatada como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
+- **Simpleway Academy — educação:** mais de 5 anos como professor de inglês e experiência na criação de cursos e livros didáticos.
+- **Ministério Amor e Verdade — espiritualidade e teologia:** fundador/criador do ministério cristão, com atuação relatada como pastor e professor de teologia por 3 anos. Não presumir URL oficial; confirmar endereço antes de divulgar.
+- **Hands Up Consultoria — gestão, marketing e vendas:** mais de 5 anos de experiência em gestão, marketing e vendas.
+- **Terapeuta Thales — atuação terapêutica:** certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica; 3 anos de experiência como terapeuta em instituições religiosas e em atendimento autônomo. Descrever com precisão a certificação e seus limites; não apresentar essa formação como habilitação médica, psicológica ou autorização para diagnóstico/prescrição.
+- **Formação acadêmica:** bacharelado em Administração; MBI em Gestão de Projetos e Metodologias Ágeis; pós-graduação em Psicopedagogia.
+- **Formação complementar:** diversos cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+
+Ao elaborar propostas, currículos, apresentações ou ofertas, valorize a integração dessas competências. Diferencie formação acadêmica, certificações, cursos livres e experiência prática. Não invente instituições de ensino, datas de conclusão, registros profissionais, nomes de clientes ou resultados mensuráveis. Consulte 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md e 01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md.
