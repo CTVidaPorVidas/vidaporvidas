@@ -67,3 +67,10 @@
 - Registrada a publicação da Portaria MDS nº 1.233/2026 para CTs contratadas pelo Ministério, com cuidado para não generalizar seu escopo a todas as instituições.
 - Registrada a orientação da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024, incluindo a importância de diferenciar CTs de clínicas médicas e verificar licenciamento local.
 - Mantida como pendente a pesquisa de mercado regional, o mapeamento de concorrentes e a análise jurídica do modelo de remuneração.
+
+## 2026-12-20 — Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos
+- Criado 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md como documento próprio da frente de serviços profissionais.
+- Ampliado o plano de negócio para refletir dois mercados: B2B institucional (clínicas, acolhidos e familiares) e B2C externo (atendimentos individuais e familiares sem vínculo com clínica).
+- Diferenciada a rede de profissionais do portfólio individual de Thales e da receita principal de encaminhamento de internação.
+- Atualizados modelo de negócio, portfólio profissional, plano mestre, status, roadmap, atendimento/CRM, indicadores, contexto mestre e índices do repositório.
+- Mantidas como pendentes a quantidade e validação dos profissionais, credenciais, disponibilidade, capacidade, preços, contratos, faturamento, repasses e margens.
