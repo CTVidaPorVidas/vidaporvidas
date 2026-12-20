@@ -212,3 +212,34 @@ Todos devem:
 8. Manter a formalização dos participantes em trilha paralela.
 
 **Regra documental:** esta auditoria consolida o estado recuperado em 20/12/2026. Se houver divergência com textos antigos, usar a data e o status da decisão: este documento orienta a interpretação atual, mas não apaga o histórico nem transforma propostas em decisões aprovadas.
+
+
+## 14. Verificação adicional do repositório — 20/12/2026
+
+### Estado técnico verificado
+- Repositório privado: `CTVidaPorVidas/vidaporvidas`.
+- Branch padrão: `main`.
+- HEAD verificado durante esta revisão: `45043970578c88934a6f7c0a95e85ef16802961c`.
+- Árvore recursiva da branch contém **49 arquivos** distribuídos em 10 diretórios.
+- Foram localizados os oito perfis GPT esperados: Coordenador, Estrategista, Designer, Social Media, SEO, Desenvolvedor, Analista e Atendimento Comercial.
+- Foram localizados o currículo de Thales em DOCX e Markdown e o plano de negócios de Rodrigo Tumas em DOCX.
+- O catálogo comercial está estruturado por ofertas B2B, B2C e soluções profissionais; a matriz de profissionais e a validação das ofertas continuam pendentes.
+
+### Achados da revisão de consistência
+1. O documento de auditoria já existia na branch `main`; esta revisão é um complemento, não uma segunda auditoria independente.
+2. O contexto mestre e o README da central de GPTs continham duas cópias idênticas da seção “Regra de organização da oferta — prioridade aos serviços”. Foi removida uma cópia de cada, preservando a regra e o histórico.
+3. O catálogo comercial descreve categorias e processos, mas ainda não comprova disponibilidade real, preço, capacidade, credenciais ou profissionais atribuídos a cada oferta. Manter os serviços como catálogo em desenvolvimento até validação.
+4. As fichas de Projeto Lázaro, A Chave e Nova Jornada ainda apresentam campos institucionais importantes como pendentes. A existência das fichas não equivale a verificação cadastral, documental ou regulatória das unidades.
+5. Marca, inventário de ativos, tecnologia, CRM e governança estão documentados em nível inicial. Auditoria técnica do site, validação de titularidade/autorizações, orçamento, modelo financeiro e implantação operacional permanecem tarefas abertas.
+6. A árvore contém 49 arquivos, não 43. A contagem de 43 mencionada em mensagem anterior não deve ser reutilizada como número atual.
+
+### Limites mantidos
+Esta revisão conferiu o conteúdo acessível no contexto do projeto, o arquivo de continuidade fornecido e a árvore/documentos do repositório. Não houve acesso integral a todos os chats históricos, grupos de WhatsApp, agenda de contatos, nem aos sistemas internos de configuração dos GPTs. Portanto, não declarar que todas essas fontes foram integralmente examinadas.
+
+### Próxima sequência de trabalho
+1. Validar o catálogo serviço a serviço (escopo, público, executor compatível, requisitos, preço, custos, capacidade e modalidade).
+2. Completar fichas das três unidades com documentos e confirmações datadas.
+3. Auditar o site e os ativos digitais, incluindo propriedade, formulários, privacidade, SEO e conversão.
+4. Construir orçamento e modelo financeiro com premissas reais.
+5. Mapear jornada, CRM e regras de dados minimizados.
+6. Sincronizar manualmente os oito GPTs personalizados, se essa atualização for desejada.
