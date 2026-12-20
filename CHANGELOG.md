@@ -1,11 +1,17 @@
 # Changelog
 
+## 2026-12-20 — Revisão do currículo e proposta profissional de Thales
+- Atualizada a versão Markdown de referência conforme o DOCX revisado recebido nesta etapa.
+- Corrigido o tempo declarado de experiência em tecnologia para mais de 8 anos.
+- Registradas as seis frentes da proposta e as quatro etapas de trabalho, preservando o caráter inicial e sujeito a negociação.
+- Atualizados o índice principal e a orientação da central de GPTs para consultar a versão curricular consolidada.
+- Mantidas as ressalvas sobre comprovação de qualificações, limites de atuação e necessidade de formalização contratual.
+
 ## 2026-12-20 — Currículo-proposta e perfil profissional de Thales
 - Criado o currículo-proposta de parceria profissional para apresentação à coordenação e ao proprietário das três unidades-base.
 - Registradas experiências declaradas em tecnologia, educação, teologia/espiritualidade, gestão, marketing, vendas e atuação terapêutica complementar.
 - Registradas formação acadêmica, certificação FEBRACI e cursos livres, com ressalvas de comprovação e limites profissionais.
 - Atualizados portfólio, contexto mestre e os oito perfis GPT para utilizar as novas informações sem inventar credenciais ou resultados.
-
 
 ## 2026-12-20 — Portfólio profissional e receita secundária
 - Corrigido o enquadramento da receita secundária: serviços profissionais liderados e executados principalmente por Thales Wallison.
@@ -14,7 +20,6 @@
 - Criado `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md` e atualizado o contexto mestre, documentos de gestão e os oito perfis GPT.
 - Mantida a distinção entre receita principal da central (captação/encaminhamento) e receita secundária (serviços profissionais).
 
-
 ## 2026-12-20 — Modelo independente e unidades-base
 - Registrado que Vida por Vida é uma central independente de CTs, não uma rede proprietária ou administradora das unidades.
 - Identificadas Projeto Lázaro, A Chave e Nova Jornada como unidades-base iniciais, informadas como pertencentes ao mesmo proprietário.
@@ -22,7 +27,6 @@
 - Documentada a receita principal pretendida por captação/encaminhamento e a frente complementar de serviços de marketing, sujeitas a validação jurídica e contábil.
 - Criados registros individuais das três unidades e documento de separação entre atuação profissional nas unidades e operação da central.
 - Atualizados contexto mestre e perfis GPT para preservar o modelo de negócio e os papéis.
-
 
 ## 2026-12-19 — Segunda etapa: operacionalização inicial
 - Criado quadro de execução com prioridades, dependências e critérios de conclusão.
