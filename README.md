@@ -1,9 +1,11 @@
-# Vida por Vida — Base central do projeto
+# Vida por Vidas — Base central do projeto
 
-> Repositório oficial de estratégia, operação, marca, tecnologia e conhecimento dos GPTs do projeto Vida por Vida.
+> Repositório oficial de estratégia, operação, marca, tecnologia e conhecimento dos GPTs do projeto Vida por Vidas.
 
 ## Objetivo
-Construir uma operação central de presença digital, comunicação, orientação inicial e captação responsável para unidades participantes, começando pelo estado de São Paulo, com foco inicial na Grande São Paulo e no litoral.
+Construir um negócio completo de central independente de relacionamento, informação e conexão entre pessoas que procuram apoio para tratamento relacionado à dependência química e instituições parceiras verificadas. O foco inicial é o estado de São Paulo, especialmente Grande São Paulo e litoral, condicionado à cobertura real das instituições.
+
+A prioridade atual é estruturar o negócio — proposta de valor, mercado, rede, operação, receitas, custos, tecnologia, marketing, indicadores e plano de expansão — para produzir um projeto consistente e apresentável. A formalização entre participantes será conduzida em trilha separada.
 
 Este repositório é a **fonte central de verdade** do projeto. Conversas com GPTs são ambientes de trabalho; decisões consolidadas devem ser registradas aqui.
 
@@ -16,6 +18,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 6. Ao concluir, solicite um relatório de continuidade no padrão `09-GPTS/MODELO-PASSAGEM.md`.
 
 ## Navegação
+- [Plano de negócio e apresentação institucional](01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md)
 - [Visão geral](00-GESTAO/VISAO-GERAL.md)
 - [Status de consolidação e pendências](00-GESTAO/STATUS-DE-CONSOLIDACAO.md)
 - [Plano mestre](00-GESTAO/PLANO-MESTRE.md)
@@ -46,7 +49,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Central de GPTs](09-GPTS/README.md)
 
 ## Estado do repositório
-Repositório privado, branch principal `main`. A documentação inicial e os primeiros instrumentos operacionais foram publicados. O conteúdo representa o conhecimento recuperado das conversas e decisões relatadas, não uma auditoria independente de todas as operações. Itens não confirmados permanecem marcados como **PENDENTE**, **PROPOSTA** ou **A VALIDAR**.
+Repositório privado, branch principal `main`. O conteúdo representa o conhecimento recuperado das conversas e decisões relatadas, não uma auditoria independente de todas as operações. Itens não confirmados permanecem marcados como **PENDENTE**, **PROPOSTA** ou **A VALIDAR**.
 
 ## Princípios
 - A pessoa responsável pelo projeto mantém autoridade sobre decisões e aprovações.
