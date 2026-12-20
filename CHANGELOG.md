@@ -61,3 +61,9 @@
 - Atualizado o contexto mestre dos GPTs com a diretriz de focar no negócio, mantendo formalização entre participantes como trilha separada.
 - Registrada a decisão no histórico.
 - Mantidas como hipóteses ou pendências as informações de mercado, projeções, preços, custos, capacidade, remuneração, enquadramento jurídico e metas.
+
+## 2026-12-20 — Pesquisa preliminar de mercado e referências regulatórias
+- Criado 01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md com fontes públicas do MDS, Anvisa, CONAD e IPEA.
+- Registrada a publicação da Portaria MDS nº 1.233/2026 para CTs contratadas pelo Ministério, com cuidado para não generalizar seu escopo a todas as instituições.
+- Registrada a orientação da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024, incluindo a importância de diferenciar CTs de clínicas médicas e verificar licenciamento local.
+- Mantida como pendente a pesquisa de mercado regional, o mapeamento de concorrentes e a análise jurídica do modelo de remuneração.
