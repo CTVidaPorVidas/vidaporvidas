@@ -131,3 +131,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Diferenciais são metas a desenvolver e comprovar; não foram declaradas capacidades já implantadas.
 - Mantidos os limites da central, a separação operacional/financeira/contratual dos núcleos e a vedação a promessas de vaga, cura ou resultados.
 - Não foram iniciados cadastros de profissionais, coleta de informações societárias ou negociações/confirmações de parcerias; permanecem reservados para fase posterior.
+
+
+## Pesquisa competitiva e presença digital — 2026-12-20
+- Após autorização expressa para busca na web (“AS”), realizada pesquisa documental de plataformas comparáveis e comunicação pública no segmento de clínicas de recuperação e orientação familiar.
+- Criado `01-ESTRATEGIA/PESQUISA-COMPETITIVA-PRESENCA-DIGITAL.md`, com análise de Busca Clínicas, Ache Clínicas, Busca de Tratamento, Busca de Clínicas de Recuperação, Grupo Buscando Vidas e Grupo ViDA.
+- Padrões recorrentes observados: WhatsApp/contato rápido, orientação familiar, catálogo e comparação, cobertura geográfica, conteúdo SEO e alegações autodeclaradas de experiência, volume e resultados.
+- O endereço `https://vidaporvidastratamentos.lovable.app/` não retornou conteúdo legível/indexado na ferramenta de pesquisa. Isso não comprova que esteja fora do ar; a auditoria visual e técnica permanece pendente.
+- Oportunidade estratégica registrada: diferenciar o Vida por Vidas por clareza de papéis, informação verificável, conexão autorizada e ecossistema de quatro núcleos, sem alegar capacidades ainda não comprovadas.
+- Não foram iniciados cadastros de profissionais, coleta societária ou negociação/confirmação de parcerias.
