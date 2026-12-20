@@ -2,6 +2,11 @@
 
 # Estratégia e modelo de negócio
 
+## Posicionamento e comunicação
+- [Mapa estratégico de posicionamento e comunicação](MAPA-ESTRATEGICO-POSICIONAMENTO-COMUNICACAO.md)
+
+Documento de trabalho com posicionamento, públicos, mensagens por núcleo, matriz de alegações, canais, pilares editoriais, calendário piloto, jornada digital e indicadores. As ofertas específicas permanecem condicionadas à validação.
+
 ## Arquitetura integrada e diferenciais
 - [Arquitetura do ecossistema e diferenciais competitivos](ARQUITETURA-DO-ECOSSISTEMA-E-DIFERENCIAIS.md)
 
