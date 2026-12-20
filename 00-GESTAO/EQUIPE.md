@@ -48,3 +48,16 @@ Projeto Lázaro, A Chave e Nova Jornada são as três instituições indicadas c
 - A central deve validar a informação antes de divulgar ou encaminhar.
 - A decisão de admissão e a prestação do serviço são da instituição responsável, conforme as regras aplicáveis.
 - A formalização societária, trabalhista, comercial e contratual deve ser revisada por profissionais competentes.
+
+
+## Negócios próprios de Thales e prestação de serviços
+Thales informa ser proprietário da **Tehkné Solutions** (https://www.tehknesolutions.com.br/) e da **Simpleway Academy** (https://simplewayacademy.com.br/), além de ser responsável pela **Hands Up Consultoria**, focada em marketing, vendas, atendimento, negócios e empreendedorismo.
+
+Esses negócios e frentes compõem a receita secundária pretendida por meio de serviços prestados às unidades e a outras instituições:
+- Hands Up Consultoria: marketing, vendas, atendimento, negócios e empreendedorismo.
+- Tehkné Solutions: tecnologia e soluções digitais.
+- Simpleway Academy: educação, design instrucional, conteúdos, livros, consultoria educacional, psicopedagogia dentro do escopo aplicável, treinamentos e palestras.
+- Consultoria terapêutica holística e espiritualidade.
+- Gestão, consultoria administrativa e de negócios e sistematização de processos operacionais, terapêuticos e gerenciais.
+
+Thales é o principal responsável pela execução dos serviços. Rodrigo poderá receber comissão pelas indicações comerciais que resultem em contratação. Percentuais, fato gerador, regras, contratos e faturamento permanecem pendentes. Consultar `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
