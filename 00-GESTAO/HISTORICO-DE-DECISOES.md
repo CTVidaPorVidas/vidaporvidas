@@ -122,3 +122,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Conclusões iniciais: não há base suficiente para TAM/SAM/SOM, custo de aquisição, taxas de conversão, receita provável ou comissão por encaminhamento; estes pontos seguem sem validação. Diferencial em teste: informação verificável, transparência do papel da central e conexão autorizada.
 - Mantida a decisão de não coletar nesta etapa dados de profissionais, informações societárias ou confirmação/negociação de parcerias.
 - Próximas pesquisas: aprofundar SEO e procura regional, auditar o site, validar necessidades por entrevistas sem dados clínicos identificáveis e estruturar cenários financeiros com premissas explícitas.
+
+
+## Mapa estratégico de posicionamento e comunicação — etapa aprovada (2026-12-20)
+- Após aprovação expressa do responsável (“AS”), criado `01-ESTRATEGIA/MAPA-ESTRATEGICO-POSICIONAMENTO-COMUNICACAO.md`, versão 0.1.
+- O mapa traduz a arquitetura dos quatro núcleos em posicionamento, públicos, mensagens, matriz de alegações, canais, pilares editoriais, calendário piloto, jornada digital e indicadores.
+- A assinatura institucional “conexão, cuidado e desenvolvimento” e a declaração de posicionamento permanecem propostas em teste, não decisões finais de marca.
+- Diferenciais são metas a desenvolver e comprovar; não foram declaradas capacidades já implantadas.
+- Mantidos os limites da central, a separação operacional/financeira/contratual dos núcleos e a vedação a promessas de vaga, cura ou resultados.
+- Não foram iniciados cadastros de profissionais, coleta de informações societárias ou negociações/confirmações de parcerias; permanecem reservados para fase posterior.
