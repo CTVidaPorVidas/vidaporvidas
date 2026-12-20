@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-20 — Portfólio profissional e receita secundária
+- Corrigido o enquadramento da receita secundária: serviços profissionais liderados e executados principalmente por Thales Wallison.
+- Registradas Hands Up Consultoria (marketing, vendas, atendimento, negócios e empreendedorismo), Tehkné Solutions (tecnologia), Simpleway Academy (educação e serviços correlatos), consultoria terapêutica holística/espiritual, gestão administrativa e sistematização de processos.
+- Registrada a participação de Rodrigo como comissionado por indicações que resultem em contratação, com regras e percentuais pendentes.
+- Criado `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md` e atualizado o contexto mestre, documentos de gestão e os oito perfis GPT.
+- Mantida a distinção entre receita principal da central (captação/encaminhamento) e receita secundária (serviços profissionais).
+
+
 ## 2026-12-20 — Modelo independente e unidades-base
 - Registrado que Vida por Vida é uma central independente de CTs, não uma rede proprietária ou administradora das unidades.
 - Identificadas Projeto Lázaro, A Chave e Nova Jornada como unidades-base iniciais, informadas como pertencentes ao mesmo proprietário.
