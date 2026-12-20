@@ -23,6 +23,12 @@
 - Nenhuma oferta específica, disponibilidade, preço, credencial, resultado ou parceria foi liberada por esta etapa; anúncios específicos dependem de validação.
 - Mantida a decisão de reservar cadastros de profissionais, formalização societária e negociações/confirmações de parcerias para fase posterior.
 
+## Atualização — pesquisa competitiva e presença digital (2026-12-20)
+- Criado `01-ESTRATEGIA/PESQUISA-COMPETITIVA-PRESENCA-DIGITAL.md`, com análise documental pública de plataformas comparáveis, padrões de comunicação, oportunidades de diferenciação e recomendações para arquitetura do site.
+- O endereço atual informado do site não retornou conteúdo legível/indexado na ferramenta de pesquisa; isso não comprova indisponibilidade. Auditoria visual, técnica, mobile, SEO e conversão permanece pendente de acesso navegável ou material visual.
+- A pesquisa identificou padrões recorrentes de catálogo, comparação, WhatsApp, orientação familiar, atendimento 24h e alegações de experiência/resultado. Métricas dos concorrentes foram tratadas como autodeclaradas.
+- Próximo foco: inventário do site, jornada de contato, arquitetura de páginas e wireframe textual da página inicial.
+
 ## 2. Premissas do negócio a preservar
 1. A central conecta pessoas interessadas e instituições parceiras; não é proprietária, filial, mantenedora ou administradora das unidades.
 2. A instituição identificada é responsável por sua própria operação, avaliação, admissão e prestação dos serviços.
