@@ -21,7 +21,7 @@ Cada arquivo GPT é um perfil de instruções que pode ser copiado para as instr
 - GPT-ATENDIMENTO-COMERCIAL.md
 
 ## Contexto complementar obrigatório
-Para tarefas relacionadas a serviços, ofertas, marketing, tecnologia, educação, consultoria ou operação das unidades, consultar também `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
+Para tarefas relacionadas à rede de terapeutas, psicanalistas e psicopedagogos, atendimentos B2B/B2C, serviços individuais/familiares ou programas institucionais, consultar obrigatoriamente `01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md`. Para tarefas relacionadas ao portfólio individual de Thales, marketing, tecnologia, educação e consultoria, consultar também `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`. Não confundir a rede de profissionais com as qualificações individuais de Thales.
 
 Para currículos, apresentações profissionais, experiência, formação e proposta de parceria de Thales, consultar a fonte canônica `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Não utilizar versões resumidas antigas quando divergirem do documento atualizado.
 
