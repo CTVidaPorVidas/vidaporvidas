@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20 — Currículo-proposta e perfil profissional de Thales
+- Criado o currículo-proposta de parceria profissional para apresentação à coordenação e ao proprietário das três unidades-base.
+- Registradas experiências declaradas em tecnologia, educação, teologia/espiritualidade, gestão, marketing, vendas e atuação terapêutica complementar.
+- Registradas formação acadêmica, certificação FEBRACI e cursos livres, com ressalvas de comprovação e limites profissionais.
+- Atualizados portfólio, contexto mestre e os oito perfis GPT para utilizar as novas informações sem inventar credenciais ou resultados.
+
+
 ## 2026-12-20 — Portfólio profissional e receita secundária
 - Corrigido o enquadramento da receita secundária: serviços profissionais liderados e executados principalmente por Thales Wallison.
 - Registradas Hands Up Consultoria (marketing, vendas, atendimento, negócios e empreendedorismo), Tehkné Solutions (tecnologia), Simpleway Academy (educação e serviços correlatos), consultoria terapêutica holística/espiritual, gestão administrativa e sistematização de processos.
