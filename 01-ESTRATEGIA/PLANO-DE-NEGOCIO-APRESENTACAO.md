@@ -12,7 +12,7 @@ A central organiza a jornada inicial: presença digital, geração de contatos, 
 
 O projeto começa com relacionamento com três unidades-base informadas — Projeto Lázaro, A Chave e Nova Jornada — e tem foco geográfico inicial no estado de São Paulo, especialmente Grande São Paulo e litoral, sempre limitado à cobertura efetiva de cada instituição.
 
-O negócio possui uma segunda frente complementar: serviços profissionais de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e sistematização de processos para instituições e outros clientes. Essa frente deve ter catálogo, contratação, execução e faturamento próprios, separados da atividade central de conexão e encaminhamento.
+O negócio possui uma segunda frente complementar: serviços profissionais de gestão, marketing, vendas, atendimento, tecnologia, educação, serviços de terapia holística, psicanalise, psicopedagogia e treinamento e sistematização de processos para instituições e outros clientes. Essa frente deve ter catálogo, contratação, execução e faturamento próprios, separados da atividade central de conexão e encaminhamento.
 
 ## 2. Oportunidade e problema atendido
 
