@@ -15,12 +15,23 @@ A principal fonte de receita pretendida pela Vida por Vida é a remuneração co
 
 A forma de remuneração, o evento gerador, valores, emissão fiscal, contratos, transparência ao consumidor e compatibilidade com regras éticas e regulatórias precisam de validação jurídica e contábil. Não presumir que qualquer comissão por paciente, encaminhamento ou admissão seja automaticamente permitida.
 
-## 3. Receita secundária — portfólio profissional de Thales
+## 3. Frente de serviços profissionais — rede terapêutica e portfólio de consultoria
+
+A frente de serviços profissionais é estratégica e possui dois eixos: (1) rede de atendimentos terapêuticos, psicanalíticos e psicopedagógicos para instituições e público externo; (2) consultoria e soluções profissionais de gestão, marketing, tecnologia, educação e processos.
+
+### 3.1 Rede de profissionais — B2B e B2C
+O responsável informa que o projeto conta com uma rede de terapeutas, psicanalistas e psicopedagogos. Essa rede deverá atender dois mercados:
+- **B2B institucional:** clínicas, Comunidades Terapêuticas e outras instituições contratam profissionais ou programas para acolhidos, familiares e, mediante escopo específico, equipes.
+- **B2C externo:** pessoas e famílias contratam diretamente atendimentos individuais e familiares, sem necessidade de vínculo com clínica ou internação.
+
+Serviços possíveis a estruturar incluem atendimentos individuais, familiares, orientação a familiares, psicopedagogia, atividades educativas, oficinas e programas institucionais, sempre dentro da qualificação e competência de cada profissional. O catálogo, credenciais, disponibilidade, preços, capacidade e contratos ainda precisam ser cadastrados e validados. A rede profissional não se confunde com o currículo individual de Thales.
+
+### 3.2 Portfólio profissional de Thales
 A receita secundária é estruturada a partir dos serviços profissionais de Thales Wallison, prestados por meio de seus negócios próprios e de suas frentes de consultoria. **Thales é o principal responsável comercial e executor das entregas. Rodrigo Tumas poderá participar das indicações comerciais como comissionado**, de acordo com regras, percentuais e contratos ainda a definir.
 
 As frentes declaradas são:
 
-### 3.1 Hands Up Consultoria
+### 3.2.1 Hands Up Consultoria
 Negócio pessoal de Thales, focado em:
 - Marketing e planejamento de marketing.
 - Vendas e estruturação comercial.
@@ -28,12 +39,12 @@ Negócio pessoal de Thales, focado em:
 - Negócios, gestão e empreendedorismo.
 - Consultoria, treinamento e desenvolvimento de processos.
 
-### 3.2 Tehkné Solutions
+### 3.2.2 Tehkné Solutions
 Empresa pessoal de Thales, voltada a tecnologia e soluções digitais.
 - Website informado: https://www.tehknesolutions.com.br/
 - O catálogo exato de serviços, escopo técnico e dados empresariais deve ser confirmado com a documentação oficial da empresa.
 
-### 3.3 Simpleway Academy
+### 3.2.3 Simpleway Academy
 Negócio de educação de Thales.
 - Website: https://simplewayacademy.com.br/
 - Educação e consultoria educacional.
@@ -43,12 +54,12 @@ Negócio de educação de Thales.
 - Psicopedagogia, dentro dos limites de qualificação e escopo profissional aplicáveis.
 - Treinamentos, cursos e palestras.
 
-### 3.4 Consultoria terapêutica e espiritualidade
+### 3.2.4 Consultoria terapêutica e espiritualidade
 Serviços e consultoria nas áreas terapêutica holística e espiritualidade, considerando a atuação declarada de Thales como terapeuta holístico e pastor de espiritualidade.
 
 A comunicação deve descrever métodos e qualificações com precisão. Práticas holísticas ou espirituais não devem ser apresentadas como substitutas de tratamento médico ou psicológico, nem como garantia de cura ou resultado. Atividades regulamentadas devem respeitar habilitações e regras aplicáveis.
 
-### 3.5 Gestão, administração e negócios para unidades
+### 3.2.5 Gestão, administração e negócios para unidades
 - Gestão e consultoria administrativa.
 - Consultoria de negócios.
 - Sistematização de processos operacionais, terapêuticos e gerenciais.
@@ -57,7 +68,22 @@ A comunicação deve descrever métodos e qualificações com precisão. Prátic
 
 Processos terapêuticos e informações clínicas exigem validação dos responsáveis técnicos e profissionais habilitados. A consultoria não substitui decisões clínicas.
 
-## 4. Modelo de indicação e comissão
+## 4. Modelos comerciais da rede profissional
+### Contratação institucional (B2B)
+- Contratos mensais, carga horária, pacotes de sessões ou programas institucionais.
+- Atendimento a acolhidos e familiares conforme demanda e escopo acordados.
+- Definição prévia de profissional, agenda, modalidade, local, frequência, preço, responsabilidades, confidencialidade e faturamento.
+
+### Atendimento externo (B2C)
+- Sessões individuais e familiares contratadas diretamente por pessoas e famílias.
+- Possibilidade de sessão avulsa, pacote ou acompanhamento, conforme serviço e decisão do profissional.
+- O acesso não depende de internação ou encaminhamento a uma clínica.
+- Jornada própria de procura, escolha, agendamento, pagamento e atendimento.
+
+### Separação de receita
+Registrar separadamente receita de encaminhamento, contratos institucionais de profissionais, atendimentos externos e consultoria/tecnologia. Definir quem contrata, presta, recebe, emite documento fiscal e repassa honorários em cada modalidade.
+
+## 5. Modelo de indicação e comissão
 - Thales é o principal responsável pela prestação e entrega dos serviços de seu portfólio.
 - Rodrigo poderá receber comissão por indicações comerciais que resultem em contratação.
 - Percentuais, evento gerador, prazo, forma de apuração e pagamento ainda não foram definidos.
@@ -65,15 +91,15 @@ Processos terapêuticos e informações clínicas exigem validação dos respons
 - Definir se a contratação e o faturamento serão feitos diretamente pela empresa de Thales correspondente ao serviço ou por outra estrutura empresarial válida.
 - Não misturar faturamento, caixa, contratos, ativos ou responsabilidades da Vida por Vida com as empresas pessoais de Thales sem instrumentos apropriados.
 
-## 5. Relação com as unidades-base
+## 6. Relação com as unidades-base
 As três unidades iniciais — Projeto Lázaro, A Chave e Nova Jornada — foram informadas como pertencentes ao mesmo proprietário e serão a base inicial de relacionamento e operação. A Vida por Vida é independente das três e de quaisquer outras instituições parceiras.
 
 A prestação de serviços por Hands Up Consultoria, Tehkné Solutions, Simpleway Academy ou Thales deve ser contratada e documentada separadamente da atividade de captação e encaminhamento da central, ainda que o cliente seja uma das unidades-base.
 
-## 6. Atuação profissional de Thales nas unidades
+## 7. Atuação profissional de Thales nas unidades
 Thales informa que também trabalha nas unidades, especialmente no Projeto Lázaro, onde pretende sistematizar processos operacionais, terapêuticos e gerenciais e aplicar suas competências de gestão, tecnologia, marketing, educação e consultoria. Essa atuação profissional deve ter escopo, autorização, remuneração, acesso a dados e responsabilidades próprios, separados da operação da central.
 
-## 7. Princípios comerciais e de encaminhamento
+## 8. Princípios comerciais e de encaminhamento
 - Informar que Vida por Vida é uma central independente, não a própria unidade que prestará o serviço.
 - Identificar a instituição que receberá o encaminhamento.
 - Não garantir vaga, admissão, tratamento, resultado ou condição sem confirmação expressa da unidade.
@@ -82,11 +108,13 @@ Thales informa que também trabalha nas unidades, especialmente no Projeto Láza
 - Não fazer triagem clínica, diagnóstico ou prescrição como atividade comercial.
 - Não transferir dados pessoais ou sensíveis sem base legal, transparência e controles adequados.
 
-## 8. Pendências essenciais para formalização
+## 9. Pendências essenciais para formalização
 - Formalização societária e poderes de Thales e Rodrigo na central.
 - Contratos de encaminhamento com cada unidade.
 - Validação jurídica e contábil da receita principal de captação/encaminhamento.
 - Catálogo, escopos, preços, faturamento e contratos das empresas de Thales.
+- Cadastro, credenciais, disponibilidade, capacidade, modelos de contratação e remuneração da rede de terapeutas, psicanalistas e psicopedagogos.
+- Oferta institucional para acolhidos e familiares e oferta externa B2C para atendimentos individuais e familiares.
 - Regra de indicação e comissão de Rodrigo para serviços do portfólio secundário.
 - Definição da entidade contratante e responsável por cada entrega.
 - Termos de uso, aviso de privacidade e fluxo de compartilhamento de dados.
