@@ -17,6 +17,12 @@
 - Plano de negócio e matriz mestre de serviços permanecem documentos de referência.
 - Criada a [Pesquisa de mercado e análise estratégica](../01-ESTRATEGIA/PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md), versão 0.1, com fontes públicas, concorrentes comparáveis, hipóteses de posicionamento, aquisição, riscos e estrutura financeira preliminar.
 
+## Atualização — posicionamento e comunicação (2026-12-20)
+- Criado `01-ESTRATEGIA/MAPA-ESTRATEGICO-POSICIONAMENTO-COMUNICACAO.md`, versão 0.1, com posicionamento central, públicos, mensagens por núcleo, diferenciais a comprovar, matriz de alegações, arquitetura por canal, pilares editoriais, calendário piloto, jornada digital e indicadores.
+- O documento trata a comunicação integrada como experiência de marca, preservando contratos, execução, faturamento e responsabilidades independentes.
+- Nenhuma oferta específica, disponibilidade, preço, credencial, resultado ou parceria foi liberada por esta etapa; anúncios específicos dependem de validação.
+- Mantida a decisão de reservar cadastros de profissionais, formalização societária e negociações/confirmações de parcerias para fase posterior.
+
 ## 2. Premissas do negócio a preservar
 1. A central conecta pessoas interessadas e instituições parceiras; não é proprietária, filial, mantenedora ou administradora das unidades.
 2. A instituição identificada é responsável por sua própria operação, avaliação, admissão e prestação dos serviços.
