@@ -1,3 +1,5 @@
+> **Direção atual do projeto (2026-12-20):** priorizar a construção de um negócio completo e apresentável — mercado, proposta de valor, públicos, rede de instituições, operação, receitas, custos, tecnologia, marketing, indicadores e expansão. A formalização entre participantes é uma trilha paralela e posterior, não o foco desta fase. Consulte primeiro 01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md. Diferencie informações declaradas, propostas e pendências; não transforme hipóteses em decisões.
+
 # Contexto mestre — Vida por Vida
 
 Leia este documento antes de executar tarefas e solicite os documentos específicos da área quando necessário.
