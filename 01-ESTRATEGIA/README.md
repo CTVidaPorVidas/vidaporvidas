@@ -35,3 +35,10 @@ A decisão de admissão e a prestação dos serviços cabem à instituição que
 
 ## Pendências
 Ver MODELO-DE-NEGOCIO.md e HISTORICO-DE-DECISOES.md para questões societárias, contratuais, regulatórias, operacionais e financeiras ainda não formalizadas.
+
+
+## Currículo e proposta de parceria profissional
+- [Currículo e proposta — versão Markdown](CURRICULO-PROPOSTA-THALES.md)
+- [Currículo e proposta — DOCX original formatado](CURRÍCULO%20E%20PROPOSTA%20DE%20PARCERIA%20PROFISSIONAL%20-%20THALES.docx)
+
+A proposta apresenta seis frentes de contribuição e quatro etapas de trabalho. É uma proposta inicial, sujeita a alinhamento e formalização; não representa contratação, sociedade, vínculo empregatício, exclusividade ou aprovação prévia de valores.
