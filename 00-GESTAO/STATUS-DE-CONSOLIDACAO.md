@@ -88,3 +88,8 @@ O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estr
 8. Tratar formalização societária e acordos pessoais na trilha própria, sem transformar isso no foco do plano empresarial.
 
 **Regra de atualização:** registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação.
+
+## 7. Pesquisa externa iniciada
+- Criado 01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md com referências oficiais consultadas em 2026-12-20.
+- Incluídas referências do MDS à Portaria nº 1.233/2026 (regulamento para CTs contratadas pelo MDS), da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024, e da Resolução CONAD nº 10/2024.
+- O levantamento não dimensiona o mercado nem valida remuneração por encaminhamento; pesquisa regional, concorrência e validação jurídica continuam pendentes.
