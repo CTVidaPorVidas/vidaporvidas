@@ -61,3 +61,7 @@ Esses negócios e frentes compõem a receita secundária pretendida por meio de 
 - Gestão, consultoria administrativa e de negócios e sistematização de processos operacionais, terapêuticos e gerenciais.
 
 Thales é o principal responsável pela execução dos serviços. Rodrigo poderá receber comissão pelas indicações comerciais que resultem em contratação. Percentuais, fato gerador, regras, contratos e faturamento permanecem pendentes. Consultar `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
+
+
+## Fonte profissional de referência
+O currículo e a proposta profissional atualizados de Thales estão em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`, com o original DOCX na mesma pasta. Para apresentações e contratação, considerar os dados declarados no documento: mais de 8 anos em tecnologia/software; mais de 7 anos em agências de marketing e publicidade; mais de 5 anos em gestão, marketing e vendas; mais de 5 anos em ensino de inglês e criação de cursos/livros; 3 anos de atuação relatada em teologia/espiritualidade e 3 anos de experiência terapêutica holística. Formação declarada: Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia. Certificação FEBRACI informada como terapeuta holístico e em dependência química. Diferenciar experiência, formação, certificação e cursos livres; não inventar comprovações, registros ou resultados. A proposta de parceria é inicial e depende de formalização.
