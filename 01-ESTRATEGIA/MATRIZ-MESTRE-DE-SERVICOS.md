@@ -2,7 +2,7 @@
 
 **Versão:** 0.1  
 **Data:** 2026-12-20  
-**Status geral:** matriz de estruturação comercial; nenhuma linha abaixo deve ser interpretada como serviço já disponível para contratação.  
+**Status geral:** matriz de estruturação comercial de referência. O levantamento de profissionais, dados societários e parcerias está expressamente adiado para uma fase posterior. Nenhuma linha abaixo deve ser interpretada como serviço já disponível para contratação.  
 **Fonte principal:** `CATALOGO-COMERCIAL-SERVICOS.md`, `REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md` e `PORTFOLIO-SERVICOS-THALES.md`.
 
 ## 1. Finalidade e regra de uso
@@ -117,18 +117,24 @@ Um serviço só pode receber status **Apto para oferta** quando todos os itens a
 - [ ] Material de divulgação aprovado e sem alegações não comprovadas.
 - [ ] Responsável e data da aprovação registrados.
 
-## 9. Sequência de implantação sugerida
+## 9. Sequência de implantação — fase posterior
 
-1. **Inventário da oferta real:** listar os serviços que os profissionais e empresas efetivamente conseguem prestar hoje.
-2. **Validação dos executores:** completar fichas individuais, sem presumir que os nomes já identificados representam toda a rede.
-3. **Escolha do piloto:** selecionar poucos serviços com executor, escopo e capacidade comprovados; a escolha depende dos dados levantados.
-4. **Precificação:** calcular preço, custos, repasses, tributos e margem por serviço.
-5. **Modelo de contratação:** definir quem contrata, executa, recebe e emite documento fiscal.
-6. **Operação e agenda:** estabelecer fluxo de solicitação, agendamento, confirmação, pagamento e suporte.
-7. **Divulgação controlada:** publicar somente serviços liberados e com informações atualizadas.
-8. **Medição:** acompanhar procura, conversão, comparecimento, satisfação, custos, receita e margem, separadamente por linha.
+**Esta sequência não é a próxima etapa do projeto.** O usuário definiu que o levantamento de informações de profissionais, sociedade e parcerias será realizado somente depois. Portanto, não solicitar agora listas de profissionais, documentos pessoais, dados societários, percentuais, contratos ou confirmações de parceria.
 
-## 10. Pendências que dependem de informação dos responsáveis
+Quando essa fase for autorizada, a implantação seguirá esta ordem:
+1. **Inventário da oferta real:** mapear os serviços que poderão ser efetivamente prestados.
+2. **Validação dos executores:** cadastrar profissionais e empresas, com informações fornecidas e autorizadas.
+3. **Escolha do piloto:** selecionar ofertas com escopo e capacidade comprovados.
+4. **Precificação:** calcular preços, custos, repasses, tributos e margens.
+5. **Modelo de contratação:** definir contratante, prestador, recebedor e emissor fiscal.
+6. **Operação e agenda:** estabelecer solicitação, agendamento, confirmação, pagamento e suporte.
+7. **Divulgação controlada:** publicar somente ofertas liberadas.
+8. **Medição:** acompanhar procura, conversão, satisfação, custos, receita e margem.
+
+## 10. Pendências reservadas para fase posterior
+
+Os itens abaixo permanecem registrados, mas não devem bloquear nem orientar a etapa atual. Serão retomados somente quando o usuário autorizar a fase de cadastro e formalização:
+
 
 - Relação completa da rede profissional, atualmente distribuída em grupos de WhatsApp e contatos.
 - Fichas individuais dos profissionais, com documentos e autorização de divulgação.
