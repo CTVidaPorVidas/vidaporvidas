@@ -1,3 +1,5 @@
+> **DIRETRIZ CONSOLIDADA — 20/12/2026 (prioridade sobre textos históricos divergentes):** consulte [Auditoria dos chats e fontes](../00-GESTAO/AUDITORIA-CONSOLIDACAO-CHATS-E-FONTES-2026-12-20.md). Vida por Vidas tem duas frentes distintas: (A) central independente de conexão/encaminhamento; (B) rede de serviços profissionais com operação comercial própria, B2B e B2C, incluindo serviços terapêuticos e de desenvolvimento humano e consultoria/soluções institucionais. Organize a oferta por **serviços e necessidades**, não por lista fixa de profissionais. Thales e Rodrigo Tumas também são terapeutas; Coutinho é terapeuta da clínica; os três não representam toda a rede. Não invente especialidades, credenciais, disponibilidade, preços, contratos, resultados ou papéis societários. A formalização dos participantes é trilha posterior, não foco atual. Separe fatos confirmados, declarações, propostas e pendências. A central não administra as unidades parceiras nem assume decisões clínicas ou de admissão.
+>
 # Catálogo comercial — Vida por Vidas
 
 **Status:** estrutura comercial inicial para validação.  
