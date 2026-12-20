@@ -40,3 +40,15 @@ A receita secundária pretendida decorre dos serviços profissionais liderados e
 - Sistematização de processos operacionais, terapêuticos e gerenciais.
 
 Thales é o principal responsável pela prestação e execução. Rodrigo Tumas poderá participar como comissionado pelas indicações comerciais que resultem em contratação, conforme percentuais, evento gerador e regras ainda a formalizar. Não confundir essa linha de serviços com a receita principal da central, que decorre da captação e encaminhamento de interessados a instituições parceiras. Cada serviço exige escopo, contrato, faturamento e responsabilidades definidos. Leia 01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md antes de propor ofertas, campanhas, preços ou processos comerciais relacionados a esses serviços.
+
+
+## Perfil profissional ampliado de Thales — informações declaradas
+- **Tehkné Solutions:** mais de 7 anos em agências e empresas de software, atuando como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer.
+- **Simpleway Academy:** mais de 5 anos como professor de inglês e criador de cursos e livros didáticos.
+- **Ministério Amor e Verdade:** criador do ministério cristão; 3 anos como pastor e professor teológico.
+- **Hands Up Consultoria:** mais de 5 anos de experiência em gestão, marketing e vendas.
+- **Terapeuta Thales:** certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica; 3 anos de atuação em instituições religiosas e atendimento autônomo.
+- **Formação:** bacharel em Administração, MBI em Gestão de Projetos e Metodologias Ágeis e pós-graduação em Psicopedagogia.
+- **Cursos livres:** tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+
+Trate os dados como informações declaradas pelo profissional. Não invente datas, instituições de ensino, clientes, resultados ou registros. Diferencie formação, certificações, cursos e experiência. Confirme documentos e escopo da certificação antes de divulgação. Não apresentar atuação holística/espiritual como atendimento médico, psicológico ou psicoterapia, nem como autorização para diagnóstico ou prescrição. Consulte 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md.
