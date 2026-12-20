@@ -1,47 +1,66 @@
-# Roadmap inicial de 90 dias
+# Roadmap inicial de 90 dias — Vida por Vidas
 
-Cronograma de referência, sujeito a revisão após diagnóstico e disponibilidade da equipe.
+**Objetivo:** estruturar e testar a viabilidade do negócio, preparando uma apresentação institucional consistente.  
+**Status:** cronograma de referência; depende de disponibilidade, validação das unidades e decisões do responsável. A formalização entre participantes corre em trilha paralela.
 
-## Dias 1–15 — Diagnóstico e organização
-- Cadastrar e validar cada unidade.
-- Levantar marcas, canais, materiais e permissões de uso.
-- Definir relação entre marca central e participantes.
-- Auditar site e presença digital.
-- Mapear concorrência e regras das plataformas.
-- Definir linha de base e indicadores.
+## Dias 1–15 — Modelo e descoberta
+- Consolidar proposta de valor, públicos, serviços e linhas de receita.
+- Pesquisar mercado, alternativas e concorrência na Grande São Paulo e litoral.
+- Planejar entrevistas com pessoas/familiares e gestores de instituições, sem coletar dados clínicos identificáveis.
+- Definir hipóteses do piloto, escopo geográfico e critérios de sucesso.
+- Levantar custos e recursos atuais.
+- Iniciar validação documental das três unidades-base.
 
-## Dias 16–30 — Estratégia e fundação
-- Aprovar posicionamento e briefing de marca.
-- Desenvolver conceitos e identidade visual.
-- Organizar biblioteca de ativos.
-- Desenhar arquitetura do site e páginas por unidade.
-- Definir CRM, campos mínimos, acesso e fluxo de atendimento.
-- Criar calendário editorial inicial.
+**Entregáveis:** plano de negócio versão 0.2; mapa de hipóteses; roteiro de entrevistas; relatório inicial de mercado; checklist de unidade.
 
-## Dias 31–45 — Implantação
-- Construir ou revisar site e landing pages.
-- Configurar SEO técnico e ferramentas de medição.
-- Configurar canais sociais e atendimento.
-- Treinar fluxo de registro, atualização de vagas e encaminhamento.
-- Revisar textos e materiais antes da publicação.
+## Dias 16–30 — Rede, jornada e conformidade
+- Completar cadastro das unidades e confirmar serviços, modalidades, capacidade e condições.
+- Mapear jornada do contato e desenhar protocolo de atendimento.
+- Definir critérios de encaminhamento administrativo e transparência.
+- Desenhar CRM mínimo, campos, acessos, retenção e compartilhamento.
+- Solicitar avaliação jurídica e contábil do modelo de atividade e remuneração.
+- Auditar website, canais, marcas e ativos.
 
-## Dias 46–60 — Publicação orgânica
-- Publicar conteúdo institucional e educativo.
-- Iniciar vídeos e conteúdos sociais.
-- Publicar páginas locais com informações verificadas.
-- Operar CRM e acompanhar qualidade dos contatos.
-- Corrigir gargalos do atendimento.
+**Entregáveis:** fichas validadas das unidades; mapa da jornada; pipeline CRM; matriz de riscos; relatório de auditoria digital.
 
-## Dias 61–75 — Avaliação
-- Analisar origens, qualidade e tempo de resposta.
-- Comparar resultados por canal e unidade.
-- Revisar conteúdos, páginas e mensagens.
-- Verificar capacidade de atendimento e atualização de informações.
+## Dias 31–45 — Fundação de marca e operação
+- Definir posicionamento e identidade da Vida por Vidas.
+- Definir arquitetura do website e páginas institucionais.
+- Configurar canais e CRM de teste.
+- Criar biblioteca de conteúdo e fluxo de aprovação.
+- Definir rotina de atualização de informações por unidade.
+- Organizar catálogo inicial da linha complementar de serviços.
 
-## Dias 76–90 — Consolidação
-- Produzir relatório de desempenho.
-- Atualizar prioridades e metas.
-- Definir se há condições para testes pagos, conforme política e orçamento.
-- Preparar plano de expansão e integração de novas unidades.
+**Entregáveis:** briefing de marca; sitemap; CRM configurado em ambiente de teste; calendário editorial; catálogo preliminar.
 
-Não publicar página de unidade nem campanha sem informações verificadas, autorização de uso de marca/imagem e validação de conformidade. Não lançar mídia paga sem verificar políticas atuais, capacidade operacional e orçamento.
+## Dias 46–60 — Piloto controlado
+- Testar jornada ponta a ponta com equipe e instituições envolvidas.
+- Validar mensagens, tempo de resposta e qualidade do registro.
+- Publicar presença digital somente após validação de conteúdo, dados e conformidade.
+- Testar canais orgânicos e processo de encaminhamento.
+- Registrar dúvidas, reclamações e gargalos.
+- Medir custos operacionais reais.
+
+**Entregáveis:** relatório do piloto; registro de incidentes e correções; linha de base dos indicadores.
+
+## Dias 61–75 — Ajustes e viabilidade
+- Corrigir falhas da jornada, CRM e comunicação.
+- Avaliar experiência de pessoas/familiares e instituições.
+- Calcular custo por contato e por encaminhamento, quando mensurável.
+- Elaborar cenários financeiros conservador, base e expansão, sem inventar volume ou receita.
+- Avaliar sustentabilidade da linha complementar de serviços.
+
+**Entregáveis:** relatório de desempenho; estrutura de custos; cenários financeiros preliminares.
+
+## Dias 76–90 — Apresentação e decisão de expansão
+- Consolidar plano empresarial e apresentação executiva.
+- Definir critérios para entrada de novas instituições.
+- Definir metas apenas com base na linha de base e capacidade.
+- Avaliar investimento em mídia conforme políticas, orçamento e capacidade.
+- Preparar plano de expansão por região.
+- Atualizar documentação, GPTs e histórico.
+
+**Entregáveis:** apresentação do negócio; plano de operação; orçamento e cenários; roadmap seguinte; decisão documentada sobre expansão.
+
+## Condições de avanço
+Não lançar campanhas ou encaminhamentos sem cadastro institucional suficiente, informações verificadas, autorização de uso de marca e conteúdo, fluxo de atendimento testado e revisão jurídica/contábil aplicável. Não compartilhar dados pessoais sem base legal e transparência. A decisão clínica e de admissão permanece com a instituição e os profissionais responsáveis.
