@@ -1,27 +1,37 @@
 # Estratégia e modelo de negócio
 
-## Modelo proposto
-Operação central de marketing e relacionamento que organiza presença digital e contatos para unidades participantes. A operação deve esclarecer o papel de Vida por Vida e não sugerir vínculo jurídico, propriedade ou prestação clínica inexistente.
+## Modelo central
+Vida por Vida é uma central independente de CTs e instituições parceiras. Sua atividade principal é conectar pessoas interessadas em internação com instituições que possam atender, realizando marketing, captação de contatos, primeiro atendimento, informação e encaminhamento comercial responsável.
 
-## Objetivos
-- Gerar descoberta qualificada e confiança.
-- Facilitar acesso a informações corretas.
-- Acolher o primeiro contato com empatia e clareza.
-- Identificar qual unidade pode atender, com base em critérios reais fornecidos por ela.
-- Encaminhar de forma responsável, respeitando autonomia e privacidade.
-- Medir resultados e aprimorar o processo.
+A central não é automaticamente proprietária, filial, mantenedora ou administradora das unidades. A relação é de parceria comercial/intermediação, a formalizar em contratos e a comunicar com transparência. A independência não elimina automaticamente responsabilidades legais que possam decorrer da própria atuação da central.
 
-## Regiões
-Foco inicial em Grande São Paulo e litoral paulista, condicionado à localização e área de atendimento das unidades. Não usar segmentação estadual genérica quando a unidade só atende determinadas regiões.
+## Unidades-base
+1. Projeto Lázaro.
+2. A Chave.
+3. Nova Jornada.
 
-## Público e necessidades
-Hipóteses a validar: familiares e pessoas que buscam informações sobre acolhimento e tratamento; pessoas que procuram orientação sobre opções disponíveis; profissionais ou instituições que fazem encaminhamentos. Conteúdo respeitoso, sem explorar vulnerabilidades.
+Segundo informação do responsável, pertencem ao mesmo proprietário e serão utilizadas como base inicial. A central Vida por Vida é independente dessas três e de quaisquer outras instituições que venham a participar.
 
-## Diferenciais
-Somente divulgar diferenciais demonstráveis: estrutura, equipe, modalidades, localização, atividades, processos e serviços confirmados.
+## Receita
+- Principal fonte pretendida: remuneração comercial relacionada à captação e ao encaminhamento de interessados para internação.
+- Frente complementar pretendida: prestação de serviços de marketing às unidades e a outras instituições parceiras.
 
-## Funil de referência
-Descoberta → informação → contato → acolhimento inicial → confirmação de critérios e disponibilidade pela unidade → encaminhamento → acompanhamento administrativo → mensuração.
+A estrutura de remuneração, contratos, tributação, transparência e compatibilidade com normas aplicáveis está pendente de validação jurídica e contábil. Não assumir que comissão por paciente ou por admissão é automaticamente permitida.
 
-## Metas
-Definir metas após coleta de linha de base. Não inventar taxas de conversão ou volumes-alvo.
+## Atuação profissional nas unidades
+Thales Wallison também trabalha nas unidades, especialmente no Projeto Lázaro, e pretende sistematizar processos operacionais, terapêuticos e gerenciais, além de prestar serviços de marketing. Essa atuação profissional deve permanecer documental, financeira e operacionalmente distinguida da central independente.
+
+## Objetivos estratégicos
+- Construir marca própria e independente.
+- Gerar contatos qualificados por canais orgânicos e pagos elegíveis.
+- Oferecer informações claras e atualizadas sobre instituições parceiras.
+- Acolher contatos e encaminhar de modo transparente e respeitoso.
+- Criar processos, CRM e indicadores da central.
+- Oferecer marketing como serviço adicional, mediante escopo e contrato.
+- Expandir a rede sem confundir a central com as instituições.
+
+## Princípios
+A decisão de admissão e a prestação dos serviços cabem à instituição que os oferece, conforme as normas aplicáveis. A central não faz diagnóstico, prescrição ou decisão clínica. Não prometer vaga, resultado ou cura. Proteger dados pessoais e sensíveis. Não usar pressão comercial sobre pessoas vulneráveis.
+
+## Pendências
+Ver MODELO-DE-NEGOCIO.md e HISTORICO-DE-DECISOES.md para questões societárias, contratuais, regulatórias, operacionais e financeiras ainda não formalizadas.
