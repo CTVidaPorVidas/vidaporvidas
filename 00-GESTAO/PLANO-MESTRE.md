@@ -5,7 +5,7 @@
 ## Objetivo empresarial
 Construir uma central independente de relacionamento, informação e conexão entre pessoas que procuram apoio para tratamento relacionado à dependência química e instituições parceiras verificadas. A central atua na presença digital, geração de contatos, atendimento inicial, organização de informações e encaminhamento transparente. Cada instituição mantém sua autonomia e responsabilidade pela própria operação e prestação de serviços.
 
-A linha principal do negócio é a atividade de conexão e encaminhamento, com modelo de remuneração sujeito a validação jurídica e contábil. A linha complementar é a oferta de serviços profissionais de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos, com escopos e contratações separados.
+A linha principal do negócio é a atividade de conexão e encaminhamento, com modelo de remuneração sujeito a validação jurídica e contábil. A frente de serviços profissionais é uma unidade estratégica de receita com dois eixos: (1) rede de terapeutas, psicanalistas e psicopedagogos que atende instituições (acolhidos e familiares) e público externo (atendimentos individuais e familiares sem vínculo com clínica); (2) consultoria e soluções de gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos. Cada eixo terá catálogo, contratação, agenda, execução, faturamento e indicadores próprios, separados da receita de encaminhamento.
 
 ## Base inicial
 - Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
