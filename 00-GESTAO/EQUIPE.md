@@ -78,3 +78,7 @@ Os três nomes acima integram a identificação inicial da capacidade terapêuti
 
 ## Atualização transversal — equipe terapêutica (2026-12-20)
 O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam como terapeutas**. Coutinho já havia sido identificado como terapeuta. Assim, os três profissionais identificados nesta etapa são Thales Wallison, Rodrigo Tumas e Coutinho. Esta informação não define especialidade, abordagem, formação, certificação, registro, habilitação, modalidade, disponibilidade ou escopo individual. Esses dados devem ser cadastrados e validados antes de divulgar ou ofertar serviços. A rede pode incluir outros profissionais e não se limita aos três nomes.
+
+
+## Regra de catálogo e apresentação profissional
+A oferta deve ser organizada por serviço e necessidade do público, não por lista fixa de profissionais. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não representam necessariamente toda a rede. A relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. A apresentação de cada profissional depende de validação individual de qualificações, escopo, disponibilidade e autorização.
