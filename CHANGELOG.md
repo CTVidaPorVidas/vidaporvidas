@@ -54,3 +54,10 @@
 - Criado contexto mestre e protocolo de continuidade para uso em diferentes contas e conversas.
 - Criados perfis GPT Coordenador, Estrategista, Designer, Social Media, SEO, Desenvolvedor, Analista e Atendimento e Comercial.
 - Informações não confirmadas foram marcadas como pendentes ou propostas.
+
+## 2026-12-20 — Reorientação para desenvolvimento do negócio
+- Criado 01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md (versão 0.1), reunindo proposta, públicos, linhas de receita, operação, rede, marketing, tecnologia, custos, indicadores, riscos e fases.
+- Reorientados plano mestre, status de consolidação, roadmap de 90 dias e README para priorizar estruturação empresarial e preparação de apresentação.
+- Atualizado o contexto mestre dos GPTs com a diretriz de focar no negócio, mantendo formalização entre participantes como trilha separada.
+- Registrada a decisão no histórico.
+- Mantidas como hipóteses ou pendências as informações de mercado, projeções, preços, custos, capacidade, remuneração, enquadramento jurídico e metas.
