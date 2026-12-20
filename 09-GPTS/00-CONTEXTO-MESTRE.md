@@ -113,3 +113,7 @@ A oferta a estruturar inclui atendimentos individuais, familiares, orientação 
 Separar esta rede do currículo e serviços pessoais de Thales, da consultoria de gestão/marketing/tecnologia e da receita de encaminhamento de internação. Cada modalidade exige jornada comercial, agenda, contratação, pagamento, faturamento e indicadores próprios. Não inserir conteúdo de sessões ou dados clínicos no CRM de marketing.
 
 Documento obrigatório para tarefas desta frente: 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md.
+
+
+## Atualização transversal — equipe terapêutica (2026-12-20)
+O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam como terapeutas**. Coutinho já havia sido identificado como terapeuta. Os três nomes estão identificados como profissionais terapeutas nesta etapa do projeto. Não atribuir especialidades, abordagens, formação, certificações, registros, habilitações, escopo, experiência específica, modalidade ou disponibilidade sem confirmação individual. A rede profissional pode incluir outros terapeutas, psicanalistas e psicopedagogos e não se limita a esses três nomes. Consultar o cadastro individual antes de divulgar ou ofertar serviços.
