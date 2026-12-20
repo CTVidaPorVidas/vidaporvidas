@@ -1,69 +1,194 @@
-# Thales Wallison — currículo-proposta de parceria profissional
+# CURRÍCULO E PROPOSTA DE PARCERIA PROFISSIONAL
 
-**Destinatários:** coordenação e proprietário das unidades Projeto Lázaro, A Chave e Nova Jornada.  
-**Objetivo:** apresentar competências e propor uma parceria profissional integrada para apoiar a gestão, organização, modernização e desenvolvimento das três unidades.  
+## THALES WALLISON SANTOS FERREIRA
+
+**Destinatários:** Coordenação e proprietário das unidades Projeto Lázaro, A Chave e Nova Jornada.
+
+**Objetivo:** apresentar competências e propor uma parceria profissional integrada para apoiar a gestão, organização, modernização e desenvolvimento das três unidades.
+
 **Natureza:** proposta inicial para negociação; escopo, valores, disponibilidade e contratação dependem de alinhamento e formalização.
 
-## Apresentação
-Sou Thales Wallison, bacharel em Administração, com formação complementar em gestão de projetos e metodologias ágeis e pós-graduação em Psicopedagogia. Minha experiência reúne tecnologia, gestão, projetos, marketing, vendas, educação, design e atuação terapêutica/espiritual. Proponho colocar essa combinação a serviço das três unidades por meio de diagnóstico, planejamento, implantação e melhoria contínua, com entregas e responsabilidades previamente definidas.
+## 1. APRESENTAÇÃO PROFISSIONAL
 
-## Formação e qualificações
-- Bacharelado em Administração.
+Sou Thales Wallison, bacharel em Administração, com formação complementar em gestão de projetos e metodologias ágeis e pós-graduação em Psicopedagogia.
+
+Minha experiência reúne tecnologia, gestão, projetos, marketing, vendas, educação, design e atuação terapêutica e espiritual. Minha trajetória profissional combina visão administrativa, capacidade técnica e experiência prática na criação de soluções, organização de processos, desenvolvimento de pessoas e estruturação de projetos.
+
+Apresento esta proposta com o objetivo de colocar minhas competências e meus negócios profissionais à disposição das três unidades, contribuindo para o fortalecimento administrativo, operacional, tecnológico, institucional e comercial.
+
+Minha intenção é oferecer uma atuação estruturada, que vá além da execução de tarefas isoladas, envolvendo diagnóstico, planejamento, implantação, acompanhamento e melhoria contínua.
+
+## 2. FORMAÇÃO ACADÊMICA E QUALIFICAÇÕES
+
+- Bacharel em Administração.
 - MBI em Gestão de Projetos e Metodologias Ágeis.
 - Pós-graduação em Psicopedagogia.
-- Certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica.
-- Cursos livres em tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
+- Certificação informada pela FEBRACI como terapeuta holístico e em dependência química.
+- Diversos cursos livres nas áreas de tecnologia, gestão, terapia, design, programação, TI, marketing, educação e teologia.
 
-## Experiência profissional
-### Tehkné Solutions — tecnologia e soluções digitais
-Mais de 7 anos de experiência em agências e empresas de software, com atuação como desenvolvedor, analista de TI, arquiteto de soluções, designer, web designer, UX/UI, gerente de projetos, Product Manager e Product Designer. Aplicações possíveis: sistemas de apoio, digitalização de rotinas, automações, formulários, painéis, arquitetura de soluções e melhoria de processos.
+## 3. EXPERIÊNCIA PROFISSIONAL E NEGÓCIOS
 
-### Simpleway Academy — educação
-Mais de 5 anos como professor de inglês e criador de cursos e livros didáticos. Competências em planejamento educacional, design instrucional, materiais didáticos, trilhas de aprendizagem, treinamentos e capacitação de equipes.
+### TEHKNÉ SOLUTIONS — Tecnologia e soluções digitais
 
-### Ministério Amor e Verdade — teologia e espiritualidade
-Criador do ministério cristão, com 3 anos de atuação relatada como pastor e professor teológico. Pode contribuir com estudos, palestras, reflexão e atividades de espiritualidade, sempre com adesão livre e respeito à diversidade e às diretrizes institucionais.
+www.tehknesolutions.com.br
 
-### Hands Up Consultoria — gestão, marketing e vendas
-Mais de 5 anos de experiência em gestão, marketing e vendas. Atuação potencial em planejamento, comunicação institucional, processos comerciais, atendimento, relacionamento, metas e indicadores.
+Mais de 8 anos de experiência em agências e empresas de software, com atuação em diferentes funções e etapas do desenvolvimento de soluções:
 
-### Terapeuta Thales — atuação holística complementar
-Certificação informada pela FEBRACI como terapeuta holístico e em dependência clínica, com 3 anos de atuação em instituições religiosas e atendimento autônomo. Possíveis atividades de acolhimento, escuta, práticas holísticas compatíveis com a formação e ações educativas de autocuidado, mediante autorização e alinhamento com responsáveis técnicos.
+- Desenvolvimento de sistemas e aplicações.
+- Análise de TI e levantamento de necessidades.
+- Arquitetura e planejamento de soluções.
+- Design, web design e UX/UI.
+- Gestão de projetos.
+- Product Management e Product Design.
+- Análise de problemas e integração entre áreas técnicas e de negócio.
 
-## Proposta de atuação nas três unidades
-1. **Gestão administrativa:** diagnóstico de rotinas, documentação, padronização, fluxos, responsabilidades e indicadores.
-2. **Tecnologia:** levantamento de necessidades, soluções digitais, sistemas de apoio, automações e painéis.
-3. **Marketing institucional:** planejamento, presença digital, conteúdo e campanhas, com aprovação da instituição e proteção da imagem das pessoas acolhidas.
-4. **Atendimento e processos comerciais:** melhoria da comunicação, organização do atendimento e indicadores, sem decisões clínicas ou pressão comercial indevida.
-5. **Educação e capacitação:** manuais, integração, treinamentos e materiais didáticos para as equipes.
-6. **Apoio holístico e espiritualidade:** atividades complementares compatíveis com a formação, de participação voluntária e alinhadas com os responsáveis técnicos.
+**Aplicação às unidades:** digitalização de rotinas administrativas, sistemas de apoio, automações, formulários, painéis, organização de informações e soluções tecnológicas.
 
-A atuação não inclui diagnóstico, prescrição, psicoterapia ou decisões de admissão. Decisões clínicas e condutas técnicas permanecem sob responsabilidade dos profissionais habilitados e responsáveis institucionais.
+### SIMPLEWAY ACADEMY — Educação e desenvolvimento de conteúdos
 
-## Modelo de trabalho sugerido
-- **Diagnóstico inicial (30 dias):** reuniões com proprietário e coordenação, levantamento de necessidades, análise de processos e priorização.
-- **Plano de implantação (60 dias):** execução das primeiras melhorias, documentação, capacitação e definição de indicadores.
-- **Acompanhamento contínuo:** reuniões periódicas, avaliação de entregas e ciclos de melhoria.
+http://simplewayacademy.com.br/
 
-Cada projeto deverá ter escopo, prioridade, responsável institucional, prazo, recursos, entregáveis e critérios de aceite.
+Mais de 5 anos de experiência como professor de inglês e criador de cursos e livros didáticos.
 
-## Contratação e remuneração
-Proponho negociar um modelo fixo, por projeto ou híbrido. O instrumento contratual deverá definir contratante, unidades atendidas, serviços incluídos e excluídos, disponibilidade, entregáveis, remuneração, despesas, propriedade intelectual, confidencialidade, proteção de dados, responsabilidades e encerramento. A estrutura de faturamento será definida conforme a natureza de cada serviço, com validação contábil e jurídica. Esta proposta não presume sociedade, vínculo empregatício ou exclusividade.
+**Competências:**
+- Planejamento educacional e organização de conteúdo.
+- Criação de cursos, materiais didáticos e trilhas de aprendizagem.
+- Design instrucional e estruturação de treinamentos.
+- Produção e revisão de conteúdo.
+- Desenvolvimento de materiais de orientação e capacitação de equipes.
 
-## Diferenciais
-- Integração de competências administrativas, tecnológicas, educacionais e comerciais.
+**Aplicação às unidades:** criação de manuais, procedimentos, materiais de integração, treinamentos internos e programas de capacitação.
+
+### MINISTÉRIO AMOR E VERDADE — Teologia e espiritualidade
+
+www.ministerioamoreverdade.com.br
+
+Criador do Ministério Amor e Verdade, com 3 anos de atuação relatada como pastor e professor teológico.
+
+**Competências:**
+- Ensino teológico e formação espiritual.
+- Preparação de estudos, conteúdos e palestras.
+- Orientação espiritual dentro de limites éticos.
+- Desenvolvimento de iniciativas de acolhimento e reflexão.
+
+**Aplicação às unidades:** contribuição em atividades de espiritualidade, reflexão, valores e apoio comunitário, respeitando a liberdade de participação e a diversidade.
+
+### HANDS UP CONSULTORIA — Gestão, marketing e vendas
+
+Mais de 5 anos de experiência em gestão, marketing e vendas. Com mais de 7 anos de atuação em agências de marketing e publicidade.
+
+**Competências:**
+- Planejamento e organização de negócios.
+- Marketing estratégico e comunicação institucional.
+- Estruturação de processos comerciais e atendimento.
+- Estratégias de relacionamento.
+- Organização de metas, rotinas e indicadores.
+- Consultoria e capacitação de equipes.
+
+**Aplicação às unidades:** fortalecimento da presença institucional, planejamento de campanhas, melhoria do atendimento administrativo e organização dos processos de relacionamento.
+
+### TERAPEUTA THALES — Terapia holística
+
+Certificação informada pela FEBRACI como terapeuta holístico e especialista em dependência química e gestor de clinicas. Conto anteriormente a minha formação técnica com 3 anos de experiência em instituições religiosas e atendimento autônomo.
+
+**Possibilidades de contribuição, conforme formação e escopo autorizado:**
+- Atividades de acolhimento e escuta.
+- Práticas holísticas compatíveis com a formação.
+- Atividades educativas sobre autocuidado e desenvolvimento pessoal.
+- Apoio complementar a iniciativas de bem-estar e espiritualidade.
+
+A atuação respeitará os limites da certificação, os protocolos institucionais e a supervisão dos responsáveis técnicos. Não inclui diagnóstico, prescrição, psicoterapia ou substituição de atendimento médico e psicológico.
+
+## 4. PROPOSTA DE PARCERIA PARA AS TRÊS UNIDADES
+
+Proponho uma parceria profissional integrada, com atuação transversal e projetos definidos em conjunto com a coordenação e o proprietário.
+
+A implantação poderá ser organizada em seis frentes:
+
+### 1. Gestão e organização administrativa
+- Diagnóstico de rotinas.
+- Documentação e padronização de processos.
+- Definição de responsabilidades e fluxos.
+- Apoio à gestão e acompanhamento de indicadores.
+
+### 2. Tecnologia e transformação digital
+- Levantamento de necessidades.
+- Desenvolvimento de soluções digitais.
+- Sistemas de apoio e automações.
+- Formulários, controles e painéis gerenciais.
+
+### 3. Marketing e comunicação institucional
+- Planejamento de marketing.
+- Presença digital e comunicação institucional.
+- Produção de conteúdo e campanhas.
+- Organização dos canais de comunicação.
+
+### 4. Atendimento e desenvolvimento comercial
+- Melhoria dos processos de atendimento.
+- Organização da comunicação.
+- Acompanhamento administrativo.
+- Indicadores e processos de relacionamento.
+
+### 5. Educação e capacitação
+- Manuais e materiais didáticos.
+- Treinamentos internos.
+- Integração de colaboradores.
+- Desenvolvimento de conteúdos educativos.
+
+### 6. Apoio terapêutico complementar e espiritualidade
+- Atividades compatíveis com a formação declarada.
+- Práticas complementares autorizadas.
+- Atividades de reflexão e espiritualidade.
+- Apoio educativo e de desenvolvimento pessoal.
+
+Cada frente deverá ter escopo, prioridade, responsável institucional, prazo e critérios de entrega definidos.
+
+Decisões clínicas, admissões, prescrições e condutas técnicas permanecem sob responsabilidade dos profissionais e responsáveis legalmente habilitados.
+
+## 5. MODELO DE TRABALHO SUGERIDO
+
+Proponho uma estrutura de trabalho organizada em quatro etapas:
+
+**Etapa 1 — Diagnóstico:** reuniões com proprietário e coordenação, levantamento de necessidades, análise de processos e identificação das prioridades.
+
+**Etapa 2 — Planejamento:** definição de projetos, entregáveis, cronograma, responsáveis, recursos e indicadores.
+
+**Etapa 3 — Implantação:** execução das melhorias aprovadas, documentação e capacitação das equipes.
+
+**Etapa 4 — Acompanhamento:** reuniões periódicas, avaliação dos resultados, ajustes e planejamento de novos ciclos.
+
+## 6. CONTRATAÇÃO E REMUNERAÇÃO
+
+Proponho negociar um modelo de parceria profissional que poderá funcionar por meio de:
+- Remuneração fixa mensal.
+- Contratação por projeto.
+- Modelo híbrido, combinando acompanhamento contínuo e projetos específicos.
+
+O instrumento contratual deverá definir contratante, unidades atendidas, serviços incluídos e excluídos, disponibilidade, entregáveis, remuneração, despesas, propriedade intelectual, confidencialidade, proteção de dados e responsabilidades.
+
+A contratação e o faturamento poderão ocorrer pela estrutura profissional ou empresarial adequada a cada serviço, após alinhamento jurídico e contábil.
+
+Esta proposta não presume sociedade, vínculo empregatício ou exclusividade.
+
+## 7. DIFERENCIAIS PROFISSIONAIS
+
+- Visão multidisciplinar, integrando gestão, tecnologia, educação, marketing e desenvolvimento humano.
 - Capacidade de atuar da estratégia à execução.
-- Experiência em software, educação, negócios e instituições.
-- Transformação de necessidades em processos, ferramentas e projetos documentados.
-- Foco em melhoria contínua, acompanhamento e transferência de conhecimento.
+- Experiência em ambientes de software, educação, negócios e instituições.
+- Capacidade de transformar necessidades operacionais em processos, ferramentas e projetos.
+- Possibilidade de centralizar diferentes entregas em um plano coordenado.
+- Compromisso com documentação, acompanhamento e melhoria contínua.
 
-## Considerações finais
-Coloco minhas competências à disposição para uma reunião com o proprietário e a coordenação, a fim de identificar prioridades, definir o escopo inicial e construir uma parceria profissional compatível com as necessidades e possibilidades das três unidades.
+## 8. CONSIDERAÇÕES FINAIS
 
-**Thales Wallison**  
-Administração | Gestão de Projetos | Tecnologia | Marketing | Educação | Consultoria Multidisciplinar
+Acredito que as três unidades podem se beneficiar de uma parceria que reúna conhecimento administrativo, capacidade tecnológica, comunicação, educação e organização de processos.
+
+Minha intenção é contribuir de maneira prática, estratégica e mensurável, construindo soluções adequadas à realidade de cada instituição e fortalecendo o trabalho das equipes.
+
+Coloco minhas competências à disposição para uma reunião de apresentação e alinhamento, na qual possamos identificar as prioridades do proprietário e da coordenação, definir o escopo inicial e construir uma proposta comercial compatível com as necessidades e possibilidades das três unidades.
 
 ---
 
-## Complementos antes da apresentação formal
-Adicionar contatos, datas e instituições de formação, certificados, portfólio, cases autorizados, links oficiais e disponibilidade. Confirmar documentação acadêmica e certificado FEBRACI; confirmar também o endereço oficial do Ministério Amor e Verdade antes de divulgá-lo. Não acrescentar clientes, resultados, registros ou credenciais sem comprovação.
+**THALES WALLISON SANTOS FERREIRA**
+
+Administração | Gestão de Projetos | Tecnologia | Marketing | Educação | Terapia | Consultoria Multidisciplinar
