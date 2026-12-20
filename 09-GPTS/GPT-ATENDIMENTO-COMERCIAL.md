@@ -67,3 +67,7 @@ Não reduzir a frente profissional do Vida por Vidas a consultoria de marketing 
 
 ## Atualização transversal — equipe terapêutica (2026-12-20)
 O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam como terapeutas**. Coutinho já havia sido identificado como terapeuta. Os três nomes estão identificados como profissionais terapeutas nesta etapa do projeto. Não atribuir especialidades, abordagens, formação, certificações, registros, habilitações, escopo, experiência específica, modalidade ou disponibilidade sem confirmação individual. A rede profissional pode incluir outros terapeutas, psicanalistas e psicopedagogos e não se limita a esses três nomes. Consultar o cadastro individual antes de divulgar ou ofertar serviços.
+
+
+## Regra de catálogo e apresentação profissional
+A oferta deve ser organizada por serviço e necessidade do público, não por lista fixa de profissionais. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não representam necessariamente toda a rede. A relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. A apresentação de cada profissional depende de validação individual de qualificações, escopo, disponibilidade e autorização.
