@@ -111,3 +111,11 @@ O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estr
 **A validar individualmente:** formação, certificações, registros quando aplicáveis, especialidades, abordagens, limites de atuação, serviços efetivamente oferecidos, modalidade, região, disponibilidade, capacidade, contratos e remuneração. Não inferir equivalência de competências entre os profissionais.
 
 **Próxima ação:** criar/atualizar ficha profissional individual para cada integrante e manter a rede aberta a outros terapeutas, psicanalistas e psicopedagogos.
+
+
+## 9. Atualização da equipe terapêutica — 2026-12-20
+**Informação confirmada pelo responsável:** Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta.
+
+**A validar individualmente:** formação, certificações, registros quando aplicáveis, especialidades, abordagens, limites de atuação, serviços oferecidos, modalidade, região, disponibilidade, capacidade, contratos e remuneração. Não inferir equivalência de competências.
+
+**Próxima ação:** criar/atualizar ficha profissional individual para cada integrante e manter a rede aberta a outros terapeutas, psicanalistas e psicopedagogos.
