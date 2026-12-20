@@ -17,6 +17,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 
 ## Navegação
 - [Visão geral](00-GESTAO/VISAO-GERAL.md)
+- [Status de consolidação e pendências](00-GESTAO/STATUS-DE-CONSOLIDACAO.md)
 - [Plano mestre](00-GESTAO/PLANO-MESTRE.md)
 - [Atuação profissional nas unidades](00-GESTAO/ATUACAO-NAS-UNIDADES.md)
 - [Quadro de execução](00-GESTAO/QUADRO-DE-EXECUCAO.md)
