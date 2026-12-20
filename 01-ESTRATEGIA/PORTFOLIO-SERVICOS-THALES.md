@@ -110,3 +110,31 @@ Dados alinhados ao documento recebido em 2026-12-20:
 - Terapia holística e dependência química: certificação informada pela FEBRACI e 3 anos de experiência relatada em instituições religiosas e atendimento autônomo.
 
 Tratar qualificações e experiências como informações declaradas por Thales, sem acrescentar credenciais, registros ou resultados não comprovados. Diferenciar experiência profissional, formação acadêmica, certificações e cursos livres. A proposta de parceria é inicial e não confirma contratação ou remuneração.
+
+## 10. Rede profissional de atendimentos — frente própria do Vida por Vidas
+
+**Importante:** o portfólio individual de Thales descrito neste documento não representa sozinho toda a oferta de serviços profissionais do ecossistema. O responsável informa que o Vida por Vidas também conta com uma rede de terapeutas, psicanalistas e psicopedagogos. Essa rede constitui uma frente estratégica própria de negócio e deve ser desenvolvida em catálogo separado, sem ser reduzida às qualificações ou à disponibilidade de Thales.
+
+### Mercado institucional (B2B)
+Clínicas, Comunidades Terapêuticas e instituições podem contratar profissionais da rede para atendimento de pessoas acolhidas e familiares, incluindo atendimentos individuais, familiares e atividades educativas/coletivas compatíveis com a qualificação do profissional. Os formatos podem ser contratos mensais, carga horária, pacotes de sessões ou programas institucionais.
+
+### Mercado externo (B2C)
+Pessoas e famílias podem contratar diretamente atendimentos individuais e familiares, mesmo sem vínculo com uma clínica e sem internação. Essa é uma linha de receita independente, com jornada própria de divulgação, procura, escolha do profissional, agendamento, contratação, pagamento e atendimento.
+
+### Serviços a catalogar
+- Terapias e atendimentos individuais, conforme abordagem e escopo do profissional.
+- Psicanálise individual e familiar, quando compatível com formação e competência.
+- Psicopedagogia e atendimentos psicopedagógicos, dentro das qualificações e limites aplicáveis.
+- Atendimento e orientação familiar.
+- Atividades educativas, oficinas, grupos e programas institucionais, quando compatíveis com a qualificação.
+- Práticas holísticas complementares, descritas com transparência e sem substituir cuidados de saúde.
+
+### Regras de gestão da rede
+- Criar ficha individual com formação, credenciais, serviços, público, disponibilidade, modalidade, região, preço e documentos pertinentes.
+- Confirmar habilitações e registros quando exigidos antes de divulgar cada serviço.
+- Identificar quem contrata, presta, recebe, emite documento fiscal e realiza repasses.
+- Separar contratos B2B, atendimentos B2C, consultoria de Thales e receita de encaminhamento de internação.
+- Não inserir conteúdo de sessões ou dados clínicos no CRM de marketing.
+- Preservar autonomia técnica, sigilo, consentimento e limites de cada profissional.
+
+Documento operacional e estratégico de referência: [Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos](REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md).
