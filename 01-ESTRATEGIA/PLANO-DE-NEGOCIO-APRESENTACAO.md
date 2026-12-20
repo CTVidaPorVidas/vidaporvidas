@@ -311,3 +311,7 @@ A formalização societária e os acordos pessoais entre participantes são uma 
 
 ## 18. Referências externas e atualização regulatória
 A pesquisa preliminar de mercado e referências regulatórias está documentada em [PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md](PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md). Ela registra, entre outros pontos, a publicação em 18/12/2026 da notícia do MDS sobre a Portaria MDS nº 1.233/2026, aplicável ao regulamento das Comunidades Terapêuticas Acolhedoras contratadas pelo Ministério; a orientação da Anvisa sobre RDC nº 29/2011 e Nota Técnica nº 3/2024; e a referência à Resolução CONAD nº 10/2024. As fontes não validam o modelo de remuneração da central nem substituem análise jurídica individual.
+
+
+## Atualização transversal — serviços e equipe terapêutica (2026-12-20)
+A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
