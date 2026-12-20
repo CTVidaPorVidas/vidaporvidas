@@ -123,3 +123,7 @@ Thales informa que também trabalha nas unidades, especialmente no Projeto Láza
 - Verificação das normas aplicáveis às modalidades e serviços das instituições.
 
 Este documento registra o modelo informado pelos responsáveis; não constitui parecer jurídico nem confirma que os modelos de remuneração estejam juridicamente validados.
+
+
+## Atualização da capacidade profissional — 2026-12-20
+O responsável confirmou Thales Wallison e Rodrigo Tumas como profissionais que também atuam como terapeutas; Coutinho já havia sido identificado nessa condição. A frente de rede terapêutica deve considerar esses três nomes na etapa inicial de cadastro, sem presumir especialidades, credenciais, escopo ou disponibilidade. Validar individualmente os dados antes de incluir qualquer profissional em catálogo, proposta ou campanha. A rede permanece aberta a outros terapeutas, psicanalistas e psicopedagogos.
