@@ -26,6 +26,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Estratégia](01-ESTRATEGIA/README.md)
 - [Modelo de negócio](01-ESTRATEGIA/MODELO-DE-NEGOCIO.md)
 - [Portfólio de serviços de Thales](01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md)
+- [Currículo-proposta de parceria de Thales](01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md)
 - [Marca e identidade](02-MARCA/README.md)
 - [Cadastro e status das unidades](03-UNIDADES/README.md)
 - [Painel de unidades](03-UNIDADES/STATUS-UNIDADES.md)
