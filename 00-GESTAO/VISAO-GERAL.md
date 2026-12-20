@@ -34,3 +34,14 @@ Endereço informado como ponto de partida. Auditoria técnica, conteúdo, propri
 
 ## Princípios
 Acolhimento, respeito, dignidade, clareza, transparência e informação. Evitar sensacionalismo, estigma, pressão emocional, promessas de cura e garantias de resultado.
+
+
+## Receita secundária e negócios de Thales
+Além da receita principal da central por captação e encaminhamento, existe uma frente secundária de serviços profissionais liderada por Thales Wallison, por meio de seus negócios próprios:
+- Hands Up Consultoria: marketing, vendas, atendimento, negócios e empreendedorismo.
+- Tehkné Solutions: tecnologia e soluções digitais — https://www.tehknesolutions.com.br/
+- Simpleway Academy: educação, design instrucional, conteúdos, livros, consultoria educacional, psicopedagogia dentro do escopo aplicável, treinamentos e palestras — https://simplewayacademy.com.br/
+- Consultoria terapêutica holística e espiritualidade.
+- Gestão, consultoria administrativa e de negócios e sistematização de processos operacionais, terapêuticos e gerenciais.
+
+Thales é o principal responsável pela prestação e execução. Rodrigo poderá receber comissão pelas indicações comerciais que resultem em contratação, conforme percentuais e condições ainda não definidos. Escopos, contratos, faturamento e comissionamento precisam ser formalizados. Consulte `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
