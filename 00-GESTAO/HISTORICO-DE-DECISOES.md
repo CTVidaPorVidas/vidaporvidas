@@ -74,3 +74,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Não apresentar a central como proprietária ou administradora das unidades-base.
 - Não tratar papéis operacionais “Funcionário 1/2/3” como comprovação de vínculo empregatício ou societário.
 - Manter pendentes as validações societárias, jurídicas, fiscais, contratuais, cadastrais e regulatórias que não tenham documentação comprobatória.
+
+## Diretriz de trabalho — foco no negócio, não na formalização da parceria (2026-12-20)
+- O usuário definiu que, enquanto a formalização entre participantes continua em andamento, o trabalho do projeto deve priorizar o desenvolvimento do negócio Vida por Vidas para produzir um projeto completo e apresentável.
+- A formalização societária, contratual e a definição de papéis/remunerações pessoais ficam como trilha separada e posterior; não devem bloquear a elaboração do plano empresarial.
+- O foco empresarial passa a abranger proposta de valor, públicos, mercado, rede de instituições, operação, modelo de receita, custos, finanças, marca, marketing, tecnologia, indicadores, conformidade e expansão.
+- Criado 01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md como documento central de trabalho, versão 0.1.
+- Atualizados plano mestre, status de consolidação, roadmap de 90 dias e README para refletir a prioridade.
+- As três unidades-base permanecem Projeto Lázaro, A Chave e Nova Jornada; a central continua independente.
+- A receita principal pretendida permanece associada à captação/encaminhamento, sujeita a validação jurídica e contábil. A linha complementar de serviços profissionais permanece separada.
+- A jornada operacional, proposta de valor, custos, projeções, demanda, preços, capacidade e metas descritos como propostas ou pendências ainda precisam de validação.
