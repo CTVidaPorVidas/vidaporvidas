@@ -58,3 +58,19 @@ Atualizar com data ISO (AAAA-MM-DD). Diferenciar informações relatadas, decis�
 
 ## Regra de registro
 A central deve ser descrita como independente, mas não se deve afirmar que essa independência elimina automaticamente qualquer responsabilidade legal decorrente de suas próprias atividades. Não tratar propostas como formalmente aprovadas sem aprovação expressa.
+
+
+## Consolidação curricular e atualização documental — 2026-12-20
+- Recebido e conferido o DOCX formatado `01-ESTRATEGIA/CURRÍCULO E PROPOSTA DE PARCERIA PROFISSIONAL - THALES.docx`, publicado na branch `main`, acompanhado da versão Markdown `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`.
+- Alinhado o tempo de experiência em tecnologia/software para **mais de 8 anos**, conforme o documento-fonte. O documento também declara mais de 7 anos em agências de marketing e publicidade, mais de 5 anos em gestão/marketing/vendas e mais de 5 anos como professor de inglês e criador de cursos/livros.
+- Corrigida a referência à certificação informada pela FEBRACI para **terapeuta holístico e em dependência química** (não “dependência clínica”).
+- Consolidada a fonte curricular no contexto mestre, no portfólio, na documentação de equipe, no índice estratégico e no README.
+- Atualizados os oito perfis GPT no repositório para consultar a fonte canônica e respeitar os limites de atuação e a natureza inicial da proposta.
+- A atualização dos arquivos dos GPTs no repositório não altera automaticamente as configurações internas dos GPTs personalizados; essa sincronização continua pendente.
+
+## Correções e regras de consistência
+- Sempre usar o DOCX e o Markdown curriculares como fontes correspondentes. Se houver divergência, conferir o DOCX recebido e registrar a correção antes de atualizar resumos.
+- Distinguir a receita principal da central (captação/encaminhamento) da receita secundária de serviços profissionais de Thales.
+- Não apresentar a central como proprietária ou administradora das unidades-base.
+- Não tratar papéis operacionais “Funcionário 1/2/3” como comprovação de vínculo empregatício ou societário.
+- Manter pendentes as validações societárias, jurídicas, fiscais, contratuais, cadastrais e regulatórias que não tenham documentação comprobatória.
