@@ -35,3 +35,7 @@ Em contas sem integração ao GitHub, o usuário deverá anexar os arquivos nece
 
 ## Continuidade e governança de mudanças
 Antes de iniciar uma nova frente, consultar `00-GESTAO/STATUS-DE-CONSOLIDACAO.md` e `00-GESTAO/HISTORICO-DE-DECISOES.md`. Atualizar documentação apenas quando houver evidência ou decisão identificável. Marcar como pendente o que depender de confirmação humana, jurídica, contábil, institucional ou técnica. Os oito arquivos de perfil neste repositório são fontes de instrução; sua atualização não sincroniza automaticamente as configurações dos GPTs personalizados.
+
+
+## Atualização transversal — equipe terapêutica (2026-12-20)
+O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam como terapeutas**. Coutinho já havia sido identificado como terapeuta. Os três nomes estão identificados como profissionais terapeutas nesta etapa do projeto. Não atribuir especialidades, abordagens, formação, certificações, registros, habilitações, escopo, experiência específica, modalidade ou disponibilidade sem confirmação individual. A rede profissional pode incluir outros terapeutas, psicanalistas e psicopedagogos e não se limita a esses três nomes. Consultar o cadastro individual antes de divulgar ou ofertar serviços.
