@@ -111,3 +111,14 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Para fins de registro inicial, considerar Thales Wallison, Rodrigo Tumas e Coutinho como os três profissionais identificados como terapeutas até esta atualização.
 - A informação não especifica nem comprova especialidades, formação, certificações, registros, habilitações, abordagens, escopos, disponibilidade ou vínculo contratual. Validar cada dado individualmente antes de divulgação ou oferta comercial.
 - A rede pode incluir outros terapeutas, psicanalistas e psicopedagogos; não restringi-la aos três nomes.
+
+ 
+## Pesquisa de mercado e análise estratégica — início da etapa aprovada (2026-12-20)
+- Após aprovação expressa do responsável (“AS”), iniciada pesquisa documental de mercado e análise estratégica do Vida por Vidas.
+- Criado `01-ESTRATEGIA/PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md`, versão 0.1, com indicadores públicos, amostra exploratória de concorrentes, hipóteses de jornada, proposta de valor, posicionamento, aquisição, LGPD, referências sanitárias, riscos de publicidade e estrutura financeira sem valores inventados.
+- Indicadores públicos consultados: levantamento nacional de álcool 2022–2024 divulgado pelo Ministério da Saúde; registros de atendimentos do SUS de 2021, explicitamente tratados como atendimentos e não prevalência; páginas oficiais da RAPS/CAPS e IPEA.
+- Concorrência exploratória: Busca Clínicas, Procure Clínicas, Ache Clínicas, Guia de Reabilitação, LinkTerapia, Busca de Tratamento e outros diretórios/portais. Alegações de alcance e qualidade dos sites são tratadas como autodeclaradas.
+- Referências de conformidade consultadas: Anvisa (RDC 29/2011 e Nota Técnica 3/2024), LGPD e ANPD, políticas do Google Ads e Meta.
+- Conclusões iniciais: não há base suficiente para TAM/SAM/SOM, custo de aquisição, taxas de conversão, receita provável ou comissão por encaminhamento; estes pontos seguem sem validação. Diferencial em teste: informação verificável, transparência do papel da central e conexão autorizada.
+- Mantida a decisão de não coletar nesta etapa dados de profissionais, informações societárias ou confirmação/negociação de parcerias.
+- Próximas pesquisas: aprofundar SEO e procura regional, auditar o site, validar necessidades por entrevistas sem dados clínicos identificáveis e estruturar cenários financeiros com premissas explícitas.
