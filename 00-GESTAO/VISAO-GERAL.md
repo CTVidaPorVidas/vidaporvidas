@@ -1,30 +1,36 @@
 # Visão geral — Vida por Vida
 
-Vida por Vida é uma iniciativa de operação central de marketing, presença digital, comunicação, relacionamento inicial e encaminhamento responsável para unidades participantes que atuam no acolhimento e tratamento relacionado à dependência química e questões correlatas, conforme a classificação e os serviços efetivamente oferecidos por cada instituição.
+## Definição
+Vida por Vida é uma **central independente de CTs**, concebida para conectar pessoas interessadas em internação com Comunidades Terapêuticas e outras instituições parceiras cuja classificação e serviços sejam devidamente verificados.
 
-Não deve ser apresentada automaticamente como clínica, prestadora de tratamento ou entidade mantenedora das unidades. A relação jurídica, operacional e comercial entre a marca central e cada participante deve ser descrita com transparência e validada antes da publicação.
+A central atua em marketing, captação de interessados, primeiro atendimento, organização de informações, relacionamento comercial e encaminhamento. Não é automaticamente proprietária, filial, mantenedora ou administradora das instituições parceiras. A prestação do serviço de acolhimento/tratamento e a gestão interna permanecem com a instituição que efetivamente oferece o serviço, sem prejuízo das responsabilidades legais que possam caber à central por sua própria atuação.
 
-## Objetivos
-- Construir marca central do zero.
-- Organizar presença digital e canais de descoberta.
-- Criar site, páginas por unidade/região, blog e conteúdo educativo.
-- Estruturar captação, atendimento, CRM e encaminhamento.
-- Melhorar qualidade, rastreabilidade e velocidade do atendimento.
-- Medir resultados por canal e unidade.
-- Criar estrutura replicável para incorporar novas unidades.
+## Modelo inicial
+As três unidades-base informadas são:
+1. Projeto Lázaro.
+2. A Chave.
+3. Nova Jornada.
 
-## Abrangência inicial
-Estado de São Paulo, com atenção inicial à Grande São Paulo e ao litoral. A segmentação real será definida conforme endereço, área de atendimento, capacidade e perfil de cada unidade. Não anunciar cobertura em locais sem comprovação.
+Segundo informação do responsável, as três pertencem ao mesmo proprietário e serão utilizadas como base inicial de relacionamento, aprendizado e sistematização. A central Vida por Vida é independente dessas unidades e de quaisquer outras que venham a integrar a rede.
 
-## Marca e arquitetura
-- Vida por Vida: marca central a desenvolver integralmente.
-- Unidades participantes: preservam seus nomes, marcas, identidade, classificação e informações próprias.
-- A relação entre Vida por Vida e cada unidade deve ser explicada de forma verdadeira.
+## Receita e serviços
+A principal receita pretendida é a remuneração comercial pela captação e encaminhamento de interessados para internação, sujeita à validação jurídica e contábil. Como frente complementar, há intenção de oferecer serviços profissionais de marketing às unidades participantes e a outras instituições.
 
-## Website existente
+## Pessoas e governança
+- Rodrigo Tumas: identificado como proprietário atual da Vida por Vida, diretor administrativo do Projeto Lázaro e responsável pela captação (Funcionário 3).
+- Thales Wallison: identificado como dono do projeto de infraestrutura e Funcionário 1; está ingressando como parceiro para desenvolver a estrutura do negócio. Também atua profissionalmente nas unidades, especialmente no Projeto Lázaro, com foco em gestão, tecnologia e sistematização de processos operacionais, terapêuticos e gerenciais, além de marketing. A estrutura societária e os poderes formais precisam ser documentados.
+- Funcionário 2: membros das equipes internas de cada unidade, responsáveis por registrar fotos e vídeos das atividades diárias e reuniões, conforme orientações e autorizações aplicáveis.
+
+## Abrangência
+Foco inicial no estado de São Paulo, especialmente Grande São Paulo e litoral, condicionado à área real de atendimento de cada instituição.
+
+## Marca e comunicação
+Vida por Vida será desenvolvida como marca própria e independente. As unidades preservam nomes e identidades individuais. Toda comunicação deve explicar corretamente a relação comercial e institucional entre a central e cada unidade.
+
+## Website de referência
 https://vidaporvidastratamentos.lovable.app/
 
-Endereço informado como ponto de partida. Auditoria técnica, conteúdo, propriedade, desempenho e decisão sobre manutenção ou reconstrução permanecem pendentes. Não afirmar que o site já foi auditado.
+Endereço informado como ponto de partida. Auditoria técnica, conteúdo, propriedade, desempenho e decisão sobre manutenção ou reconstrução permanecem pendentes.
 
-## Comunicação
-Acolhimento, esperança responsável, respeito, dignidade, clareza, transparência, informação e cuidado. Evitar sensacionalismo, estigma, pressão emocional, promessas de cura e garantias de resultado.
+## Princípios
+Acolhimento, respeito, dignidade, clareza, transparência e informação. Evitar sensacionalismo, estigma, pressão emocional, promessas de cura e garantias de resultado.
