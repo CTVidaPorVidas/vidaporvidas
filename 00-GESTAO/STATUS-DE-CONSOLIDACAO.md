@@ -119,3 +119,7 @@ O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estr
 **A validar individualmente:** formação, certificações, registros quando aplicáveis, especialidades, abordagens, limites de atuação, serviços oferecidos, modalidade, região, disponibilidade, capacidade, contratos e remuneração. Não inferir equivalência de competências.
 
 **Próxima ação:** criar/atualizar ficha profissional individual para cada integrante e manter a rede aberta a outros terapeutas, psicanalistas e psicopedagogos.
+
+
+## Regra de organização da oferta — prioridade aos serviços (2026-12-20)
+O catálogo, o site, as campanhas, o CRM e as jornadas comerciais devem ser organizados **pelos serviços e pelas necessidades dos públicos**, e não por uma lista fixa ou fechada de nomes de profissionais. Os profissionais são a capacidade de execução associada a cada serviço e devem ser apresentados quando houver compatibilidade e dados individuais validados. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não constituem a lista completa da rede. O responsável informou que a relação completa está distribuída em grupos de WhatsApp e contatos; a consolidação dessa relação ainda é pendente. Não inventar, presumir ou apresentar os três como totalidade da rede. Antes de anunciar disponibilidade, validar qualificação, escopo, agenda e autorização do profissional.
