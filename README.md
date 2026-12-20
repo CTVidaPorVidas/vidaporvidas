@@ -61,3 +61,5 @@ Repositório privado, branch principal `main`. O conteúdo representa o conhecim
 
 ## Atualização documental — currículo-proposta de Thales
 A versão Markdown de referência está em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Ela foi alinhada ao DOCX revisado recebido em 2026-12-20. Consulte também o portfólio profissional e os documentos de atuação nas unidades. A proposta permanece inicial, sujeita a negociação e formalização.
+
+- [Pesquisa de mercado e referências regulatórias](01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
