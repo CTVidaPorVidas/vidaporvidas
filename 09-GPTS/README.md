@@ -20,6 +20,9 @@ Cada arquivo GPT é um perfil de instruções que pode ser copiado para as instr
 - GPT-ANALISTA.md
 - GPT-ATENDIMENTO-COMERCIAL.md
 
+## Contexto complementar obrigatório
+Para tarefas relacionadas a serviços, ofertas, marketing, tecnologia, educação, consultoria ou operação das unidades, consultar também `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
+
 ## Regra comum
 Todos os GPTs devem tratar o repositório como fonte de verdade, identificar documentos ausentes, diferenciar fatos de hipóteses e propostas, pedir aprovação para decisões relevantes e entregar resultados documentáveis.
 
