@@ -127,3 +127,7 @@ Este documento registra o modelo informado pelos responsáveis; não constitui p
 
 ## Atualização da capacidade profissional — 2026-12-20
 O responsável confirmou Thales Wallison e Rodrigo Tumas como profissionais que também atuam como terapeutas; Coutinho já havia sido identificado nessa condição. A frente de rede terapêutica deve considerar esses três nomes na etapa inicial de cadastro, sem presumir especialidades, credenciais, escopo ou disponibilidade. Validar individualmente os dados antes de incluir qualquer profissional em catálogo, proposta ou campanha. A rede permanece aberta a outros terapeutas, psicanalistas e psicopedagogos.
+
+
+## Atualização da capacidade profissional — 2026-12-20
+O responsável confirmou Thales Wallison e Rodrigo Tumas como profissionais que também atuam como terapeutas; Coutinho já havia sido identificado nessa condição. Considerar os três nomes na etapa inicial de cadastro, sem presumir especialidades, credenciais, escopo ou disponibilidade. Validar individualmente antes de incluir qualquer profissional em catálogo, proposta ou campanha. A rede permanece aberta a outros terapeutas, psicanalistas e psicopedagogos.
