@@ -64,3 +64,7 @@ Repositório privado, branch principal `main`. O conteúdo representa o conhecim
 A versão Markdown de referência está em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Ela foi alinhada ao DOCX revisado recebido em 2026-12-20. Consulte também o portfólio profissional e os documentos de atuação nas unidades. A proposta permanece inicial, sujeita a negociação e formalização.
 
 - [Pesquisa de mercado e referências regulatórias](01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
+
+
+## Atualização transversal — serviços e equipe terapêutica (2026-12-20)
+A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
