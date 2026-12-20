@@ -4,8 +4,9 @@
 
 ## Catálogo comercial
 - [Catálogo comercial — central, rede profissional B2B/B2C e soluções](CATALOGO-COMERCIAL-SERVICOS.md)
+- [Matriz mestre de serviços — validação, prontidão e implantação](MATRIZ-MESTRE-DE-SERVICOS.md)
 - [Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos](REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md)
-
+- [Portfólio de serviços de Thales e seus negócios](PORTFOLIO-SERVICOS-THALES.md)
 
 ## Modelo central
 Vida por Vida é uma central independente de CTs e instituições parceiras. Sua atividade principal é conectar pessoas interessadas em internação com instituições que possam atender, realizando marketing, captação de contatos, primeiro atendimento, informação e encaminhamento comercial responsável.
@@ -43,16 +44,15 @@ A decisão de admissão e a prestação dos serviços cabem à instituição que
 ## Pendências
 Ver MODELO-DE-NEGOCIO.md e HISTORICO-DE-DECISOES.md para questões societárias, contratuais, regulatórias, operacionais e financeiras ainda não formalizadas.
 
-
 ## Currículo e proposta de parceria profissional
 - [Currículo e proposta — versão Markdown](CURRICULO-PROPOSTA-THALES.md)
 - [Currículo e proposta — DOCX original formatado](CURRÍCULO%20E%20PROPOSTA%20DE%20PARCERIA%20PROFISSIONAL%20-%20THALES.docx)
 
 A proposta apresenta seis frentes de contribuição e quatro etapas de trabalho. É uma proposta inicial, sujeita a alinhamento e formalização; não representa contratação, sociedade, vínculo empregatício, exclusividade ou aprovação prévia de valores.
 
-
 ## Referência de consolidação — 20/12/2026
 - [Auditoria dos chats e fontes](../00-GESTAO/AUDITORIA-CONSOLIDACAO-CHATS-E-FONTES-2026-12-20.md)
 - [Catálogo comercial de serviços](CATALOGO-COMERCIAL-SERVICOS.md)
+- [Matriz mestre de serviços](MATRIZ-MESTRE-DE-SERVICOS.md)
 
 A oferta da rede deve ser organizada por serviços e necessidades, não por uma relação nominal fechada. A frente de serviços profissionais atende B2B e B2C e permanece separada da central de conexão/encaminhamento. Thales e Rodrigo Tumas também são terapeutas; Coutinho é terapeuta da clínica. Não inferir especialidades ou disponibilidade. A relação mais ampla de profissionais permanece pendente de consolidação a partir de grupos de WhatsApp e contatos.
