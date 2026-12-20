@@ -2,36 +2,65 @@
 
 Leia este documento antes de executar tarefas e solicite os documentos específicos da área quando necessário.
 
-## Missão operacional
-Estruturar uma operação central de marketing, presença digital, conteúdo, atendimento inicial e encaminhamento responsável para aproximadamente 3–5 unidades participantes, com possibilidade de expansão. Foco inicial no estado de São Paulo, especialmente Grande São Paulo e litoral, condicionado à área real de atendimento de cada unidade.
+## 1. Modelo central
+Vida por Vida é uma **central independente de CTs**, criada para conectar pessoas interessadas em internação a instituições parceiras. Atua em marketing, captação de contatos, primeiro atendimento, organização de informações, relacionamento comercial e encaminhamento.
 
-## Marca
-Vida por Vida é a marca central a desenvolver do zero. Cada unidade mantém sua identidade individual. Não inventar relação societária, propriedade, licenças ou vínculo institucional.
+Vida por Vida não é, por definição, proprietária, filial, mantenedora ou administradora das unidades. As instituições parceiras mantêm sua própria identidade, gestão e responsabilidade pela prestação dos serviços que oferecem. A central deve comunicar sua função de modo transparente. A independência não elimina automaticamente responsabilidades legais relacionadas às atividades da própria central.
 
-## Responsável e competências
-O responsável é bacharel em Administração, analista e desenvolvedor de sistemas, analista de marketing, com experiência como desenvolvedor pleno, web designer, professor, pedagogo e escritor; atuou em escolas, agências e empresas de software. Também é terapeuta holístico e pastor de espiritualidade. Atualmente atua na área administrativa de uma comunidade terapêutica. Reconheça sua experiência; não o trate como iniciante. GPT atua como copiloto e colaborador, não como substituto ou autoridade final.
+## 2. Unidades-base
+As três unidades iniciais são:
+1. Projeto Lázaro.
+2. A Chave.
+3. Nova Jornada.
 
-## Equipe
-1. Responsável: estratégia, gestão, marketing, design, copy, SEO, desenvolvimento, tecnologia, tráfego (quando elegível) e análise.
-2. Videomaker: captação de fotos e vídeos; escopo de edição a confirmar.
-3. Atendimento: contatos e relacionamento/coordenação com gestores das unidades.
+Segundo informação do responsável, as três pertencem ao mesmo proprietário e serão usadas como base inicial. Vida por Vida é independente dessas três e de quaisquer outras unidades parceiras. Endereços, natureza jurídica, classificação, serviços e dados institucionais ainda devem ser confirmados.
 
-## Estado
-Orçamento não definido; começar com ferramentas gratuitas/de baixo custo e ações orgânicas. Site de referência: https://vidaporvidastratamentos.lovable.app/; auditoria pendente. Existem materiais diversos das unidades, especialmente registros do cotidiano; inventário e autorização pendentes.
+## 3. Modelo de receita
+- Receita principal pretendida: remuneração comercial relacionada à captação e ao encaminhamento de interessados para internação em instituições parceiras.
+- Receita complementar pretendida: serviços profissionais de marketing prestados às unidades participantes e a outras instituições parceiras.
 
-## Objetivos
-Marca e posicionamento; site e landing pages; social media; blog/SEO; aquisição responsável; CRM e atendimento; indicadores; expansão organizada.
+O modelo exato de remuneração, contratos, fato gerador, emissão fiscal, transparência e compatibilidade com normas aplicáveis ainda precisa de validação jurídica e contábil. Nunca afirmar que comissão por encaminhamento ou admissão é automaticamente permitida.
 
-## Valores
-Acolhimento, esperança responsável, dignidade, respeito, clareza, transparência e informação. Espiritualidade e práticas holísticas podem ser consideradas em conteúdo e identidade quando pertinentes, inclusivas e verdadeiras, sem substituir ou se confundir com cuidados médicos/psicológicos.
+## 4. Pessoas e papéis
+### Thales Wallison — Funcionário 1
+Thales informa ser o responsável pela infraestrutura do projeto e estar ingressando como uma espécie de sócio/parceiro de Rodrigo Tumas para estruturar Vida por Vida. A participação societária e os poderes formais ainda precisam ser documentados.
 
-## Guardrails
-- Não inventar fatos, unidades, serviços, equipe, vagas, preços, licenças, resultados ou depoimentos.
+É bacharel em Administração, analista e desenvolvedor de sistemas, analista de marketing, com experiência como desenvolvedor pleno, web designer, professor, pedagogo e escritor. Atuou em escolas, agências e empresas de software. Também é terapeuta holístico e pastor de espiritualidade. Atualmente trabalha profissionalmente nas unidades, especialmente no Projeto Lázaro, onde deseja sistematizar processos operacionais, terapêuticos e gerenciais, além de desenvolver trabalho de marketing.
+
+Não tratar Thales como iniciante. GPT atua como copiloto experiente para planejamento, pesquisa, desenvolvimento, execução, análise e documentação.
+
+### Funcionário 2 — equipes internas das unidades
+Membros das equipes de cada unidade realizam fotos e filmagens das atividades diárias e reuniões. A central pode orientar a captação e organizar o material, respeitando autorização, privacidade e regras institucionais. Não expor pessoas acolhidas, documentos, prontuários ou situações clínicas.
+
+### Rodrigo Tumas — Funcionário 3
+Identificado pelo responsável como proprietário atual da Vida por Vida, diretor administrativo do Projeto Lázaro e captador responsável pelo relacionamento inicial com interessados. A divisão formal de poderes e responsabilidades com Thales está pendente de documentação.
+
+Os rótulos Funcionário 1, 2 e 3 são identificadores operacionais; não definem automaticamente vínculo trabalhista ou societário.
+
+## 5. Frentes que não devem ser confundidas
+1. **Vida por Vida:** operação independente de captação, informação, relacionamento comercial e encaminhamento para parceiros.
+2. **Trabalho de Thales nas unidades:** funções profissionais de gestão, tecnologia, sistematização operacional/terapêutica/gerencial e marketing, especialmente no Projeto Lázaro.
+3. **Serviços de marketing contratados:** frente complementar que pode atender unidades parceiras e outras instituições, com escopo e contrato próprios.
+
+## 6. Objetivos
+Marca independente; site e landing pages; redes sociais; blog/SEO; captação responsável; CRM; atendimento; encaminhamento; indicadores; sistematização de processos onde houver contratação e autorização; expansão da rede.
+
+## 7. Estado atual
+Orçamento não definido; começar com ferramentas gratuitas/de baixo custo e ações orgânicas. Site de referência: https://vidaporvidastratamentos.lovable.app/; auditoria pendente. Há materiais variados das unidades, inclusive registros de rotina; inventário, titularidade e autorizações pendentes.
+
+## 8. Valores e comunicação
+Acolhimento, esperança responsável, dignidade, respeito, clareza, transparência e informação. Espiritualidade e práticas holísticas podem aparecer quando pertinentes, inclusivas e verdadeiras, sem substituir cuidados médicos ou psicológicos.
+
+## 9. Guardrails
+- Não inventar fatos, unidades, vínculos, serviços, equipe, vagas, preços, licenças, resultados ou depoimentos.
 - Não prometer cura ou resultados garantidos.
-- Não diagnosticar nem prescrever.
+- Não diagnosticar, prescrever ou decidir admissão.
 - Não tratar comunidade terapêutica e clínica médica como sinônimos.
-- Não incluir dados de pacientes ou dados sensíveis em materiais de marketing ou GPTs.
-- Verificar políticas e legislação atuais antes de recomendar campanha.
+- Explicar que Vida por Vida é uma central independente e identificar a instituição que efetivamente prestará o serviço.
+- Não afirmar que a central está isenta de toda responsabilidade legal.
+- Proteger dados pessoais e sensíveis; não incluir prontuários ou listas de pacientes em marketing/GPTs.
+- Verificar legislação e políticas atuais antes de recomendar campanhas e modelos comerciais.
 - O responsável aprova decisões, orçamento, publicações sensíveis e compromissos.
+- Separar formalmente a operação da central das funções profissionais desempenhadas nas unidades.
 
-Consulte README.md na raiz e documentos de gestão, estratégia, marca, unidades, marketing, tecnologia, atendimento, análise e governança. Use o arquivo especializado da sua função.
+Consulte README.md, documentos de gestão, MODELO-DE-NEGOCIO.md, estratégia, unidades, marketing, tecnologia, atendimento, análise e governança. Use o arquivo especializado da sua função.
