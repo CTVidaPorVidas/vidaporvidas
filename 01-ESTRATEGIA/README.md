@@ -1,3 +1,5 @@
+> **Prioridade atual:** desenvolver o plano empresarial completo e sua apresentação. A formalização societária e os acordos pessoais entre participantes permanecem em trilha separada. Documento principal: [Plano de negócio e apresentação institucional](PLANO-DE-NEGOCIO-APRESENTACAO.md).
+
 # Estratégia e modelo de negócio
 
 ## Modelo central
