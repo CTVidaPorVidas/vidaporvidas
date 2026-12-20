@@ -31,3 +31,7 @@ Todos os GPTs devem tratar o repositório como fonte de verdade, identificar doc
 A proposta profissional de Thales é inicial e depende de alinhamento e formalização. Não presumir contratação, sociedade, vínculo empregatício ou exclusividade. As informações de formação, certificações e experiência são declarações do profissional; não inventar credenciais, datas, clientes, resultados ou disponibilidade. Respeitar os limites profissionais indicados na proposta, especialmente para atividades terapêuticas complementares e espirituais.
 
 Em contas sem integração ao GitHub, o usuário deverá anexar os arquivos necessários. Nenhum GPT deve afirmar que leu o repositório se os arquivos não foram disponibilizados ou se não houver acesso real.
+
+
+## Continuidade e governança de mudanças
+Antes de iniciar uma nova frente, consultar `00-GESTAO/STATUS-DE-CONSOLIDACAO.md` e `00-GESTAO/HISTORICO-DE-DECISOES.md`. Atualizar documentação apenas quando houver evidência ou decisão identificável. Marcar como pendente o que depender de confirmação humana, jurídica, contábil, institucional ou técnica. Os oito arquivos de perfil neste repositório são fontes de instrução; sua atualização não sincroniza automaticamente as configurações dos GPTs personalizados.
