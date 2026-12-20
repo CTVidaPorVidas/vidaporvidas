@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-20 — Auditoria de consistência e continuidade do projeto
+- Conferido o DOCX curricular publicado na pasta `01-ESTRATEGIA` e mantida a versão Markdown como fonte pesquisável.
+- Corrigida a experiência em tecnologia/software para mais de 8 anos, preservando o dado distinto de mais de 7 anos em agências de marketing e publicidade.
+- Corrigida a referência da certificação informada pela FEBRACI para dependência química.
+- Consolidado o perfil profissional no contexto mestre e no portfólio; removida duplicação do perfil no contexto mestre.
+- Atualizados README principal, índice estratégico, documento de equipe e histórico de decisões.
+- Confirmados os oito arquivos de perfis GPT e suas referências à fonte curricular oficial.
+- Registrada a pendência de sincronização das instruções dentro das configurações dos GPTs personalizados, que não é realizada automaticamente pelo repositório.
+- Mantidas como pendentes as validações jurídicas, societárias, fiscais, cadastrais e operacionais ainda sem comprovação documental.
+
+
 ## 2026-12-20 — Revisão do currículo e proposta profissional de Thales
 - Atualizada a versão Markdown de referência conforme o DOCX revisado recebido nesta etapa.
 - Corrigido o tempo declarado de experiência em tecnologia para mais de 8 anos.
