@@ -11,7 +11,7 @@
 - DOCX curricular original e versão Markdown estão publicados.
 - Vida por Vidas está descrita como central independente.
 - Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
-- Há duas linhas distintas: atividade principal de conexão/encaminhamento e serviços profissionais complementares.
+- Há duas frentes principais de negócio: central de conexão/encaminhamento e serviços profissionais. A segunda inclui a rede de terapeutas, psicanalistas e psicopedagogos com mercado B2B (clínicas, acolhidos e familiares) e B2C (atendimentos individuais e familiares externos), além de consultoria, gestão, marketing, tecnologia e educação.
 - Criado o documento [Plano de negócio e apresentação institucional](../01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md), versão de trabalho 0.1.
 
 ## 2. Premissas do negócio a preservar
