@@ -103,3 +103,11 @@ O currículo-proposta de Thales e o portfólio estão disponíveis na pasta estr
 - Criado 01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md para estruturar a rede de terapeutas, psicanalistas e psicopedagogos em dois mercados: B2B institucional e B2C externo.
 - A oferta institucional pode atender acolhidos e familiares; a oferta externa contempla atendimentos individuais e familiares sem depender de internação.
 - A existência da rede foi informada pelo responsável; quantidade de profissionais, credenciais, agenda, capacidade, contratos, preços e estrutura de faturamento ainda precisam de cadastro e validação.
+
+
+## 9. Atualização da equipe terapêutica — 2026-12-20
+**Informação confirmada pelo responsável:** Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Os três nomes devem constar na identificação inicial da equipe terapêutica.
+
+**A validar individualmente:** formação, certificações, registros quando aplicáveis, especialidades, abordagens, limites de atuação, serviços efetivamente oferecidos, modalidade, região, disponibilidade, capacidade, contratos e remuneração. Não inferir equivalência de competências entre os profissionais.
+
+**Próxima ação:** criar/atualizar ficha profissional individual para cada integrante e manter a rede aberta a outros terapeutas, psicanalistas e psicopedagogos.
