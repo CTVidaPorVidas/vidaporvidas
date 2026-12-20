@@ -16,6 +16,24 @@ Atualizar com data ISO (AAAA-MM-DD). Diferenciar informações relatadas, decis�
 - O Funcionário 2 é composto por membros das equipes internas de cada unidade, que fazem fotos e filmagens de atividades diárias e reuniões.
 - A estrutura de três funções é operacional e não determina, por si só, vínculos trabalhistas ou societários.
 
+## Atualização — portfólio de serviços de Thales e receita secundária (2026-12-20)
+- Thales informa ser proprietário da Tehkné Solutions: https://www.tehknesolutions.com.br/.
+- Thales informa ser proprietário da Simpleway Academy: https://simplewayacademy.com.br/.
+- Hands Up Consultoria é um negócio pessoal de Thales focado em marketing, vendas, atendimento, negócios e empreendedorismo.
+- Receita secundária pretendida: serviços profissionais liderados e executados principalmente por Thales, por meio desses negócios e de suas frentes de consultoria.
+- Portfólio declarado: marketing e vendas; atendimento; consultoria de negócios e empreendedorismo; tecnologia e soluções digitais; educação, design instrucional, conteúdos, livros, consultoria educacional, psicopedagogia dentro do escopo aplicável, treinamentos e palestras; consultoria terapêutica holística e espiritualidade; gestão/consultoria administrativa; sistematização de processos operacionais, terapêuticos e gerenciais.
+- Rodrigo poderá participar como comissionado pelas indicações comerciais que resultem em contratação. Percentuais, evento gerador, regras de apuração e pagamento ainda não foram definidos.
+- Thales é o principal responsável pela prestação e execução dos serviços; cada negócio deve manter escopo, contratos, faturamento e responsabilidades próprios.
+- Criado o documento `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
+
+## Pendências específicas
+- Confirmar dados cadastrais e escopo oficial de cada negócio.
+- Confirmar URL oficial e catálogo da Tehkné Solutions.
+- Definir catálogo, pacotes, preços, contratos, faturamento e propriedade intelectual.
+- Formalizar política de indicação/comissão de Rodrigo.
+- Validar qualificações, limites e regras para serviços terapêuticos, psicopedagógicos e educacionais.
+- Definir separação contratual, fiscal e operacional entre Vida por Vida, Hands Up, Tehkné, Simpleway e unidades clientes.
+
 ## Informações anteriores mantidas
 - O projeto começa com três unidades-base, com possibilidade de expansão para outras instituições.
 - Região inicial de interesse: estado de São Paulo, especialmente Grande São Paulo e litoral, condicionada à cobertura real das unidades.
