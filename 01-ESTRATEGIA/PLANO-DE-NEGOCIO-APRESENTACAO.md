@@ -48,7 +48,11 @@ Pessoas que buscam informações e familiares ou responsáveis que procuram alte
 Comunidades Terapêuticas e outras instituições cuja natureza jurídica, classificação, serviços, documentação, capacidade e condições tenham sido verificadas. Podem se beneficiar de visibilidade, contatos organizados e encaminhamentos compatíveis com sua oferta real.
 
 ### 4.3 Clientes da frente de serviços profissionais
-Instituições, empresas e profissionais que necessitem de apoio em gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos. A contratação desta frente não deve ser confundida com o encaminhamento de interessados.
+Esta frente possui dois mercados próprios:
+- **Institucional (B2B):** clínicas, Comunidades Terapêuticas e outras instituições que contratam profissionais e programas para acolhidos, familiares e, conforme o escopo, equipes.
+- **Externo (B2C):** pessoas e famílias que contratam diretamente atendimentos individuais, familiares e serviços especializados, mesmo sem vínculo com uma clínica ou internação.
+
+Também atende instituições, empresas e profissionais com gestão, marketing, vendas, atendimento, tecnologia, educação, treinamento e processos. A contratação desses serviços não deve ser confundida com o encaminhamento de interessados.
 
 ## 5. Proposta de valor
 
@@ -56,7 +60,11 @@ Instituições, empresas e profissionais que necessitem de apoio em gestão, mar
 
 **Para instituições:** apoio de presença digital e relacionamento, geração de contatos e encaminhamentos organizados, com informações atualizadas e sem retirar a autonomia institucional.
 
-**Para clientes de consultoria:** acesso a serviços profissionais estruturados para melhorar comunicação, processos, gestão, tecnologia, educação e desempenho comercial.
+**Para clínicas e instituições:** acesso organizado a uma rede de profissionais e programas de atendimento terapêutico, psicanalítico e psicopedagógico, conforme necessidade e disponibilidade verificadas, além de consultoria em gestão, marketing e tecnologia.
+
+**Para pessoas e famílias:** acesso direto a profissionais para atendimentos individuais e familiares, sem que a contratação dependa de internação ou vínculo com uma unidade.
+
+**Para clientes de consultoria:** serviços profissionais estruturados para melhorar comunicação, processos, gestão, tecnologia, educação e desempenho comercial.
 
 A proposta de valor deverá ser validada com usuários e instituições. Não divulgar como benefício comprovado aquilo que ainda é objetivo ou hipótese.
 
@@ -75,16 +83,43 @@ Atividades:
 
 **Receita pretendida:** remuneração comercial associada à captação e ao encaminhamento de interessados para instituições parceiras. O formato, fato gerador, valores, faturamento, transparência e compatibilidade jurídica e ética precisam ser avaliados antes da implantação comercial. Não presumir que comissão por paciente, admissão ou encaminhamento seja automaticamente permitida.
 
-### 6.2 Linha complementar — serviços profissionais
+### 6.2 Frente estratégica — rede de serviços profissionais e atendimentos
 
-Portfólio informado:
+Esta é uma frente relevante de geração de receita e crescimento do ecossistema Vida por Vidas. Não se limita à consultoria de gestão: inclui uma rede de terapeutas, psicanalistas e psicopedagogos para atender instituições, pessoas acolhidas e familiares, além do público externo.
+
+**A. Atendimento institucional (B2B)**
+- Clínicas, Comunidades Terapêuticas e outras instituições podem contratar profissionais da rede para atendimentos individuais, familiares e atividades coletivas compatíveis com a qualificação de cada profissional.
+- A oferta pode ser organizada por agenda, carga horária, pacote de sessões ou programa institucional.
+- O público pode incluir acolhidos e familiares; serviços para equipes ou gestores dependem de escopo próprio.
+- A instituição contrata um serviço estruturado, com agenda, profissionais, frequência, responsabilidades, valores e condições definidos.
+
+**B. Atendimento externo (B2C)**
+- Pessoas podem contratar atendimento individual diretamente.
+- Famílias podem contratar atendimento familiar e orientação, mesmo sem internação ou vínculo com uma clínica.
+- O atendimento externo constitui mercado próprio e não depende de encaminhamento para internação.
+- A oferta pode incluir sessões avulsas, pacotes ou acompanhamento, conforme avaliação e decisão do profissional responsável.
+
+**C. Categorias profissionais e serviços**
+- Terapias e atendimentos individuais, conforme abordagem e competência profissional.
+- Psicanálise individual e familiar, quando compatível com a formação e o escopo do profissional.
+- Psicopedagogia e atendimentos psicopedagógicos, dentro das qualificações e limites aplicáveis.
+- Terapia familiar e orientação a familiares.
+- Atividades educativas, psicoeducativas, oficinas, palestras e grupos, quando compatíveis com a qualificação.
+- Práticas holísticas complementares e espiritualidade, sem substituir cuidados de saúde ou serviços regulamentados.
+
+A rede profissional é distinta do portfólio pessoal de Thales. O catálogo deve identificar cada profissional, qualificação, serviço efetivamente oferecido, público, modalidade, região, disponibilidade e condições. Não presumir que todos os profissionais já estejam cadastrados, contratados ou disponíveis.
+
+**D. Consultoria e soluções profissionais**
 - Hands Up Consultoria: marketing, vendas, atendimento, negócios e empreendedorismo;
 - Tehkné Solutions: tecnologia e soluções digitais;
 - Simpleway Academy: educação, design instrucional, conteúdos, livros, treinamentos e consultoria educacional;
 - consultoria administrativa, gestão e sistematização de processos;
+- treinamento, capacitação e desenvolvimento institucional;
 - consultoria terapêutica holística e espiritualidade, dentro dos limites de qualificação e atuação aplicáveis.
 
-Esta linha deve operar com propostas, escopos, preços, contratos, responsáveis, entregáveis e faturamento próprios. Os serviços não devem ser apresentados como incluídos automaticamente na atividade de encaminhamento.
+**Modelos de receita a estruturar:** contratos institucionais recorrentes, pacotes de sessões, programas por período, sessões individuais, sessões familiares, oficinas, treinamentos e projetos de consultoria. Preços, repasses, capacidade, custos, margem, contratação e faturamento dependem de levantamento e validação.
+
+A frente deve ter catálogo, contratação, execução, agenda, controle financeiro e faturamento próprios, separados da atividade central de conexão e encaminhamento. Também é necessário separar os valores devidos aos profissionais da rede, os custos de coordenação e a receita líquida da operação.
 
 ## 7. Modelo operacional da central
 
@@ -188,7 +223,8 @@ A primeira etapa será estabelecer linha de base. Indicadores sugeridos:
 - custo por contato e por encaminhamento, quando houver investimento;
 - atualização e completude dos cadastros das instituições;
 - reclamações, correções e motivos de não conclusão;
-- receita, custos e margem por linha de negócio.
+- receita, custos e margem por linha de negócio;
+- receita, ocupação de agenda, sessões realizadas e margem da rede profissional, separando contratos institucionais (B2B) e atendimentos externos individuais/familiares (B2C).
 
 Não estabelecer metas numéricas sem dados de referência e capacidade operacional.
 
@@ -258,7 +294,10 @@ Esses diferenciais são posicionamentos pretendidos e deverão ser comprovados p
 7. Quais serão os custos fixos, variáveis e o capital de giro?
 8. Quais critérios determinarão a entrada e permanência de instituições na rede?
 9. Como será medido o resultado e qual será o critério para expansão?
-10. Qual será o catálogo inicial, preço e capacidade de entrega da linha complementar de serviços?
+10. Qual será o catálogo inicial, preço e capacidade de entrega da linha complementar de consultoria e tecnologia?
+11. Quantos terapeutas, psicanalistas e psicopedagogos compõem a rede ativa, quais credenciais possuem e qual capacidade de agenda oferecem?
+12. Quais clínicas contratarão serviços da rede para acolhidos e familiares, em quais formatos e frequências?
+13. Qual será a oferta B2C de atendimentos individuais e familiares fora das clínicas, com que jornada de contratação, agenda e faturamento?
 
 ## 17. Base documental e classificação das informações
 
