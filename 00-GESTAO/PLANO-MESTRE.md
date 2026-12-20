@@ -36,3 +36,10 @@ Indicadores e metas numéricas ainda precisam ser estabelecidos após linha de b
 
 ## Governança
 Toda decisão estratégica relevante deve ser aprovada pelo responsável e registrada em HISTORICO-DE-DECISOES.md. GPTs podem recomendar e preparar alternativas, mas não aprovar compromissos, orçamento, alegações clínicas ou mudanças institucionais.
+
+
+## Duas linhas de receita
+1. **Receita principal da Vida por Vida:** captação e encaminhamento comercial de interessados para instituições parceiras, sujeita à validação jurídica e contábil.
+2. **Receita secundária de serviços profissionais:** Thales como principal prestador, por meio de Hands Up Consultoria, Tehkné Solutions, Simpleway Academy e frentes de consultoria terapêutica/espiritual, administrativa, gerencial e de negócios. Rodrigo poderá participar das indicações como comissionado, conforme política ainda a definir.
+
+A contratação dos serviços deve separar central, empresas pessoais, unidades clientes e profissionais responsáveis. Ver `01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md`.
