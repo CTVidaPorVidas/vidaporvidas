@@ -85,3 +85,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Recomenda-se aprofundar “Conexões que se encontram” como primeiro caminho para o símbolo; “Caminho orientado” e “Continuidade e vida” permanecem alternativas.
 - A seleção da rota não aprova logotipo, símbolo, slogan ou cores definitivas. A arte visual gerada é apenas referência conceitual.
 - Nenhuma alteração ou publicação foi realizada no site.
+
+
+## Atualização — direção de arte e protótipo (2026-12-21)
+- Criado 02-MARCA/DIRECAO-DE-ARTE-E-PROMPTS-VIDA-POR-VIDAS.md com direção de arte e prompts detalhados para símbolo, fotografia e interface.
+- Criado 02-MARCA/ESTUDOS-DE-SIMBOLO-VIDA-POR-VIDAS.svg com três estudos vetoriais exploratórios: conexão, percurso e continuidade.
+- Criado 07-ANALISE/PROTOTIPO-HOME-VIDA-POR-VIDAS.html com homepage conceitual responsiva, baseada na direção A e nos quatro núcleos de apresentação.
+- Os arquivos são materiais de trabalho. Símbolos, cores, textos e aplicações não constituem identidade final nem conteúdo aprovado para publicação. Não foram incluídos contatos, preços, unidades, disponibilidade ou alegações operacionais não validadas.
+- O site publicado não foi alterado.
