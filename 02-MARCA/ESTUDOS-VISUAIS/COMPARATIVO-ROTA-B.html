@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vida por Vidas — Estudos visuais Rota B</title>
+<style>
+:root{--ink:#173A45;--muted:#60747a;--paper:#f5f7f6;--line:#dce5e2;--white:#fff;--teal:#2F8C83;--coral:#E58B6B;--gold:#D5A943}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{width:min(1120px,calc(100% - 36px));margin:0 auto;padding:56px 0 72px}
+.kicker{font-size:.76rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.045em;margin:.5rem 0 1rem}
+.lead{max-width:720px;color:var(--muted);font-size:1.08rem}
+.notice{margin:28px 0;padding:14px 18px;border:1px solid #e7d7b4;border-radius:14px;background:#fffaf0;color:#705b2b}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(23,58,69,.045)}
+.card h2{font-size:1.15rem;margin:8px 0 4px}
+.card p{font-size:.94rem;color:var(--muted);min-height:72px;margin:0}
+.symbol{height:190px;display:grid;place-items:center;background:#fbfcfb;border-radius:14px;border:1px solid #edf1ef}
+.symbol svg{width:100%;max-width:270px;height:170px}
+.tag{display:inline-block;border-radius:999px;padding:5px 9px;background:#eaf3f1;color:#286c65;font-size:.72rem;font-weight:700}
+section{margin-top:54px}
+section h2{font-size:1.45rem;letter-spacing:-.02em}
+.palette{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;background:white;padding:8px 12px;font-size:.85rem}
+.dot{width:24px;height:24px;border-radius:50%}
+.small{font-size:.88rem;color:var(--muted)}
+footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.card p{min-height:0}main{padding-top:34px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Vida por Vidas · Identidade em desenvolvimento</div>
+  <h1>Rota B — Caminhos integrados</h1>
+  <p class="lead">Três construções exploratórias para um monograma VV formado por quatro percursos. A direção busca unir humanidade e acolhimento com confiança, clareza e sofisticação.</p>
+  <div class="notice"><strong>Estudos preliminares:</strong> os desenhos e as cores desta página são hipóteses visuais para avaliação. Nenhum deles é o logotipo final ou está liberado para publicação.</div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Estudo 01</span>
+      <div class="symbol">
+        <svg viewBox="0 0 240 180" role="img" aria-label="Monograma VV contínuo">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="13">
+            <path d="M34 38 C43 61 53 87 66 119" stroke="#173A45"/>
+            <path d="M66 119 C78 91 89 63 100 38" stroke="#2F8C83"/>
+            <path d="M100 38 C111 65 122 92 135 119" stroke="#E58B6B"/>
+            <path d="M135 119 C148 91 160 63 174 38" stroke="#D5A943"/>
+          </g>
+          <circle cx="34" cy="38" r="4" fill="#173A45"/><circle cx="174" cy="38" r="4" fill="#D5A943"/>
+        </svg>
+      </div>
+      <h2>VV contínuo</h2>
+      <p>Um percurso dividido em quatro segmentos constrói os dois Vs com ritmo fluido e sensação de continuidade.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Estudo 02</span>
+      <div class="symbol">
+        <svg viewBox="0 0 240 180" role="img" aria-label="Monograma VV de quatro faixas">
+          <g fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-width="12">
+            <path d="M29 34 L65 126 L101 34" stroke="#173A45"/>
+            <path d="M43 34 L79 126 L115 34" stroke="#2F8C83"/>
+            <path d="M101 34 L137 126 L173 34" stroke="#E58B6B"/>
+            <path d="M115 34 L151 126 L187 34" stroke="#D5A943"/>
+          </g>
+        </svg>
+      </div>
+      <h2>Quatro faixas</h2>
+      <p>Quatro linhas paralelas e integradas enfatizam os núcleos distintos que trabalham sob uma única identidade.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Estudo 03</span>
+      <div class="symbol">
+        <svg viewBox="0 0 240 180" role="img" aria-label="Monograma VV modular">
+          <g>
+            <path d="M28 34 H54 L82 112 L110 34 H136 L93 145 H70 Z" fill="#173A45"/>
+            <path d="M104 34 H130 L158 112 L186 34 H212 L169 145 H146 Z" fill="#2F8C83"/>
+            <path d="M78 94 L93 145 H70 Z" fill="#E58B6B"/>
+            <path d="M152 94 L169 145 H146 Z" fill="#D5A943"/>
+          </g>
+        </svg>
+      </div>
+      <h2>Convergência modular</h2>
+      <p>Módulos geométricos compactos convergem em uma forma mais estruturada, com potencial para sistema gráfico.</p>
+    </article>
+  </div>
+  <section>
+    <h2>Paleta de estudo</h2>
+    <p class="small">Cores provisórias para testar hierarquia e equilíbrio. Não são códigos cromáticos aprovados.</p>
+    <div class="palette">
+      <div class="swatch"><span class="dot" style="background:#173A45"></span>Azul-petróleo · #173A45</div>
+      <div class="swatch"><span class="dot" style="background:#2F8C83"></span>Verde-azulado · #2F8C83</div>
+      <div class="swatch"><span class="dot" style="background:#E58B6B"></span>Coral suave · #E58B6B</div>
+      <div class="swatch"><span class="dot" style="background:#D5A943"></span>Dourado discreto · #D5A943</div>
+    </div>
+  </section>
+  <section>
+    <h2>Critérios para a próxima rodada</h2>
+    <ul>
+      <li>Leitura imediata das letras VV.</li>
+      <li>Integração dos quatro percursos sem excesso de elementos.</li>
+      <li>Humanidade e acolhimento sem sentimentalismo.</li>
+      <li>Versões monocromática, negativa e reduzida.</li>
+      <li>Aplicação em avatar, cabeçalho digital e documento institucional.</li>
+    </ul>
+  </section>
+  <footer>Documento de exploração visual · Rota B selecionada · Não utilizar como identidade oficial antes de aprovação expressa.</footer>
+</main>
+</body>
+</html>
