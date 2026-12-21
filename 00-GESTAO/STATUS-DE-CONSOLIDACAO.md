@@ -158,3 +158,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criado o dicionário de indicadores em `07-ANALISE/DICIONARIO-INDICADORES-OPERACIONAIS-V1.md`, com métricas distintas para central, rede B2B, rede B2C e marketing.
 - Atualizados os índices de Atendimento e Análise.
 - Nenhuma plataforma CRM foi escolhida. Não foram importados dados reais nem autorizada coleta/compartilhamento. A próxima tarefa é comparar ferramentas com base nos requisitos e custo total, após as validações de privacidade e responsabilidades.
+
+
+## Atualização — comparativo preliminar de plataformas CRM (2026-12-21)
+- PR #8 — “CRM mínimo e indicadores: especificação funcional v1” — confirmada como merged na branch principal em 21/12/2026 (merge commit `4a77d44dad4493564d130379834eacef6f768cfb`).
+- Criado `06-ATENDIMENTO-COMERCIAL/COMPARATIVO-PLATAFORMAS-CRM-V1.md`, com comparação preliminar de Zoho CRM, Bitrix24, HubSpot e Pipedrive.
+- A análise considera os três pipelines separados, permissões/visibilidade, exportação e backup, custos públicos, região de hospedagem, DPA, suboperadores e transferência internacional.
+- Zoho CRM e Bitrix24 foram indicados somente para prova funcional comparativa com dados fictícios; HubSpot e Pipedrive permanecem referências de experiência e custo. **Nenhum fornecedor foi escolhido.**
+- Preços são referências públicas da data da pesquisa e devem ser reconfirmados diretamente. A existência de certificações, DPA ou conformidade com outros regimes não comprova, isoladamente, adequação da operação à LGPD.
+- Permanecem bloqueados: contratação, implantação, importação de planilhas/contatos reais, conexão de canais e coleta real no CRM.
+- Próxima etapa: se aprovada a comparação, executar prova funcional com dados fictícios e solicitar respostas formais aos fornecedores; em paralelo, validar DPA, região, suboperadores e transferências com responsável jurídico.
