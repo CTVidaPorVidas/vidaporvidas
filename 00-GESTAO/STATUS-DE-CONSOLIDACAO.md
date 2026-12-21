@@ -77,3 +77,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A Proposta A foi recomendada para prototipagem, aproveitando referências editoriais da B e recursos de organização da C. A recomendação não equivale a aprovação.
 - Permanecem pendentes a escolha dos responsáveis, os estudos de logotipo/símbolo e o protótipo desktop/mobile.
 - Nenhuma alteração ou publicação foi realizada no site.
+
+
+## Atualização — seleção da direção visual A (2026-12-21)
+- O responsável escolheu a Proposta A — Confiança humana contemporânea — sem observações adicionais.
+- Criado 02-MARCA/ESTUDO-DE-MARCA-E-SIMBOLO-VIDA-POR-VIDAS.md, versão 0.1, com territórios conceituais de símbolo, composição tipográfica, paleta de trabalho, fotografia, grafismos e critérios para a próxima rodada.
+- Recomenda-se aprofundar “Conexões que se encontram” como primeiro caminho para o símbolo; “Caminho orientado” e “Continuidade e vida” permanecem alternativas.
+- A seleção da rota não aprova logotipo, símbolo, slogan ou cores definitivas. A arte visual gerada é apenas referência conceitual.
+- Nenhuma alteração ou publicação foi realizada no site.
