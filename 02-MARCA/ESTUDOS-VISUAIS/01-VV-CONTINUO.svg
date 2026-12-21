@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title desc">
+  <title id="title">Estudo 1 — VV contínuo</title>
+  <desc id="desc">Monograma abstrato VV desenhado por quatro segmentos contínuos em cores provisórias.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="13">
+    <path d="M34 38 C43 61 53 87 66 119" stroke="#173A45"/>
+    <path d="M66 119 C78 91 89 63 100 38" stroke="#2F8C83"/>
+    <path d="M100 38 C111 65 122 92 135 119" stroke="#E58B6B"/>
+    <path d="M135 119 C148 91 160 63 174 38" stroke="#D5A943"/>
+  </g>
+  <circle cx="34" cy="38" r="4" fill="#173A45"/>
+  <circle cx="174" cy="38" r="4" fill="#D5A943"/>
+</svg>
