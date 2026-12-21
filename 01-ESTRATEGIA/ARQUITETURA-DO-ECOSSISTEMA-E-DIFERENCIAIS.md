@@ -212,3 +212,104 @@ A arquitetura é uma proposta. A publicação final depende da revisão do site 
 - Diferenciais devem ser demonstrados por processos reais e indicadores antes de serem anunciados como fatos.
 
 **Próxima entrega recomendada:** traduzir esta arquitetura em posicionamento final, mapa do site, mensagens por canal e calendário editorial integrado.
+
+
+---
+
+## 13. Arquitetura comercial aprovada — duas frentes e quatro núcleos
+
+**Status desta seção:** arquitetura comercial aprovada para orientar a consolidação do portfólio e os próximos documentos estratégicos. A aprovação da arquitetura não libera automaticamente serviços para divulgação, contratação ou execução.
+
+O modelo comercial do Vida por Vidas será organizado em **duas grandes frentes de negócio**, integradas pela marca e pela experiência, mas separadas em suas jornadas, contratos, execução, faturamento, controles e indicadores.
+
+### Frente A — Central independente de conexão e encaminhamento
+
+**Finalidade:** receber pessoas e famílias que procuram informações e alternativas de acolhimento ou tratamento, organizar administrativamente a solicitação e facilitar uma conexão transparente e autorizada com instituições cuja identidade, atuação e informações relevantes tenham sido verificadas.
+
+**Oferta principal:** atendimento inicial informativo, organização administrativa do contato, apresentação de alternativas verificadas e conexão autorizada com a instituição escolhida.
+
+**Limites inegociáveis:** a central não é clínica, não administra instituições, não realiza diagnóstico ou triagem clínica, não prescreve, não decide admissão, não garante vaga e não promete resultados. O modelo de remuneração, contratação e publicidade da atividade de encaminhamento exige validação jurídica e contábil antes da comercialização.
+
+### Frente B — Ecossistema de serviços profissionais e soluções
+
+**Finalidade:** organizar ofertas profissionais e institucionais em três núcleos comerciais próprios, com contratação e condições específicas.
+
+#### Núcleo 2 — Serviços profissionais
+
+- Atendimentos individuais e familiares.
+- Serviços terapêuticos e psicanalíticos, conforme formação, competência e escopo.
+- Serviços psicopedagógicos e apoio educacional, dentro das qualificações aplicáveis.
+- Programas de atendimento institucional.
+- Grupos, oficinas e atividades complementares compatíveis com a qualificação de quem executa.
+- Práticas holísticas complementares, apresentadas com limites claros e sem substituir cuidados de saúde.
+
+**Mercados:** B2B (clínicas, Comunidades Terapêuticas e outras instituições contratantes) e B2C (pessoas e famílias que contratam diretamente, sem depender de internação ou vínculo com instituição).
+
+#### Núcleo 3 — Soluções institucionais
+
+- Gestão e organização administrativa.
+- Mapeamento, documentação e sistematização de processos.
+- Marketing, posicionamento e comunicação.
+- Vendas, atendimento e relacionamento.
+- Tecnologia, desenvolvimento de sistemas e soluções digitais.
+- Organização de infraestrutura e melhoria operacional.
+- Consultoria e projetos de desenvolvimento institucional.
+
+Cada solução deverá ser descrita como oferta com problema atendido, escopo, entregáveis, limites, prazo, condições de aceite e suporte. A atribuição de execução, contratação e faturamento deverá ser identificada em cada proposta. Serviços financeiros não devem ser atribuídos automaticamente a Thales; a responsabilidade financeira informada para o contexto do projeto permanece distinta das áreas profissionais e empresariais de Thales.
+
+#### Núcleo 4 — Educação e desenvolvimento
+
+- Cursos, treinamentos e capacitação.
+- Palestras, oficinas e experiências formativas.
+- Materiais didáticos, conteúdos e recursos educacionais.
+- Desenho instrucional e projetos de aprendizagem.
+- Desenvolvimento humano e atividades educativas, conforme escopo e competência.
+
+### 13.1. Taxonomia comercial: produto, serviço, projeto, modalidade e complemento
+
+Para evitar duplicidade e confusão no catálogo, cada item deverá ser classificado conforme sua natureza:
+
+| Tipo | Definição | Exemplo ilustrativo |
+|---|---|---|
+| **Produto** | Solução relativamente padronizada, que pode ser licenciada, disponibilizada ou comercializada como unidade identificável | Sistema digital próprio |
+| **Serviço** | Atividade profissional ou operacional prestada a um cliente | Consultoria de processos ou atendimento individual |
+| **Projeto** | Conjunto delimitado de atividades com início, etapas, entregáveis e encerramento | Implantação de sistema ou reorganização administrativa |
+| **Modalidade de entrega** | Forma pela qual um produto ou serviço é disponibilizado | Presencial, remoto, avulso, pacote, recorrente, operação assistida |
+| **Complemento** | Item adicional que amplia uma oferta principal sem necessariamente constituir linha de negócio independente | Treinamento associado à implantação de uma solução |
+
+Uma mesma solução pode combinar produto, serviço e projeto, mas o catálogo deve identificar cada componente e evitar contá-los como negócios diferentes quando forem apenas modalidades de entrega.
+
+### 13.2. Arquitetura de receita e controles
+
+- A Frente A terá modelo de receita próprio, condicionado à validação jurídica e contábil da atividade de conexão e encaminhamento.
+- O Núcleo 2 poderá estruturar receitas B2B e B2C, com separação de contratos, prestadores, pagamentos, repasses e responsabilidades.
+- O Núcleo 3 poderá operar por projetos, implantação, licenciamento, suporte, manutenção e contratos recorrentes, conforme a natureza de cada solução.
+- O Núcleo 4 poderá operar por cursos, turmas, palestras, oficinas, materiais e programas de capacitação.
+- Cada frente/núcleo deverá ter receitas, custos diretos, despesas, tributos, repasses, margem e indicadores identificáveis.
+- Não presumir preço, margem, volume, disponibilidade ou viabilidade antes de levantamento e validação.
+- Não misturar automaticamente caixas, contratos, dados ou responsabilidades entre central, rede profissional e soluções institucionais.
+
+### 13.3. Princípios para organizar o portfólio
+
+1. Organizar ofertas por necessidade atendida e resultado/entregável legítimo, não por nomes de pessoas.
+2. Tratar pessoas, prestadores e parceiros como recursos substituíveis do modelo operacional; a arquitetura do negócio não deve depender da composição atual da equipe.
+3. Distinguir ativos próprios, ativos de terceiros, licenças, integrações e serviços contratados.
+4. Identificar em cada oferta quem comercializa, quem contrata, quem executa, quem recebe e quem responde tecnicamente, sem presumir que esses papéis sejam iguais.
+5. Separar fatos confirmados, declarações, hipóteses, propostas e itens pendentes de validação.
+6. Não divulgar como disponível uma oferta apenas porque ela está descrita no catálogo.
+7. Não condicionar a contratação de uma linha à aquisição de outra.
+8. Preservar consentimento, minimização de dados, privacidade e limites profissionais em todas as jornadas.
+
+### 13.4. Próxima sequência de trabalho
+
+Com a arquitetura aprovada, a sequência documental e estratégica será:
+
+1. Consolidar e classificar o catálogo existente nos quatro núcleos.
+2. Identificar duplicidades e distinguir produtos, serviços, projetos, modalidades e complementos.
+3. Mapear público comprador, necessidade atendida, proposta de valor e modelo de receita de cada oferta.
+4. Definir fichas de produto/serviço e critérios de validação comercial.
+5. Somente depois avançar para custos, precificação, estrutura operacional e validação de ofertas para piloto.
+
+O dimensionamento de pessoas, cadastro de profissionais, formalização de participantes e definição de disponibilidade individual permanecem em etapa posterior e não condicionam a definição da arquitetura do negócio.
+
+**Referência de consolidação:** esta seção deve ser lida em conjunto com `CATALOGO-COMERCIAL-SERVICOS.md` e `MATRIZ-MESTRE-DE-SERVICOS.md`. Em caso de divergência histórica, prevalece a arquitetura comercial aprovada nesta versão, preservando os limites e validações já estabelecidos nesses documentos.
