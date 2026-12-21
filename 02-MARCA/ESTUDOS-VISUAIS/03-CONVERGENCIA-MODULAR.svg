@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title desc">
+  <title id="title">Estudo 3 — Convergência modular</title>
+  <desc id="desc">Quatro módulos geométricos convergem para formar um monograma VV compacto.</desc>
+  <g>
+    <path d="M28 34 H54 L82 112 L110 34 H136 L93 145 H70 Z" fill="#173A45"/>
+    <path d="M104 34 H130 L158 112 L186 34 H212 L169 145 H146 Z" fill="#2F8C83"/>
+    <path d="M78 94 L93 145 H70 Z" fill="#E58B6B"/>
+    <path d="M152 94 L169 145 H146 Z" fill="#D5A943"/>
+  </g>
+</svg>
