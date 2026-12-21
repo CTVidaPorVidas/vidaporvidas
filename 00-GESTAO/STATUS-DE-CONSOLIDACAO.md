@@ -122,3 +122,14 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criados B3-SINTESE-COMBINADA-VV-CORACAO-PESSOAS.svg, COMPARATIVO-B3-SINTESE-COMBINADA.html e PROMPT-B3-SINTESE-COMBINADA.md em 02-MARCA/ESTUDOS-VISUAIS/.
 - Status: combinação aprovada como direção de desenvolvimento, não como logotipo final. Paleta, tipografia, assinatura, proporções finais e aplicações permanecem pendentes.
 - Próxima ação: avaliação humana da síntese; se aprovada, refinar curvas, espessuras, espaços negativos, monocromia e redução. Nenhuma publicação do site ou uso público da marca foi autorizado.
+
+
+## Correção de direção — preservação B3 e um grupo humano central (2026-12-21)
+- O responsável rejeitou a síntese B3 combinada anterior por perder a leitura dos Vs e apresentar acabamento amador.
+- A orientação vigente substitui a instrução anterior de dois grupos: usar **somente um grupo de três pessoas no centro**.
+- Preservar a construção B3 original de quatro camadas e os dois Vs reconhecíveis.
+- Integrar o grupo central como uma única forma corporal fluida, ligada visualmente às camadas internas; não usar ícone solto ou adesivo.
+- O grupo deve ter cor de destaque exclusiva, diferente das quatro cores das camadas.
+- A proposta anterior de coração e seis pessoas fica superada; não inserir coração independente nem grupos laterais.
+- Criados novo SVG editável, HTML e prompt profissional em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: correção em avaliação, não logotipo final. Próximo passo: validar a integração, depois refinar curvas, proporções, espaços negativos, monocromia e redução.
