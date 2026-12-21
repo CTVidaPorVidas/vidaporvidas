@@ -1,8 +1,8 @@
 # Fundamento estratégico da marca — Vida por Vidas
 
-**Versão:** 0.1 — proposta para aprovação  
+**Versão:** 1.0 — fundamento estratégico aprovado  
 **Data:** 2026-12-21  
-**Status:** personalidade aprovada; posicionamento, promessa e mensagens abaixo são propostas estratégicas para validação. Não constituem aprovação de serviços, contratos, alegações comerciais ou publicação.
+**Status:** **APROVADO (AS)** pelo responsável em 2026-12-21. A aprovação abrange o fundamento estratégico, incluindo essência, propósito, posicionamento, proposta de valor, promessa, públicos, arquitetura dos quatro núcleos, tom de voz, princípios de experiência e direção criativa. Não constitui aprovação do logotipo final, slogan definitivo, paleta, tipografia, conteúdo final do site, serviços específicos, contratos, alegações comerciais ou publicação.
 
 ## 1. Decisão de personalidade aprovada
 
@@ -201,7 +201,7 @@ Sua função é organizar conexões e soluções para pessoas, famílias e insti
 - Personalidade equilibrada, com destaque para humanidade e acolhimento.
 - Atributos de confiança, profissionalismo, contemporaneidade e sofisticação como sustentação da personalidade.
 
-### Proposto para aprovação
+### Aprovado nesta etapa — AS em 2026-12-21
 - Essência e propósito.
 - Território e declaração de posicionamento.
 - Proposta de valor e promessa de marca.
@@ -218,4 +218,4 @@ Sua função é organizar conexões e soluções para pessoas, famílias e insti
 
 ## 15. Próxima etapa após aprovação
 
-Desenvolver o **território criativo e o sistema visual**: referências, linguagem formal, paletas originais, tipografia, estudos do monograma VV e aplicações exploratórias. A próxima rodada deverá apresentar alternativas visuais comparáveis, fundamentadas nesta estratégia, antes de produzir a arte-final.
+A aprovação estratégica foi concedida (AS) em 2026-12-21. A próxima etapa é desenvolver o **território criativo e o sistema visual**: referências, linguagem formal, paletas originais, tipografia, estudos do monograma VV e aplicações exploratórias. As alternativas deverão ser comparáveis e fundamentadas nesta estratégia, antes de produzir a arte-final. A aprovação desta etapa não autoriza publicação ou substituição do site.
