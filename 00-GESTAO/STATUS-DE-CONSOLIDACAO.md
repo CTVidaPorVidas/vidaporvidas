@@ -126,3 +126,8 @@
 - Especificadas as dez seções da home, conteúdo-base proposto, CTAs, destinos funcionais, transparência de responsabilidades e estados para frentes ainda em estruturação.
 - Incluídas regras desktop/tablet/mobile, acessibilidade básica, formulário com coleta mínima, componentes, critérios de aceite e pendências de validação.
 - O documento é uma proposta para validação. Nenhuma alteração ou publicação foi realizada no site.
+
+## Atualização — matriz de conteúdo da página inicial (2026-12-21)
+- Criada `07-ANALISE/MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md`, versão 0.1, com redação-base para as seções da home, CTAs, FAQ, formulário, SEO e vocabulário editorial.
+- Cada bloco recebeu status editorial e condições de publicação; alegações, ofertas, canais, dados legais, privacidade, imagens e credenciais permanecem condicionados a evidências e validações.
+- A matriz é proposta para aprovação editorial e institucional. Nenhum texto foi publicado no site.
