@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
-<title id="title">Estudo B3 — Convergência modular</title><desc id="desc">Quatro módulos alongados convergem em um ponto de encontro, formando um símbolo abstrato de conexão.</desc>
-<rect width="320" height="240" fill="#F8F5EF"/>
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M54 42 L160 184 L266 42" fill="none" stroke="#647C86" stroke-width="14"/>
-<path d="M88 42 L160 139 L232 42" fill="none" stroke="#C47C62" stroke-width="12"/>
-<path d="M116 42 L160 104 L204 42" fill="none" stroke="#D8C4A6" stroke-width="10"/>
-<path d="M140 42 L160 70 L180 42" fill="none" stroke="#647C86" stroke-width="8"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="t d"><title id="t">B3 — Quatro módulos convergentes formando VV</title><desc id="d">Quatro módulos geométricos constroem dois Vs compactos com junções visuais controladas.</desc><rect width="320" height="240" fill="#F5F7F6"/><g stroke-linejoin="round"><path d="M43 48 H70 L91 132 L112 48 H139 L101 184 H81 Z" fill="#173A45"/><path d="M62 48 H89 L110 132 L131 48 H158 L120 184 H100 Z" fill="#2F8C83"/><path d="M162 48 H189 L210 132 L231 48 H258 L220 184 H200 Z" fill="#E58B6B"/><path d="M181 48 H208 L229 132 L250 48 H277 L239 184 H219 Z" fill="#D5A943"/></g></svg>
