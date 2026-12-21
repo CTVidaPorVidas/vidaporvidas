@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Vida por Vidas — símbolo isolado</title>
+  <desc id="desc">Símbolo em forma de coração construído por faixas coloridas integradas, envolvendo um grupo unido de três pessoas, acompanhado do nome Vida por Vidas.</desc>
+  <defs>
+    <style>
+      .navy{stroke:#123747}
+      .green{stroke:#27785E}
+      .gold{stroke:#DDA52F}
+      .coral{stroke:#D96F60}
+      .band{fill:none;stroke-width:19;stroke-linecap:round;stroke-linejoin:round}
+      .people{fill:#E6A04A}
+      .wordmark{font-family:Montserrat,Arial,sans-serif;font-size:68px;font-weight:500;letter-spacing:5px;fill:#123747}
+    </style>
+  </defs>
+
+  <!-- Vetorização de referência do símbolo aprovado. Fundo transparente. -->
+  <g class="band">
+    <path class="navy" d="M324 285 C292 230 344 223 394 253 C438 280 470 318 512 340 C554 318 586 280 630 253 C680 223 732 230 700 285 C746 354 707 412 665 474 L548 642 C529 669 495 669 476 642 L359 474 C317 412 278 354 324 285Z"/>
+    <path class="green" d="M343 300 C317 255 358 249 402 276 C443 301 476 336 512 355 C548 336 581 301 622 276 C666 249 707 255 681 300 C720 360 686 409 648 465 L541 615 C524 639 500 639 483 615 L376 465 C338 409 304 360 343 300Z"/>
+    <path class="gold" d="M365 315 C345 281 377 275 414 298 C451 322 481 351 512 368 C543 351 573 322 610 298 C647 275 679 281 659 315 C690 365 661 409 627 456 L534 590 C521 609 503 609 490 590 L397 456 C363 409 334 365 365 315Z"/>
+    <path class="coral" d="M386 333 C371 307 395 302 427 322 C460 344 486 367 512 381 C538 367 564 344 597 322 C629 302 653 307 638 333 C664 375 640 413 610 452 L526 570 C518 582 506 582 498 570 L414 452 C384 413 360 375 386 333Z"/>
+  </g>
+
+  <!-- Grupo central unido de três pessoas, com formas orgânicas simplificadas. -->
+  <g class="people">
+    <circle cx="424" cy="413" r="25"/>
+    <circle cx="512" cy="438" r="25"/>
+    <circle cx="600" cy="413" r="25"/>
+    <path d="M386 505 C389 466 404 447 424 447 C444 447 459 466 462 505 C477 490 493 483 512 483 C531 483 547 490 562 505 C565 466 580 447 600 447 C620 447 635 466 638 505 C646 526 633 548 615 563 L545 615 C526 630 498 630 479 615 L409 563 C391 548 378 526 386 505Z"/>
+    <path d="M424 472 C439 487 449 506 450 526 M600 472 C585 487 575 506 574 526" fill="none" stroke="#F8F6EF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <text class="wordmark" x="512" y="768" text-anchor="middle">VIDA POR VIDAS</text>
+
+  <g fill="none" stroke="#123747" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" transform="translate(130 790)">
+    <g><path d="M0 0 L27 66 L54 0"/></g>
+    <g transform="translate(77 0)"><path d="M15 0 L15 66"/></g>
+    <g transform="translate(125 0)"><path d="M0 0 V66 H17 C57 66 57 0 17 0 Z"/></g>
+    <g transform="translate(201 0)"><path d="M0 66 L24 0 L48 66 M9 43 H39"/></g>
+    <g transform="translate(293 0)"><path d="M0 66 V0 H24 C55 0 55 34 24 34 H0"/></g>
+    <g transform="translate(359 0)"><path d="M25 0 C58 0 58 66 25 66 C-8 66 -8 0 25 0 Z"/></g>
+    <g transform="translate(435 0)"><path d="M0 66 V0 H24 C54 0 54 32 24 32 H0 M24 32 L52 66"/></g>
+    <g transform="translate(531 0)"><path d="M0 0 L27 66 L54 0"/></g>
+    <g transform="translate(608 0)"><path d="M15 0 L15 66"/></g>
+    <g transform="translate(656 0)"><path d="M0 0 V66 H17 C57 66 57 0 17 0 Z"/></g>
+    <g transform="translate(732 0)"><path d="M0 66 L24 0 L48 66 M9 43 H39"/></g>
+    <g transform="translate(808 0)"><path d="M48 8 C37 -2 4 -3 2 17 C0 31 14 32 27 35 C44 39 53 45 48 57 C42 74 9 70 0 58"/></g>
+  </g>
+</svg>
