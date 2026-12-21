@@ -151,3 +151,19 @@ O sistema próprio das clínicas é uma trilha independente para administrar ope
 
 ### Direção da próxima etapa
 A prioridade imediata é avaliar a prontidão de cada oferta com base no inventário de capacidade e nas evidências disponíveis. Não antecipar formalização societária, cadastro completo de profissionais ou negociação de parcerias enquanto essas atividades permanecerem reservadas para fase posterior.
+
+
+## 14. Auditoria de prontidão e capacidade estrutural — 2026-12-21
+Consultar `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md` antes de planejar divulgação, proposta, contratação ou execução de qualquer oferta.
+
+A auditoria avalia os 25 códigos N1–N4 e conclui que o projeto possui base documental e estratégica, mas ainda não demonstrou capacidade operacional comercial suficiente para liberar ofertas. Nenhuma oferta está apta automaticamente.
+
+A Q4 deve avaliar requisitos estruturais e competências organizacionais, não fazer novo levantamento nominal de pessoas. Considerar:
+- governança e separação entre frentes/núcleos;
+- processos comerciais, atendimento e gestão de serviços;
+- tecnologia, sistemas, direitos, licenças e infraestrutura;
+- qualidade, continuidade e suporte;
+- financeiro, contratos e conformidade;
+- dados, privacidade e segurança.
+
+Não confundir experiência pessoal declarada, empresas de propriedade declarada, portfólio, repositórios ou projetos não auditados com capacidade institucional comprovada da Vida por Vidas. Não declarar disponibilidade, preço, parceria, licença, capacidade, contrato ou aptidão comercial sem evidência e aprovação. Formalização nominal, societária e de parceiros permanece em fase posterior.
