@@ -178,3 +178,15 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Esta decisão mais recente **substitui** a instrução anterior de dois grupos de três pessoas (um em cada V) e a direção de formar coração como elemento adicional. Não criar coração independente.
 - Criados B3-REFINAMENTO-VV-GRUPO-CENTRAL.svg, COMPARATIVO-B3-VV-GRUPO-CENTRAL.html e PROMPT-B3-VV-GRUPO-CENTRAL.md.
 - Status: novo conceito para avaliação; não é aprovação final de símbolo, cores ou assinatura.
+
+
+## Aprovação do logotipo oficial Vida por Vidas (2026-12-21)
+
+- O responsável confirmou expressamente que o arquivo `02-MARCA/LOGOTIPO VIDA POR VIDAS OFICIAL.webp` já é o **logotipo oficial aprovado**. Não se trata de uma referência para redesenho conceitual.
+- A composição aprovada apresenta o símbolo de coração formado por faixas coloridas integradas, um único grupo central de três pessoas e a assinatura “VIDA POR VIDAS”.
+- Esta aprovação substitui as etapas e propostas exploratórias anteriores de Rota A, Rota B, B1, B2, B3, coração/grupos e refinamentos. Esses materiais permanecem no repositório somente como histórico de exploração e não devem ser tratados como versões concorrentes do logotipo oficial.
+- O arquivo WEBP original foi preservado sem alteração. Ele prevalece como matriz visual aprovada.
+- Criada a pasta `02-MARCA/LOGOTIPO-OFICIAL/` para reunir o SVG de referência, o prompt mestre de reprodução e as instruções de uso.
+- O SVG recém-criado é uma reconstrução vetorial de referência baseada no WEBP, não uma conversão automática nem uma garantia de correspondência perfeita. Deve passar por conferência óptica fina antes de uso como matriz vetorial final.
+- O prompt mestre foi ajustado para reproduzir fielmente o logotipo existente, sem propor nova identidade ou alterar seus elementos.
+- Próxima etapa técnica: revisar o SVG lado a lado com o WEBP e finalizar curvas, proporções, paleta e tipografia, preservando integralmente a arte aprovada.

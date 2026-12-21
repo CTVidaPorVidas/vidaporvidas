@@ -115,3 +115,22 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - Criados novo SVG editável, HTML de apresentação e prompt profissional: B3-REFINAMENTO-VV-GRUPO-CENTRAL.svg, COMPARATIVO-B3-VV-GRUPO-CENTRAL.html e PROMPT-B3-VV-GRUPO-CENTRAL.md.
 - A proposta anterior de coração e seis pessoas fica superada. Não inserir coração independente nem pessoas separadas nos dois Vs.
 - Status: nova direção de correção em avaliação; não é logotipo final. Cores, proporções finais e assinatura continuam pendentes.
+
+
+## Logotipo oficial aprovado — atualização de 21/12/2026
+
+**Decisão confirmada pelo responsável:** o logotipo enviado em `LOGOTIPO VIDA POR VIDAS OFICIAL.webp` é a identidade visual oficial aprovada da marca Vida por Vidas. Esta decisão substitui as anotações anteriores deste README que indicavam que o logotipo final ainda estava pendente.
+
+### Arquivo oficial e materiais técnicos
+
+- **Imagem original aprovada (WEBP):** [LOGOTIPO VIDA POR VIDAS OFICIAL.webp](LOGOTIPO%20VIDA%20POR%20VIDAS%20OFICIAL.webp). Este arquivo permanece preservado, sem alteração, no diretório principal `02-MARCA/` e é a referência visual primária.
+- **Pasta de arquivos oficiais:** [LOGOTIPO-OFICIAL/](LOGOTIPO-OFICIAL/).
+- **SVG:** [LOGOTIPO-VIDA-POR-VIDAS-OFICIAL.svg](LOGOTIPO-OFICIAL/LOGOTIPO-VIDA-POR-VIDAS-OFICIAL.svg). Reconstrução vetorial de referência baseada no WEBP; requer conferência fina de curvas, proporções, cores e tipografia antes de uso como matriz final.
+- **Prompt mestre:** [PROMPT-MESTRE-REPRODUCAO-LOGOTIPO-OFICIAL.md](LOGOTIPO-OFICIAL/PROMPT-MESTRE-REPRODUCAO-LOGOTIPO-OFICIAL.md).
+- [README dos arquivos oficiais](LOGOTIPO-OFICIAL/README.md).
+
+### Regra de precedência
+
+O WEBP aprovado prevalece sobre todos os estudos anteriores. Os SVGs e comparativos de B1/B2/B3 e refinamentos anteriores permanecem apenas como histórico de exploração, não como alternativas oficiais e não devem ser usados em aplicações públicas no lugar do logotipo aprovado.
+
+A aprovação do logotipo não significa que todo o sistema de identidade esteja concluído: manual de marca, especificações finais de cor, tipografia, área de proteção, reduções e aplicações ainda podem ser documentados a partir desta matriz aprovada.
