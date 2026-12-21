@@ -1,5 +1,5 @@
-> **DIRETRIZ CONSOLIDADA — 20/12/2026 (prioridade sobre textos históricos divergentes):** consulte [Auditoria dos chats e fontes](00-GESTAO/AUDITORIA-CONSOLIDACAO-CHATS-E-FONTES-2026-12-20.md). Vida por Vidas tem duas frentes distintas: (A) central independente de conexão/encaminhamento; (B) rede de serviços profissionais com operação comercial própria, B2B e B2C, incluindo serviços terapêuticos e de desenvolvimento humano e consultoria/soluções institucionais. Organize a oferta por **serviços e necessidades**, não por lista fixa de profissionais. Thales e Rodrigo Tumas também são terapeutas; Coutinho é terapeuta da clínica; os três não representam toda a rede. Não invente especialidades, credenciais, disponibilidade, preços, contratos, resultados ou papéis societários. A formalização dos participantes é trilha posterior, não foco atual. Separe fatos confirmados, declarações, propostas e pendências. A central não administra as unidades parceiras nem assume decisões clínicas ou de admissão.
->
+> **DIRETRIZ CONSOLIDADA — 20/12/2026 (prioridade sobre textos históricos divergentes):** consulte [Auditoria dos chats e fontes](00-GESTAO/AUDITORIA-CONSOLIDACAO-CHATS-E-FONTES-2026-12-20.md). Vida por Vidas tem duas frentes distintas: (A) central independente de conexão/encaminhamento; (B) rede de serviços profissionais com operação comercial própria, B2B e B2C, incluindo serviços terapêuticos e de desenvolvimento humano e consultoria/soluções institucionais. Organize a oferta por **serviços e necessidades**, não por lista fixa de profissionais. Thales e Rodrigo Tumas também são terapeutas; Coutinho é terapeuta da clínica; os três não representam toda a rede. Não invente especialidades, credenciais, disponibilidade, preços, contratos, resultados ou papéis societários. A formalização dos participantes é trilha posterior, não foco atual. A central não administra as unidades parceiras nem assume decisões clínicas ou de admissão.
+
 # Vida por Vidas — Base central do projeto
 
 > Repositório oficial de estratégia, operação, marca, tecnologia e conhecimento dos GPTs do projeto Vida por Vidas.
@@ -12,12 +12,12 @@ A prioridade atual é estruturar o negócio — proposta de valor, mercado, rede
 Este repositório é a **fonte central de verdade** do projeto. Conversas com GPTs são ambientes de trabalho; decisões consolidadas devem ser registradas aqui.
 
 ## Como começar em qualquer GPT
-1. Envie `09-GPTS/00-CONTEXTO-MESTRE.md`.
-2. Envie `09-GPTS/PROTOCOLO-DE-CONTINUIDADE.md`.
+1. Envie 09-GPTS/00-CONTEXTO-MESTRE.md.
+2. Envie 09-GPTS/PROTOCOLO-DE-CONTINUIDADE.md.
 3. Envie o perfil especializado desejado.
 4. Para tarefas concretas, envie também os documentos da área correspondente.
 5. Peça ao GPT para identificar lacunas, ler os documentos e respeitar o histórico de decisões.
-6. Ao concluir, solicite um relatório de continuidade no padrão `09-GPTS/MODELO-PASSAGEM.md`.
+6. Ao concluir, solicite um relatório de continuidade no padrão 09-GPTS/MODELO-PASSAGEM.md.
 
 ## Navegação
 - [Plano de negócio e apresentação institucional](01-ESTRATEGIA/PLANO-DE-NEGOCIO-APRESENTACAO.md)
@@ -36,23 +36,17 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Currículo-proposta de parceria de Thales — Markdown](01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md)
 - [Currículo-proposta de parceria de Thales — DOCX](01-ESTRATEGIA/CURRÍCULO%20E%20PROPOSTA%20DE%20PARCERIA%20PROFISSIONAL%20-%20THALES.docx)
 - [Marca e identidade](02-MARCA/README.md)
+- [Briefing de identidade visual e UI/UX](02-MARCA/BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md)
 - [Cadastro e status das unidades](03-UNIDADES/README.md)
-- [Painel de unidades](03-UNIDADES/STATUS-UNIDADES.md)
-- [Projeto Lázaro](03-UNIDADES/PROJETO-LAZARO.md)
-- [A Chave](03-UNIDADES/A-CHAVE.md)
-- [Nova Jornada](03-UNIDADES/NOVA-JORNADA.md)
 - [Marketing e conteúdo](04-MARKETING/README.md)
-- [Inventário de ativos](04-MARKETING/INVENTARIO-DE-ATIVOS.md)
-- [Plano editorial piloto](04-MARKETING/PLANO-EDITORIAL-PILOTO.md)
 - [Tecnologia](05-TECNOLOGIA/README.md)
 - [Atendimento e CRM](06-ATENDIMENTO-COMERCIAL/README.md)
-- [Pipeline CRM](06-ATENDIMENTO-COMERCIAL/PIPELINE-CRM.md)
-- [Indicadores](07-ANALISE/README.md)
+- [Indicadores e análise](07-ANALISE/README.md)
 - [Governança e conformidade](08-GOVERNANCA/README.md)
 - [Central de GPTs](09-GPTS/README.md)
 
 ## Estado do repositório
-Repositório privado, branch principal `main`. O conteúdo representa o conhecimento recuperado das conversas e decisões relatadas, não uma auditoria independente de todas as operações. Itens não confirmados permanecem marcados como **PENDENTE**, **PROPOSTA** ou **A VALIDAR**.
+Repositório privado, branch principal main. O conteúdo representa o conhecimento recuperado das conversas e decisões relatadas, não uma auditoria independente de todas as operações. Itens não confirmados permanecem marcados como PENDENTE, PROPOSTA ou A VALIDAR.
 
 ## Princípios
 - A pessoa responsável pelo projeto mantém autoridade sobre decisões e aprovações.
@@ -63,10 +57,9 @@ Repositório privado, branch principal `main`. O conteúdo representa o conhecim
 - Trabalhar de forma profissional mesmo com orçamento inicial reduzido.
 
 ## Atualização documental — currículo-proposta de Thales
-A versão Markdown de referência está em `01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md`. Ela foi alinhada ao DOCX revisado recebido em 2026-12-20. Consulte também o portfólio profissional e os documentos de atuação nas unidades. A proposta permanece inicial, sujeita a negociação e formalização.
+A versão Markdown de referência está em 01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md. Ela foi alinhada ao DOCX revisado recebido em 2026-12-20. Consulte também o portfólio profissional e os documentos de atuação nas unidades. A proposta permanece inicial, sujeita a negociação e formalização.
 
 - [Pesquisa de mercado e referências regulatórias](01-ESTRATEGIA/PESQUISA-MERCADO-REFERENCIAS-REGULATORIAS.md)
-
 
 ## Atualização transversal — serviços e equipe terapêutica (2026-12-20)
 A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
