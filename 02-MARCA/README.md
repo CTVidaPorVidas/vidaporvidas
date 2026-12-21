@@ -69,3 +69,21 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - [B2 — Fluxo integrado (SVG)](ESTUDOS-VISUAIS/B2-FLUXO-INTEGRADO.svg)
 - [B3 — Convergência modular (SVG)](ESTUDOS-VISUAIS/B3-CONVERGENCIA-MODULAR.svg)
 - [Prompts profissionais — Rota B](ESTUDOS-VISUAIS/PROMPTS-ROTA-B.md)
+
+
+## Refinamento B3 — coração formado por dois Vs e pessoas (2026-12-21)
+- O responsável selecionou **B3 — Convergência modular** como a base de construção a aprofundar.
+- Nova orientação aprovada para exploração: **os dois Vs devem se unir para formar a silhueta de um coração; cada V deve conter um pictograma de pessoas**, representando união de pessoas.
+- A estrutura deve integrar os elementos: o coração nasce da união dos Vs; os grupos humanos fazem parte de cada V, sem parecer adesivos ou ilustrações sobrepostas.
+- Mantém-se a lógica modular da B3 e a linguagem de quatro faixas integradas.
+- Esta é uma orientação de refinamento, não aprovação de símbolo final, paleta, tipografia ou assinatura.
+- Foram criadas três variações vetoriais editáveis (B3-A, B3-B e B3-C), um comparativo HTML e prompts profissionais específicos.
+
+### Materiais do refinamento B3
+- [Comparativo HTML — coração e pessoas](ESTUDOS-VISUAIS/COMPARATIVO-B3-CORACAO-PESSOAS.html)
+- [B3-A — Coração contínuo com pessoas (SVG)](ESTUDOS-VISUAIS/B3A-CORACAO-CONTINUO-PESSOAS.svg)
+- [B3-B — Coração geométrico com pessoas (SVG)](ESTUDOS-VISUAIS/B3B-CORACAO-GEOMETRICO-PESSOAS.svg)
+- [B3-C — Coração compacto com pessoas (SVG)](ESTUDOS-VISUAIS/B3C-CORACAO-COMPACTO-PESSOAS.svg)
+- [Prompts profissionais — Refinamento B3](ESTUDOS-VISUAIS/PROMPTS-REFINAMENTO-B3-CORACAO-PESSOAS.md)
+
+**Próxima decisão:** escolher B3-A, B3-B ou B3-C para refinamento técnico. Só depois desenvolver assinatura, favicon e aplicações. Cores permanecem provisórias.
