@@ -113,3 +113,12 @@ Avaliar com evidência: custo total e limites do plano; localização e condiç�
 Definição dos agentes e responsabilidades; base legal e transparência por finalidade; aviso de privacidade e canal dos titulares; retenção e descarte; contratos com instituições e fornecedores; plano de incidentes; testes técnicos e treinamento.
 
 **Conclusão:** especificação suficiente para comparar ferramentas e construir protótipo com dados fictícios. Não autoriza importar contatos reais nem iniciar operação.
+
+
+## 0. Fronteira entre CRM comercial e sistema próprio das clínicas
+
+O responsável definiu que haverá um **sistema próprio para todas as operações das clínicas, incluindo CRM**. Esta especificação de CRM de mercado trata exclusivamente das jornadas comerciais da Vida por Vidas (central independente e rede profissional B2B/B2C); não especifica nem substitui o sistema operacional das clínicas.
+
+O sistema próprio das clínicas deverá ser tratado como produto/linha de desenvolvimento independente, com levantamento próprio de requisitos, módulos, usuários, permissões, dados, integrações, segurança, auditoria, implantação e suporte. Não presumir que a lista de módulos ou requisitos deste CRM comercial cubra as necessidades clínicas.
+
+**Regra de não duplicidade:** não contratar CRM externo para gerir pacientes, internações, prontuários, prescrições, farmácia, equipe, rotinas ou demais operações internas das clínicas. Essas capacidades pertencem ao sistema próprio planejado. Integrações entre o sistema próprio e ferramentas comerciais não são presumidas e exigem avaliação e autorização específicas.
