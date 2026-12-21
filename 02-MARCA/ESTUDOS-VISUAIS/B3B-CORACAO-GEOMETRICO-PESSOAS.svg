@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+<title id="title">B3-B — Coração geométrico de dois Vs e pessoas integradas</title><desc id="desc">Dois Vs angulares espelhados compõem um coração modular. Cada V contém um pictograma de pessoas em construção geométrica.</desc>
+<rect width="360" height="280" rx="18" fill="#F5F7F6"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M180 226 L69 104 Q49 83 59 57 Q70 27 105 35 Q145 44 180 99" stroke="#173A45" stroke-width="15"/>
+<path d="M180 226 L291 104 Q311 83 301 57 Q290 27 255 35 Q215 44 180 99" stroke="#2F8C83" stroke-width="15"/>
+<path d="M180 226 L87 118 Q72 100 80 78 Q88 57 111 63 Q143 72 180 126" stroke="#E58B6B" stroke-width="8"/>
+<path d="M180 226 L273 118 Q288 100 280 78 Q272 57 249 63 Q217 72 180 126" stroke="#D5A943" stroke-width="8"/>
+</g>
+<g fill="#173A45">
+<path d="M99 93a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M73 111a8 8 0 1 0 16 0a8 8 0 1 0-16 0"/><path d="M124 111a8 8 0 1 0 16 0a8 8 0 1 0-16 0"/>
+</g><g fill="none" stroke="#173A45" stroke-width="7" stroke-linecap="round"><path d="M91 128q17-21 34 0"/><path d="M65 143q16-20 32 0"/><path d="M117 143q16-20 32 0"/></g>
+<g fill="#2F8C83"><circle cx="261" cy="93" r="9"/><circle cx="287" cy="111" r="8"/><circle cx="236" cy="111" r="8"/></g>
+<g fill="none" stroke="#2F8C83" stroke-width="7" stroke-linecap="round"><path d="M235 128q17-21 34 0"/><path d="M263 143q16-20 32 0"/><path d="M211 143q16-20 32 0"/></g>
+</svg>
