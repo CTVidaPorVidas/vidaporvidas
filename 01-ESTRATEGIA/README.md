@@ -27,6 +27,8 @@ A pesquisa de mercado registra indicadores públicos, concorrentes comparáveis,
 - [Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos](REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md)
 - [Portfólio de serviços de Thales e seus negócios](PORTFOLIO-SERVICOS-THALES.md)
 
+- [Inventário preliminar de capacidade da Vida por Vidas](INVENTARIO-CAPACIDADE-VIDA-POR-VIDAS-V1.md) — levantamento documental inicial; capacidades comerciais ainda dependem de validação.
+
 ## Modelo central
 Vida por Vida é uma central independente de CTs e instituições parceiras. Sua atividade principal é conectar pessoas interessadas em internação com instituições que possam atender, realizando marketing, captação de contatos, primeiro atendimento, informação e encaminhamento comercial responsável.
 
