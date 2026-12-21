@@ -200,3 +200,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O SVG isolado deve conter apenas o símbolo; o SVG completo deve reutilizar a mesma geometria do símbolo e acrescentar somente o lettering próprio.
 - O lettering vetorial existente é estudo preliminar e permanece sujeito a refinamento e aprovação. Conferir os dois SVGs lado a lado com o WEBP antes de qualquer uso final.
 - Esta especificação complementa a aprovação do logotipo original e não reabre as explorações B1/B2/B3 nem autoriza alterações no WEBP.
+
+
+## Decisão — sistema próprio das clínicas e fronteira do CRM comercial (2026-12-21)
+- O responsável definiu que será desenvolvido um sistema próprio para administrar todas as operações das clínicas, incluindo CRM.
+- O sistema próprio das clínicas será uma frente tecnológica separada, com requisitos, módulos, dados, perfis, segurança, auditoria e integrações a especificar em trilha própria.
+- A avaliação de CRM de mercado (Zoho CRM, Bitrix24 e alternativas) fica restrita às operações comerciais da Vida por Vidas: central independente de relacionamento/encaminhamento e rede profissional B2B/B2C.
+- Não usar CRM comercial externo para gerir pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou rotinas internas das clínicas.
+- Não presumir integração nem duplicidade de cadastros entre sistema próprio das clínicas e plataforma comercial Vida por Vidas. Qualquer integração futura exige avaliação e autorização específicas.
+- A contratação de CRM externo não é obrigatória: deverá ser justificada pela necessidade comercial e comparada com a possibilidade de atender essas jornadas na plataforma própria da Vida por Vidas.
