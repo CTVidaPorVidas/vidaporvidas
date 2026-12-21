@@ -39,3 +39,11 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - Estudo comparativo das rotas A (Confiança humana contemporânea), B (Proximidade e acolhimento) e C (Clareza e inovação institucional), com paletas de referência, linguagem fotográfica, aplicações, pontos fortes, riscos e recomendação.
 - A Proposta A é recomendada para prototipagem, com referências editoriais da B e estruturais da C. Trata-se de recomendação, não de escolha aprovada.
 - Próxima decisão humana: escolher ou ajustar a direção antes de desenhar logotipo e protótipo. Nenhuma proposta foi implementada no site.
+
+
+## Seleção da direção A e estudo de símbolo
+- [Estudo de marca e exploração de símbolo — versão 0.1](ESTUDO-DE-MARCA-E-SIMBOLO-VIDA-POR-VIDAS.md).
+- O responsável selecionou a Proposta A — Confiança humana contemporânea — como direção de desenvolvimento, sem observações adicionais.
+- O estudo explora três territórios para o símbolo: conexões que se encontram, caminho orientado e continuidade/vida. Recomenda aprofundar primeiro conexões que se encontram.
+- A direção A está selecionada como base, mas logotipo, símbolo, tipografia, slogan e paleta definitiva continuam pendentes de aprovação.
+- A prancha visual gerada é referência conceitual e não arte-final. O site não foi alterado.
