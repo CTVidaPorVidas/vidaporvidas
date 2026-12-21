@@ -13,9 +13,11 @@
 - DOCX curricular original e versão Markdown estão publicados.
 - Vida por Vidas está descrita como central independente.
 - Unidades-base informadas: Projeto Lázaro, A Chave e Nova Jornada.
-- Existem frentes distintas: central de conexão/encaminhamento; rede de serviços profissionais B2B/B2C; consultoria e soluções institucionais.
-- Plano de negócio, matriz mestre de serviços, auditoria visual, arquitetura, wireframe e matriz de conteúdo da home permanecem documentos de referência.
-- Criado o briefing preliminar de identidade visual e interface UI/UX em 02-MARCA. O documento apresenta três rotas conceituais e recomenda a Rota A apenas para prototipagem e avaliação.
+- A arquitetura comercial foi consolidada em **duas frentes e quatro núcleos**: Frente A — central independente de conexão/encaminhamento; Frente B — ecossistema comercial com N1 (conexão e encaminhamento), N2 (serviços profissionais), N3 (soluções institucionais) e N4 (educação e desenvolvimento), conforme a arquitetura aprovada e os documentos consolidados.
+- O Catálogo Comercial Consolidado V2 e a Matriz Mestre de Serviços foram atualizados e mesclados na `main` pelos PRs #20, #21 e #22.
+- B2B e B2C são segmentos/jornadas, não duplicações automáticas de uma mesma oferta. As ofertas são classificadas como produto, serviço, projeto, modalidade ou complemento.
+- O logotipo oficial foi aprovado pelo responsável; estudos e reconstruções vetoriais anteriores permanecem como histórico/material técnico e não substituem o arquivo WEBP aprovado. A revisão final dos vetores e aplicações continua sujeita à conferência.
+- O sistema próprio das clínicas é uma trilha tecnológica independente. O CRM comercial, se necessário, atende somente às jornadas da Vida por Vidas e não deve administrar pacientes, prontuários, internações, prescrições, farmácia ou rotinas clínicas.
 
 ## Atualização — briefing de identidade visual e UI/UX (2026-12-21)
 - Criado 02-MARCA/BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md, versão 0.1, como proposta preliminar.
@@ -37,34 +39,34 @@
 9. A aprovação final de decisões, orçamento, compromissos e publicações sensíveis pertence aos responsáveis humanos.
 
 ## Próximas prioridades
-### P0 — Avaliação de identidade e protótipo
-- [ ] Avaliar as três rotas visuais e registrar a preferência dos responsáveis.
-- [ ] Validar paleta, tipografia, referências, restrições e aplicações.
-- [ ] Desenvolver duas ou três propostas visuais/moodboards após a escolha ou ajuste da rota.
-- [ ] Criar protótipo da home em desktop e mobile, sem publicar.
-- [ ] Realizar inspeção navegável, técnica, mobile, SEO e conversão do site quando houver acesso adequado.
+
+### P0 — Prontidão das ofertas e coerência do portfólio
+- [ ] Usar o Catálogo Comercial Consolidado V2 e a Matriz Mestre como referências únicas para classificar cada oferta.
+- [ ] Revisar o Inventário Preliminar de Capacidade e responder, com evidências, às perguntas pendentes do responsável.
+- [ ] Classificar cada oferta como execução direta comprovada, estruturação prévia necessária, dependente de parceiro ou roadmap futuro.
+- [ ] Identificar lacunas de escopo, entregáveis, responsável pela execução, requisitos, custos, riscos e validações — sem presumir disponibilidade ou capacidade.
+- [ ] Separar o que pode ser apenas apresentado conceitualmente daquilo que poderá ser divulgado, proposto, contratado ou executado.
 
 ### P1 — Operação, privacidade e experiência
-- [ ] Desenhar protocolo de atendimento informativo e transparência da central.
-- [ ] Definir coleta mínima, aviso de privacidade, compartilhamento e retenção de dados.
-- [ ] Definir CRM mínimo, acessos, segurança e indicadores sem dados sensíveis desnecessários.
-- [ ] Mapear tratamento de reclamações e acompanhamento administrativo.
+- [ ] Revisar e aprovar o protocolo de atendimento informativo da central.
+- [ ] Validar papéis de controlador/operador, bases legais, aviso de privacidade, canal de titulares, retenção, descarte e resposta a incidentes com assessoria competente.
+- [ ] Definir CRM mínimo apenas para as jornadas comerciais da Vida por Vidas; comparar com a alternativa de desenvolver essas jornadas na plataforma própria do negócio.
+- [ ] Executar eventual prova de CRM somente com dados fictícios e autorização específica. Não contatar fornecedores nem criar contas sem aprovação.
 
-### P2 — Pesquisa e estrutura financeira
-- [ ] Aprofundar concorrentes, SEO e intenção de busca regional.
+### P2 — Pesquisa, viabilidade e estrutura financeira
+- [ ] Aprofundar pesquisa de demanda, concorrência, SEO e procura regional.
 - [ ] Validar necessidades de pessoas/familiares por pesquisa ética, sem dados clínicos identificáveis.
-- [ ] Estruturar cenários financeiros com premissas explícitas e dados observáveis.
-- [ ] Delimitar escopo do piloto e critérios de sucesso, sem presumir cobertura ou parcerias.
+- [ ] Estruturar cenários financeiros com premissas explícitas, custos observáveis e receitas separadas por frente/núcleo.
+- [ ] Delimitar um piloto e seus critérios de sucesso, sem presumir cobertura, parceiros ou ofertas disponíveis.
 
 ### P3 — Rede institucional e profissional (fase posterior)
-- [ ] Confirmar dados e documentos das instituições quando houver autorização para iniciar essa fase.
-- [ ] Cadastrar profissionais e validar escopo, qualificação, capacidade, disponibilidade e contratação.
-- [ ] Definir ofertas B2B/B2C, agenda, pagamentos, faturamento, custos e repasses.
+- [ ] Confirmar instituições, profissionais, documentos, qualificações, escopos, capacidade e disponibilidade quando essa fase for autorizada.
+- [ ] Definir contratos, agenda, pagamentos, faturamento, custos e repasses por oferta.
+- [ ] Manter a organização do portfólio por serviços e necessidades, não por lista fixa de pessoas.
 
-### P4 — Formalização e GPTs (trilhas próprias)
-- [ ] Formalizar relação societária/contratual entre participantes, poderes, responsabilidades e remuneração.
-- [ ] Validar contratos e remuneração da atividade principal.
-- [ ] Sincronizar manualmente os arquivos dos oito GPTs em suas configurações, quando houver acesso.
+### P4 — Formalização e sincronização dos GPTs (trilhas próprias)
+- [ ] Formalizar relação societária/contratual entre participantes, poderes, responsabilidades e remuneração em etapa posterior, sem transformar essa pendência no foco atual.
+- [ ] Sincronizar manualmente os arquivos atualizados dos oito GPTs em suas configurações, quando houver acesso.
 
 ## Regra de atualização
 Registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação. A aprovação de uma proposta visual não equivale à aprovação jurídica, institucional ou operacional do conteúdo do site.
@@ -216,3 +218,14 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Não presume equipe, disponibilidade, parceiros, contratos, preços, licenças, sistema próprio concluído ou experiência comercial comprovada.
 - O documento não autoriza acesso a sistemas/dados, movimentação financeira, integrações ou atividades clínicas.
 - Próxima etapa: validar as perguntas do inventário e, com evidências, classificar cada oferta como execução direta, estruturação prévia, parceria ou roadmap futuro.
+
+
+## Atualização — arquitetura comercial, catálogo e matriz mestre consolidados (2026-12-21)
+
+- **PR #20 — arquitetura comercial em duas frentes e quatro núcleos:** mesclada na `main` (merge commit `9213a5f`). Estabelece a Frente A — central independente — e a Frente B — ecossistema comercial organizado em N1 a N4.
+- **PR #21 — Catálogo Comercial Consolidado V2:** mesclada na `main`. Consolida e classifica ofertas, públicos, necessidades, propostas de valor e hipóteses de receita, sem aprovar preços, comissões, margens ou disponibilidade.
+- **PR #22 — Matriz Mestre para os quatro núcleos:** mesclada na `main` (merge commit `c9bde720`). Atualiza códigos mestres, taxonomia, segmentos B2B/B2C e checklist de validação.
+- A arquitetura, o catálogo e a matriz passam a ser a referência conjunta para a organização comercial. Nenhuma oferta foi declarada automaticamente disponível, validada para venda ou autorizada para execução.
+- A etapa seguinte é a análise de prontidão de cada oferta com base no inventário de capacidade, classificando-a como execução direta comprovada, estruturação prévia, dependente de parceiro ou roadmap futuro.
+- A formalização de participantes, o cadastro completo de profissionais e a negociação de parcerias continuam em fase posterior, conforme diretriz consolidada.
+- O CRM comercial permanece separado do sistema próprio das clínicas. Não misturar pacientes, prontuários, internações, prescrições, farmácia ou rotinas internas no CRM comercial.
