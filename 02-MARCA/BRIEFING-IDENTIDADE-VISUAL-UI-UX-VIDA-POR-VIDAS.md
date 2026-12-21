@@ -249,3 +249,9 @@ O responsável selecionou **B3 — Convergência modular** como base visual a ap
 A composição deve preservar a construção modular e as quatro faixas integradas da Rota B. O coração precisa surgir da união dos próprios Vs, não ser um desenho independente sobreposto. Os pictogramas humanos devem integrar a arquitetura de cada V, com formas simples, simétricas e legíveis em tamanho reduzido.
 
 Foram produzidas três variações exploratórias B3-A, B3-B e B3-C, com SVGs editáveis, comparativo HTML e prompts específicos em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-B3-CORACAO-PESSOAS.html). A decisão aprova a direção de exploração, não uma arte-final. Permanecem pendentes a escolha da variação, validação de monocromia, redução, paleta, tipografia e assinatura.
+
+
+## Atualização da direção de símbolo — síntese combinada B3 (2026-12-21)
+A direção visual em desenvolvimento passa a consolidar a decisão humana de combinar B3-A, B3-B e B3-C. A síntese deve reunir fluidez orgânica, precisão geométrica e compacidade, preservando quatro faixas integradas. Os dois Vs devem se unir estruturalmente para formar o coração; cada V deve conter um grupo de exatamente três pessoas, totalizando dois grupos e seis figuras. Os pictogramas precisam integrar a arquitetura do símbolo, sem parecer elementos sobrepostos.
+
+Esta decisão aprova a combinação como direção de desenvolvimento, não o logotipo final. A paleta permanece provisória; tipografia, assinatura, proporções finais, aplicações e publicação continuam pendentes. O estudo vetorial, comparativo HTML e prompt profissional estão em ESTUDOS-VISUAIS/.
