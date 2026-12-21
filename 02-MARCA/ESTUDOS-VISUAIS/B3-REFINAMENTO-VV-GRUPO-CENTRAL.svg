@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+<title id="title">Vida por Vidas — VV de quatro camadas com grupo humano central</title>
+<desc id="desc">Símbolo baseado na construção original B3: quatro camadas formam dois Vs reconhecíveis. No centro, um único grupo conectado de três pessoas, em cor de destaque, integra-se visualmente às faixas.</desc>
+<g stroke-linejoin="round">
+  <!-- Estrutura original B3 preservada: quatro camadas formando dois Vs -->
+  <path d="M43 48 H70 L91 132 L112 48 H139 L101 184 H81 Z" fill="#173A45"/>
+  <path d="M62 48 H89 L110 132 L131 48 H158 L120 184 H100 Z" fill="#2F8C83"/>
+  <path d="M162 48 H189 L210 132 L231 48 H258 L220 184 H200 Z" fill="#E58B6B"/>
+  <path d="M181 48 H208 L229 132 L250 48 H277 L239 184 H219 Z" fill="#D5A943"/>
+</g>
+
+<!-- Ligações suaves: o conjunto humano nasce do espaço central e toca as camadas internas -->
+<g fill="none" stroke="#86549A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M137 125 C143 133 148 139 154 144"/>
+  <path d="M183 125 C177 133 172 139 166 144"/>
+</g>
+
+<!-- Um único grupo de três pessoas: cabeças e silhueta corporal contínua -->
+<g fill="#86549A">
+  <circle cx="160" cy="82" r="9"/>
+  <circle cx="139" cy="96" r="7.5"/>
+  <circle cx="181" cy="96" r="7.5"/>
+  <path d="M145 119
+           C146 105 152 98 160 98
+           C168 98 174 105 175 119
+           C181 111 188 108 194 111
+           C201 114 205 122 206 133
+           C195 140 181 148 160 160
+           C139 148 125 140 114 133
+           C115 122 119 114 126 111
+           C132 108 139 111 145 119 Z"/>
+</g>
+<!-- Recortes sutis para separar visualmente os três ombros sem dividir o grupo em ícones -->
+<g fill="none" stroke="#F5F7F6" stroke-width="3.5" stroke-linecap="round">
+  <path d="M143 119 C147 113 151 111 155 111"/>
+  <path d="M165 111 C169 111 173 113 177 119"/>
+</g>
+</svg>
