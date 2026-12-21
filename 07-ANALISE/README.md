@@ -42,3 +42,7 @@ Acompanhar separadamente da captação e encaminhamento de internações.
 - Recorrência e satisfação, sem registrar conteúdo clínico nos painéis comerciais.
 
 Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados identificáveis como indicadores de marketing. Estabelecer linha de base antes de definir metas.
+
+## Auditoria do site
+
+- [Inventário dos prints do site Vida por Vidas](INVENTARIO-PRINTS-SITE-VIDA-POR-VIDAS.md) — relação dos arquivos de referência, verificação de duplicidades e checklist da auditoria visual. A leitura visual e a análise detalhada permanecem pendentes até que as capturas estejam acessíveis em formato de imagem nesta conversa.
