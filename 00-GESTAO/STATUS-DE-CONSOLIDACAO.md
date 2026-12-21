@@ -105,3 +105,10 @@
 7. Executar piloto controlado após as validações necessárias.
 
 **Regra de atualização:** registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação.
+
+
+## Atualização — auditoria visual do site (2026-12-21)
+- Recebido e inspecionado o ZIP com seis arquivos de captura, correspondentes a duas imagens distintas.
+- Criado `07-ANALISE/AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md`, com mapa da página, transcrição do conteúdo legível, observações de interface, compatibilidade estratégica, alegações a validar, recomendações e backlog.
+- Achado prioritário: a redação atual pode apresentar a central como operadora de tratamentos, unidades e remoções, contrariando a diretriz consolidada de central independente.
+- A auditoria visual inicial está concluída; testes navegáveis, técnicos, mobile, SEO e comprovação documental permanecem pendentes. Nenhuma alteração no site foi executada.
