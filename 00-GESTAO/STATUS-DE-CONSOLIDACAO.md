@@ -184,3 +184,10 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Próxima etapa documental: criado `06-ATENDIMENTO-COMERCIAL/QUESTIONARIO-ESCLARECIMENTOS-FORNECEDORES-CRM-V1.md`, com 31 perguntas, lista de documentos, matriz de respostas e ficha de avaliação.
 - O questionário ainda não foi enviado. Não houve contato externo, criação de contas, execução de testes, contratação, integração de canais ou uso de dados reais.
 - Nenhum fornecedor foi selecionado. Qualquer envio, demonstração ou contratação depende de autorização expressa e validações competentes.
+
+
+## Atualização — controle de evidências da avaliação de CRM (2026-12-21)
+- PR #11 — Questionário de esclarecimentos a fornecedores de CRM v1 — foi mesclada.
+- Criado `06-ATENDIMENTO-COMERCIAL/REGISTRO-RESPOSTAS-E-EVIDENCIAS-CRM-V1.md`, modelo para registrar respostas por pergunta, documentos oficiais, evidências dos testes T01–T20, riscos, pendências e decisão comparativa.
+- O registro inicia vazio: nenhum fornecedor foi contatado, nenhuma resposta recebida e nenhum teste executado.
+- A próxima autorização humana necessária, antes de qualquer contato, deverá definir fornecedores, responsável/canal, dados institucionais compartilháveis e responsáveis pela avaliação. Contato, demonstração, contratação e integração continuam não autorizados.
