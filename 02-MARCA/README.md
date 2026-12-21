@@ -87,3 +87,20 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - [Prompts profissionais — Refinamento B3](ESTUDOS-VISUAIS/PROMPTS-REFINAMENTO-B3-CORACAO-PESSOAS.md)
 
 **Próxima decisão:** escolher B3-A, B3-B ou B3-C para refinamento técnico. Só depois desenvolver assinatura, favicon e aplicações. Cores permanecem provisórias.
+
+
+## Síntese combinada B3 — dois Vs, coração e dois grupos humanos (2026-12-21)
+- Decisão humana: **COMBINAR** B3-A, B3-B e B3-C em uma única construção.
+- Observação obrigatória: manter **dois grupos de três pessoas**, um grupo integrado em cada V (seis figuras no total).
+- A síntese reúne a fluidez orgânica da B3-A, a precisão geométrica da B3-B e a compacidade da B3-C.
+- O coração deve nascer da união estrutural dos dois Vs; não pode ser um elemento independente ou sobreposto.
+- Mantêm-se quatro faixas integradas, linguagem modular e pictogramas humanos incorporados à arquitetura do símbolo.
+- Criado SVG editável da síntese, comparativo HTML dedicado e prompt profissional atualizado.
+- Status: direção de síntese aprovada para exploração; desenho ainda não aprovado como logotipo final. Paleta, tipografia, assinatura e aplicações continuam pendentes.
+
+### Materiais da síntese combinada
+- [Síntese combinada B3 — SVG editável](ESTUDOS-VISUAIS/B3-SINTESE-COMBINADA-VV-CORACAO-PESSOAS.svg)
+- [Comparativo HTML — síntese combinada](ESTUDOS-VISUAIS/COMPARATIVO-B3-SINTESE-COMBINADA.html)
+- [Prompt profissional — síntese combinada](ESTUDOS-VISUAIS/PROMPT-B3-SINTESE-COMBINADA.md)
+
+**Próxima etapa:** avaliar a construção única e, se aprovada, refinar curvas, proporções, espaços negativos, monocromia e legibilidade reduzida. Não avançar para assinatura final ou publicação antes da validação.
