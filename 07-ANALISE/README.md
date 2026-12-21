@@ -46,9 +46,7 @@ Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados id
 ## Auditoria do site
 
 - [Inventário dos prints do site Vida por Vidas](INVENTARIO-PRINTS-SITE-VIDA-POR-VIDAS.md) — relação dos arquivos de referência, verificação de duplicidades e checklist da auditoria visual. A auditoria visual inicial foi concluída em 2026-12-21 após recebimento das capturas em ZIP. Consulte [Auditoria visual do site Vida por Vidas — 2026-12-21](AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md). A inspeção navegável, técnica, mobile, SEO e as validações documentais continuam pendentes.
-
 - [Arquitetura estratégica da nova página inicial](ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md) — proposta de navegação, seções, mensagens, páginas internas, conversão e critérios de aceite, alinhada ao papel de central independente.
-
 - [Wireframe textual detalhado da página inicial](WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md) — especificação textual seção por seção, com conteúdo proposto, CTAs, hierarquia, comportamento desktop/mobile, acessibilidade, formulário e critérios de aceite. Documento para validação; não implementado no site.
-
 - [Matriz de conteúdo da página inicial](MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md) — redação-base por seção, status editorial, CTAs, perguntas frequentes, SEO, vocabulário e evidências necessárias antes da publicação. Proposta para aprovação; não publicada no site.
+- [Briefing de identidade visual e interface (UI/UX)](../02-MARCA/BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md) — documento preliminar com rotas visuais, paleta, tipografia, componentes, responsividade e acessibilidade. Ainda depende de avaliação; não implementado no site.
