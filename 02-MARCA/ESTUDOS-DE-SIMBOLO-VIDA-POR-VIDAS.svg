@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Estudos conceituais de símbolo — Vida por Vidas</title>
+  <desc id="desc">Três alternativas vetoriais abstratas: conexões que se encontram, caminho orientado e continuidade. Estudo não aprovado.</desc>
+  <rect width="1200" height="520" rx="24" fill="#F7F8F5"/>
+  <text x="56" y="58" fill="#163B46" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">VIDA POR VIDAS · ESTUDOS DE SÍMBOLO</text>
+  <text x="56" y="88" fill="#52656A" font-family="Inter,Arial,sans-serif" font-size="14">Direção A — Confiança humana contemporânea · conceitos exploratórios, não aprovados</text>
+  <g transform="translate(70 135)">
+    <rect width="320" height="290" rx="18" fill="#FFFFFF" stroke="#DCE5E2"/>
+    <path d="M75 95 C105 40 145 45 160 105 C175 165 215 170 248 105" fill="none" stroke="#163B46" stroke-width="20" stroke-linecap="round"/>
+    <path d="M75 175 C110 225 145 215 160 155 C175 95 215 90 248 155" fill="none" stroke="#4F8A83" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="160" cy="130" r="10" fill="#D6A451"/>
+    <text x="160" y="250" text-anchor="middle" fill="#163B46" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">01 · CONEXÃO</text>
+    <text x="160" y="274" text-anchor="middle" fill="#52656A" font-family="Inter,Arial,sans-serif" font-size="12">Percursos que se encontram</text>
+  </g>
+  <g transform="translate(440 135)">
+    <rect width="320" height="290" rx="18" fill="#FFFFFF" stroke="#DCE5E2"/>
+    <path d="M70 190 C115 150 150 100 240 80" fill="none" stroke="#163B46" stroke-width="19" stroke-linecap="round"/>
+    <path d="M70 220 C125 185 165 135 245 112" fill="none" stroke="#4F8A83" stroke-width="19" stroke-linecap="round"/>
+    <circle cx="246" cy="80" r="11" fill="#D6A451"/>
+    <text x="160" y="250" text-anchor="middle" fill="#163B46" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">02 · PERCURSO</text>
+    <text x="160" y="274" text-anchor="middle" fill="#52656A" font-family="Inter,Arial,sans-serif" font-size="12">Caminho orientado e aberto</text>
+  </g>
+  <g transform="translate(810 135)">
+    <rect width="320" height="290" rx="18" fill="#FFFFFF" stroke="#DCE5E2"/>
+    <path d="M72 140 C72 60 160 55 160 140 C160 225 248 220 248 140" fill="none" stroke="#163B46" stroke-width="20" stroke-linecap="round"/>
+    <path d="M72 140 C72 220 160 225 160 140 C160 55 248 60 248 140" fill="none" stroke="#4F8A83" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="160" cy="140" r="9" fill="#D6A451"/>
+    <text x="160" y="250" text-anchor="middle" fill="#163B46" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">03 · CONTINUIDADE</text>
+    <text x="160" y="274" text-anchor="middle" fill="#52656A" font-family="Inter,Arial,sans-serif" font-size="12">Movimento e possibilidade</text>
+  </g>
+  <text x="56" y="480" fill="#52656A" font-family="Inter,Arial,sans-serif" font-size="12">Estudo geométrico inicial. Requer refinamento, teste de distintividade e aprovação antes de uso.</text>
+</svg>
