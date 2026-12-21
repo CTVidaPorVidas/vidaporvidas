@@ -47,3 +47,9 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - O estudo explora três territórios para o símbolo: conexões que se encontram, caminho orientado e continuidade/vida. Recomenda aprofundar primeiro conexões que se encontram.
 - A direção A está selecionada como base, mas logotipo, símbolo, tipografia, slogan e paleta definitiva continuam pendentes de aprovação.
 - A prancha visual gerada é referência conceitual e não arte-final. O site não foi alterado.
+
+
+## Direção de arte, prompts e arquivos de exploração
+- [Direção de arte e prompts — versão 0.1](DIRECAO-DE-ARTE-E-PROMPTS-VIDA-POR-VIDAS.md): prompts detalhados para símbolos, fotografia e interface, além de restrições e critérios de avaliação.
+- [Estudos de símbolo em SVG](ESTUDOS-DE-SIMBOLO-VIDA-POR-VIDAS.svg): três alternativas vetoriais exploratórias (conexão, percurso e continuidade), não aprovadas.
+- [Protótipo HTML da página inicial](../07-ANALISE/PROTOTIPO-HOME-VIDA-POR-VIDAS.html): estrutura responsiva inicial para avaliação; não publicado.
