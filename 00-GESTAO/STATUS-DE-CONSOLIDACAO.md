@@ -2,7 +2,7 @@
 
 # Status de consolidação e continuidade — Vida por Vidas
 
-**Data da revisão:** 2026-12-20  
+**Data da revisão:** 2026-12-21  
 **Repositório:** https://github.com/CTVidaPorVidas/vidaporvidas  
 **Branch:** `main`  
 **Direção atual:** desenvolver o negócio completo, sustentável e apresentável. O levantamento de profissionais, formalização societária e parcerias está reservado para fase posterior.
@@ -44,7 +44,8 @@
 - [x] Levantamento inicial de indicadores públicos e referências regulatórias.
 - [x] Registro de hipóteses de proposta de valor, jornada, posicionamento e aquisição.
 - [ ] Aprofundar concorrentes, SEO e intenção de busca regional.
-- [ ] Auditar o site de referência e os ativos digitais.
+- [x] Auditar visualmente o site com base nas capturas fornecidas.
+- [ ] Realizar inspeção navegável, técnica, mobile, SEO e conversão.
 - [ ] Validar necessidades de pessoas/familiares por pesquisa ética, sem dados clínicos identificáveis.
 - [ ] Estruturar cenários financeiros com premissas explícitas e dados observáveis.
 - [ ] Delimitar escopo do piloto e critérios de sucesso, sem presumir cobertura ou parcerias.
@@ -56,7 +57,8 @@
 - [ ] Mapear tratamento de reclamações, confirmação de recebimento e acompanhamento administrativo.
 
 ### P2 — Marca, aquisição e tecnologia
-- [ ] Definir posicionamento, identidade e arquitetura do site com base na pesquisa.
+- [ ] Validar arquitetura e wireframe da página inicial.
+- [ ] Definir posicionamento final, identidade e arquitetura completa do site.
 - [ ] Preparar conteúdo informativo e SEO, com revisão de conformidade.
 - [ ] Verificar políticas de plataformas e elegibilidade antes de mídia paga.
 - [ ] Implementar analytics sem transmitir dados pessoais ou sensíveis.
@@ -96,16 +98,16 @@
 - A remuneração por encaminhamento não foi validada juridicamente ou contabilmente.
 
 ## 6. Próxima sequência recomendada
-1. Aprofundar pesquisa de concorrentes, SEO e procura regional.
-2. Auditar o site e desenhar a jornada informativa.
-3. Validar proposta de valor com pesquisa primária ética e sem dados clínicos identificáveis.
-4. Elaborar estrutura financeira preliminar com variáveis e cenários transparentes.
-5. Desenvolver marca, conteúdo, operação mínima e privacidade.
-6. Só depois, quando autorizado, iniciar cadastros de unidades, profissionais, parcerias e formalizações.
-7. Executar piloto controlado após as validações necessárias.
+1. Validar arquitetura e wireframe textual da página inicial.
+2. Realizar inspeção navegável, técnica, mobile, SEO e conversão do site.
+3. Validar dados institucionais, canais, privacidade e o estado real de cada frente.
+4. Preparar matriz de conteúdo final e briefing visual.
+5. Elaborar estrutura financeira preliminar com variáveis e cenários transparentes.
+6. Desenvolver marca, conteúdo, operação mínima e privacidade.
+7. Só depois, quando autorizado, iniciar cadastros de unidades, profissionais, parcerias e formalizações.
+8. Executar piloto controlado após as validações necessárias.
 
 **Regra de atualização:** registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação.
-
 
 ## Atualização — auditoria visual do site (2026-12-21)
 - Recebido e inspecionado o ZIP com seis arquivos de captura, correspondentes a duas imagens distintas.
@@ -113,9 +115,14 @@
 - Achado prioritário: a redação atual pode apresentar a central como operadora de tratamentos, unidades e remoções, contrariando a diretriz consolidada de central independente.
 - A auditoria visual inicial está concluída; testes navegáveis, técnicos, mobile, SEO e comprovação documental permanecem pendentes. Nenhuma alteração no site foi executada.
 
-
 ## Atualização — arquitetura da nova página inicial (2026-12-21)
 - Criada proposta `07-ANALISE/ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md`, versão 0.1.
 - A proposta organiza a página por públicos e necessidades, explicita os quatro núcleos e separa responsabilidades da central, instituições parceiras e prestadores independentes.
 - Inclui estrutura da home, páginas internas, linguagem recomendada, formulário com coleta mínima, critérios de aceite e decisões ainda pendentes.
 - Documento é proposta para validação; não houve alteração ou publicação no site.
+
+## Atualização — wireframe textual da página inicial (2026-12-21)
+- Criado `07-ANALISE/WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md`, versão 0.1, como detalhamento da arquitetura estratégica.
+- Especificadas as dez seções da home, conteúdo-base proposto, CTAs, destinos funcionais, transparência de responsabilidades e estados para frentes ainda em estruturação.
+- Incluídas regras desktop/tablet/mobile, acessibilidade básica, formulário com coleta mínima, componentes, critérios de aceite e pendências de validação.
+- O documento é uma proposta para validação. Nenhuma alteração ou publicação foi realizada no site.
