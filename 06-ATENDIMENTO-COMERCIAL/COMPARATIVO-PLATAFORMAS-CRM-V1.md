@@ -175,3 +175,12 @@ Nenhuma plataforma deve ser escolhida até que:
 
 ---
 **Nota de atualização:** preços, planos, recursos, termos e regiões de hospedagem devem ser reconfirmados diretamente com cada fornecedor antes de qualquer decisão ou contratação.
+
+
+## 0. Limite de escopo atualizado — 21/12/2026
+
+A comparação de Zoho CRM, Bitrix24 e demais ferramentas comerciais deve ser interpretada exclusivamente como avaliação de apoio às operações comerciais da Vida por Vidas: central independente de relacionamento/encaminhamento e rede profissional B2B/B2C.
+
+O projeto terá também um **sistema próprio para administrar todas as operações das clínicas, incluindo CRM**. Portanto, este comparativo não é uma seleção de plataforma para gestão clínica ou administrativa das unidades e não deve gerar duplicidade com o sistema próprio. Não usar CRM comercial externo para pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou operação interna das clínicas.
+
+A decisão de contratar uma ferramenta externa depende de demonstrar necessidade e vantagem para as jornadas comerciais da Vida por Vidas, considerando inclusive a possibilidade de desenvolver essas funções na própria plataforma do negócio. Nenhuma contratação está aprovada.
