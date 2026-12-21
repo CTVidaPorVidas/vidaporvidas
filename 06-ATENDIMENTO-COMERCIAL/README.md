@@ -59,3 +59,5 @@ Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhe
 
 ## Especificação do CRM
 - [Especificação funcional do CRM mínimo — v1](ESPECIFICACAO-CRM-MINIMO-V1.md) — objetos, campos mínimos, pipelines separados, permissões, automações permitidas/bloqueadas, critérios de seleção e testes com dados fictícios. Não autoriza implantação nem importação de contatos reais.
+
+- [Comparativo preliminar de plataformas CRM — v1](COMPARATIVO-PLATAFORMAS-CRM-V1.md) — preços públicos consultados, recursos, privacidade, exportação, riscos e roteiro de prova funcional. Não seleciona fornecedor nem autoriza contratação ou uso de dados reais.
