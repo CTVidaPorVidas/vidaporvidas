@@ -43,6 +43,21 @@ Também declara manter **mais de 80 repositórios de sistemas** e ter realizado 
 | 7 | Unidade voluntária para piloto com autorização formal | PENDENTE |
 | 8 | Serviços prioritários para a primeira oferta mínima | PENDENTE |
 
-## Próxima pergunta
+## Diretriz para a continuidade do inventário
 
-Prosseguir para Q4: disponibilidade real de equipe, atendimento, implantação e suporte, incluindo horas semanais disponíveis. Não presumir que a existência de empresas ou portfólio represente equipe contratada ou capacidade operacional recorrente.
+O inventário deve priorizar o **negócio e sua capacidade estrutural**, não o quadro nominal de pessoas. A equipe poderá ser contratada, ampliada ou substituída conforme a necessidade e a evolução da operação. Portanto, disponibilidade individual, nomes, vínculos e horas de cada pessoa não serão objeto desta etapa.
+
+A análise deverá se concentrar em:
+- serviços e soluções que compõem a oferta;
+- processos e modelo operacional necessários;
+- recursos, sistemas, infraestrutura e competências organizacionais exigidos;
+- requisitos de qualidade, segurança, conformidade e suporte;
+- custos, modelo de contratação e possibilidade de escala.
+
+A capacidade de execução por pessoas será dimensionada posteriormente, durante o planejamento operacional de cada serviço, sem limitar previamente o desenho do negócio.
+
+## Próxima etapa — Q4 reformulada
+
+**Quais recursos estruturais, processos, sistemas, infraestrutura e competências organizacionais precisam existir para entregar os serviços e soluções da Vida por Vidas com qualidade e possibilidade de escala?**
+
+Essa pergunta será respondida a partir do modelo de negócio e das ofertas, não de uma lista de colaboradores atuais.
