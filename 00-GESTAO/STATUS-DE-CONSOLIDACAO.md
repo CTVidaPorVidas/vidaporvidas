@@ -191,3 +191,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criado `06-ATENDIMENTO-COMERCIAL/REGISTRO-RESPOSTAS-E-EVIDENCIAS-CRM-V1.md`, modelo para registrar respostas por pergunta, documentos oficiais, evidências dos testes T01–T20, riscos, pendências e decisão comparativa.
 - O registro inicia vazio: nenhum fornecedor foi contatado, nenhuma resposta recebida e nenhum teste executado.
 - A próxima autorização humana necessária, antes de qualquer contato, deverá definir fornecedores, responsável/canal, dados institucionais compartilháveis e responsáveis pela avaliação. Contato, demonstração, contratação e integração continuam não autorizados.
+
+
+## Atualização — preparação de autorização interna para consulta documental de CRM (2026-12-21)
+- PR #7 — marca/logotipo oficial SVG e prompt — já consta como integrada à main; a conferência estrutural dos SVGs foi registrada, mas a comparação óptica fina com o WEBP permanece necessária antes de tratar os SVGs como matriz vetorial final.
+- PR #12 — registro de respostas e evidências da avaliação de CRM — também consta como integrada à main. O registro permanece vazio: nenhum fornecedor foi contatado, nenhuma resposta foi recebida, nenhuma demonstração ou prova funcional foi executada e nenhum orçamento ou fornecedor foi aprovado.
+- Criada a minuta 06-ATENDIMENTO-COMERCIAL/AUTORIZACAO-INTERNA-CONSULTA-FORNECEDORES-CRM-V1.md para submeter aos responsáveis uma decisão explícita sobre eventual consulta documental a Zoho CRM e Bitrix24.
+- A minuta não é uma autorização concedida. Não permite contato até que fornecedores, responsável, canal, dados institucionais compartilháveis, aprovadores e prazo sejam preenchidos e aprovados de forma rastreável.
+- Mesmo após eventual aprovação da consulta, demonstração, criação de conta/trial, teste, integração, importação de dados, contratação e implantação continuam dependendo de autorizações separadas.
+- Próxima decisão humana: revisar e aprovar, rejeitar ou devolver para ajustes a minuta de autorização interna. Enquanto isso, não contatar fornecedores.
