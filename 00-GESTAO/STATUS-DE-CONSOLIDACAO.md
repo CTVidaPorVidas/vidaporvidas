@@ -247,3 +247,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Foram preservados os limites: sem decisões clínicas ou de admissão pela central; sem prontuários/conteúdo de sessões no CRM comercial; sem acesso a sistemas, dados ou ativos de clientes sem autorização formal.
 - O modelo é documental e não libera ofertas, não nomeia responsáveis, não aprova preços/comissões, fornecedores, ferramentas, pilotos ou operação.
 - Próxima etapa, após validação deste desenho: selecionar poucas ofertas-piloto candidatas e preparar fichas de prontidão e procedimentos mínimos, sem iniciar execução externa antes de autorização específica.
+
+
+## Atualização — shortlist de candidatas a piloto (2026-12-21)
+- PR #25 — Modelo operacional dos quatro núcleos — confirmado como merged na main (merge commit `2289799c03f7184b588b49bb9d245779fb275d8c`).
+- Criada a matriz `01-ESTRATEGIA/MATRIZ-SELECAO-CANDIDATAS-PILOTO-V1.md`, com shortlist documental, critérios qualitativos e portões para eventual piloto.
+- Candidatas sugeridas para aprofundamento: N3-02 Processos, documentação e rotina de gestão (prioridade 1); N4-05 Design instrucional e consultoria educacional (prioridade 2); N4-02 Palestras, oficinas e workshops educativos (prioridade 3, condicional).
+- A prioridade refere-se somente à preparação documental. Nenhuma oferta foi selecionada definitivamente, liberada, contratada ou autorizada para piloto externo.
+- A primeira prova sugerida para N3-02 é um protótipo interno com cenário e dados fictícios. N4-05 e N4-02 também podem ter protótipos documentais, condicionados a autoria, conteúdo e responsável validados.
+- N1, serviços profissionais N2, controles financeiros, CRM/tecnologia/segurança e conteúdos sujeitos a direitos foram mantidos fora da primeira prioridade devido às dependências jurídicas, profissionais, técnicas, financeiras, de privacidade ou licenciamento.
+- Próxima decisão humana: aprovar ou ajustar a shortlist e escolher qual candidata aprofundar. Contato externo, divulgação, contratação, acesso a sistemas/dados reais e execução com clientes continuam não autorizados.
