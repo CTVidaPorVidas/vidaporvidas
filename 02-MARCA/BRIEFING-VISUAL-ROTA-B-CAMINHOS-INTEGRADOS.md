@@ -2,7 +2,7 @@
 
 **Versão:** 0.1 — briefing de exploração visual  
 **Data:** 2026-12-21  
-**Status:** território criativo selecionado (B). Briefing para desenvolvimento dos estudos; não é arte-final aprovada.
+**Status:** território criativo selecionado (B); autorização AS recebida em 2026-12-21 para avançar ao desenvolvimento dos estudos visuais comparativos. Este briefing não é arte-final aprovada.
 
 ## 1. Decisão registrada
 
@@ -105,9 +105,11 @@ Avaliar cada estudo de 1 a 5 em:
 
 Apresentar justificativa breve para cada nota e destacar eventuais limitações.
 
-## 10. Critério para avançar
+## 10. Registro da autorização e critério para avançar
 
-A próxima apresentação deverá conter estudos visuais reais e comparáveis, não apenas descrições. A pessoa responsável poderá:
+**Decisão do responsável:** AS — aprovado, siga para o próximo, recebido em 2026-12-21. A autorização permite desenvolver os estudos visuais comparativos descritos neste briefing.
+
+A geração da prancha visual foi tentada, mas a ferramenta de imagem informou indisponibilidade temporária por limite de uso. Portanto, nenhum desenho visual foi produzido ou aprovado nesta execução. A próxima apresentação deverá conter estudos visuais reais e comparáveis, não apenas descrições. A pessoa responsável poderá:
 - escolher um estudo para refinamento;
 - pedir combinação de elementos;
 - solicitar ajustes;
