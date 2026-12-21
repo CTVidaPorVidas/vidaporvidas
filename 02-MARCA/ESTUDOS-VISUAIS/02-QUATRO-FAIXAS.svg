@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title desc">
+  <title id="title">Estudo 2 — Quatro faixas integradas</title>
+  <desc id="desc">Quatro faixas coloridas formam dois Vs conectados, com sobreposição visual controlada.</desc>
+  <g fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-width="12">
+    <path d="M29 34 L65 126 L101 34" stroke="#173A45"/>
+    <path d="M43 34 L79 126 L115 34" stroke="#2F8C83"/>
+    <path d="M101 34 L137 126 L173 34" stroke="#E58B6B"/>
+    <path d="M115 34 L151 126 L187 34" stroke="#D5A943"/>
+  </g>
+</svg>
