@@ -116,3 +116,16 @@ A geração da prancha visual foi tentada, mas a ferramenta de imagem informou i
 - rejeitar os estudos e reabrir a exploração.
 
 Somente após aprovação expressa do estudo refinado será preparada a arte-final do sistema visual. A aprovação da Rota B, por si só, não autoriza uso público, publicação ou alteração do site.
+
+
+## 12. Materiais de exploração produzidos
+
+A primeira rodada foi construída diretamente em SVG e HTML, acompanhada de prompts reutilizáveis:
+
+- [Estudo 1 — VV contínuo (SVG)](ESTUDOS-VISUAIS/01-VV-CONTINUO.svg)
+- [Estudo 2 — Quatro faixas integradas (SVG)](ESTUDOS-VISUAIS/02-QUATRO-FAIXAS.svg)
+- [Estudo 3 — Convergência modular (SVG)](ESTUDOS-VISUAIS/03-CONVERGENCIA-MODULAR.svg)
+- [Prancha comparativa em HTML](ESTUDOS-VISUAIS/COMPARATIVO-ROTA-B.html)
+- [Prompts de imagem da Rota B](ESTUDOS-VISUAIS/PROMPTS-DE-IMAGEM-ROTA-B.md)
+
+Os SVGs são estudos vetoriais editáveis. A paleta aplicada é provisória e serve somente para avaliar a relação entre quatro percursos. Os desenhos ainda precisam ser refinados, testados em monocromia, reduzidos e avaliados quanto à leitura do VV. Nenhum material está aprovado como identidade oficial.
