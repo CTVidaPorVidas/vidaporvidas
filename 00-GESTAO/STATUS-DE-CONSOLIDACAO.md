@@ -112,3 +112,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criadas três variações editáveis (B3-A, B3-B, B3-C), comparativo HTML e prompts profissionais em 02-MARCA/ESTUDOS-VISUAIS/.
 - Status: conceito aprovado para exploração; nenhuma variação é logotipo final. Cores e tipografia continuam provisórias.
 - Próxima decisão: escolher B3-A/B3-B/B3-C; em seguida refinar proporções, espessuras, espaços negativos, monocromia e legibilidade em tamanhos pequenos.
+
+
+## Atualização — decisão COMBINAR e síntese B3 (2026-12-21)
+- O responsável decidiu **COMBINAR** as três alternativas B3-A, B3-B e B3-C em uma única construção.
+- Restrição expressa: manter dois grupos de três pessoas, um em cada V — seis figuras no total.
+- A síntese deve combinar: fluidez orgânica da B3-A; precisão geométrica e organização modular da B3-B; compacidade e redução de ruído da B3-C.
+- Requisitos preservados: dois Vs estruturalmente unidos formando o coração; quatro faixas integradas; um grupo humano de três figuras em cada V.
+- Criados B3-SINTESE-COMBINADA-VV-CORACAO-PESSOAS.svg, COMPARATIVO-B3-SINTESE-COMBINADA.html e PROMPT-B3-SINTESE-COMBINADA.md em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: combinação aprovada como direção de desenvolvimento, não como logotipo final. Paleta, tipografia, assinatura, proporções finais e aplicações permanecem pendentes.
+- Próxima ação: avaliação humana da síntese; se aprovada, refinar curvas, espessuras, espaços negativos, monocromia e redução. Nenhuma publicação do site ou uso público da marca foi autorizado.
