@@ -200,3 +200,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A minuta não é uma autorização concedida. Não permite contato até que fornecedores, responsável, canal, dados institucionais compartilháveis, aprovadores e prazo sejam preenchidos e aprovados de forma rastreável.
 - Mesmo após eventual aprovação da consulta, demonstração, criação de conta/trial, teste, integração, importação de dados, contratação e implantação continuam dependendo de autorizações separadas.
 - Próxima decisão humana: revisar e aprovar, rejeitar ou devolver para ajustes a minuta de autorização interna. Enquanto isso, não contatar fornecedores.
+
+
+## Atualização estratégica — sistema próprio das clínicas e CRM comercial (2026-12-21)
+- Diretriz informada pelo responsável: desenvolver sistema próprio para todas as operações das clínicas, incluindo CRM.
+- A avaliação de CRM de mercado fica limitada à operação comercial da Vida por Vidas (central independente e rede profissional B2B/B2C); não deve ser tratada como seleção de software para administrar clínicas.
+- Não duplicar no CRM comercial pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou rotinas internas das unidades.
+- O sistema próprio das clínicas será especificado em trilha independente. Integrações entre as plataformas não estão presumidas e exigem autorização e desenho próprios.
+- A contratação de CRM externo para a Vida por Vidas também não é obrigatória: deve ser justificada frente à possibilidade de desenvolver as jornadas comerciais na própria plataforma do negócio.
