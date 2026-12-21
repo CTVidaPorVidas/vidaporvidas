@@ -119,3 +119,17 @@ A aprovação deverá ser registrada por meio rastreável. O preenchimento deste
 ---
 
 **Regra de governança:** autorização para consulta documental não é autorização para demonstração, teste, contratação, integração, importação de dados ou operação. Nenhuma etapa posterior será presumida a partir desta aprovação.
+
+
+## 0. Delimitação estratégica obrigatória — sistema próprio das clínicas
+
+**Diretriz do responsável pelo projeto:** será desenvolvido um sistema próprio para administrar as operações das clínicas, incluindo CRM e os demais módulos operacionais necessários. Portanto, a avaliação de Zoho CRM, Bitrix24 ou qualquer CRM de mercado **não se destina a substituir, administrar ou centralizar a operação interna das clínicas**.
+
+O eventual CRM externo desta avaliação fica restrito às operações comerciais da Vida por Vidas:
+- Pipeline A: central independente de relacionamento e encaminhamento;
+- Pipeline B: prospecção e relacionamento institucional B2B da rede profissional;
+- Pipeline C: relacionamento comercial B2C da rede profissional.
+
+A separação entre a central e a operação clínica deve ser preservada. Não cadastrar prontuários, dados clínicos, dispensação de medicamentos, evolução terapêutica, internações ou rotinas administrativas internas das clínicas neste CRM comercial. Qualquer compartilhamento estritamente necessário entre sistemas dependerá de arquitetura, finalidade, base legal, segurança e autorização próprias.
+
+A consulta documental aos fornecedores somente terá utilidade se o CRM externo atender a essa finalidade comercial delimitada. Se a solução própria da Vida por Vidas cobrir adequadamente essas jornadas, a contratação de CRM externo poderá ser dispensada. A minuta não presume necessidade nem contratação.
