@@ -45,4 +45,4 @@ Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados id
 
 ## Auditoria do site
 
-- [Inventário dos prints do site Vida por Vidas](INVENTARIO-PRINTS-SITE-VIDA-POR-VIDAS.md) — relação dos arquivos de referência, verificação de duplicidades e checklist da auditoria visual. A leitura visual e a análise detalhada permanecem pendentes até que as capturas estejam acessíveis em formato de imagem nesta conversa.
+- [Inventário dos prints do site Vida por Vidas](INVENTARIO-PRINTS-SITE-VIDA-POR-VIDAS.md) — relação dos arquivos de referência, verificação de duplicidades e checklist da auditoria visual. A auditoria visual inicial foi concluída em 2026-12-21 após recebimento das capturas em ZIP. Consulte [Auditoria visual do site Vida por Vidas — 2026-12-21](AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md). A inspeção navegável, técnica, mobile, SEO e as validações documentais continuam pendentes.
