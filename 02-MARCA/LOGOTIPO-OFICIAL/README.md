@@ -1,24 +1,28 @@
-# Logotipo oficial — Vida por Vidas
+# Sistema de logotipos oficiais — Vida por Vidas
 
-Esta pasta reúne os arquivos técnicos de referência do logotipo aprovado.
+## Duas versões obrigatórias
 
-## Arquivos
+### Símbolo isolado — somente imagem
+[LOGOTIPO-VIDA-POR-VIDAS-OFICIAL.svg](LOGOTIPO-VIDA-POR-VIDAS-OFICIAL.svg)
 
-- [SVG — reconstrução vetorial de referência](LOGOTIPO-VIDA-POR-VIDAS-OFICIAL.svg)
-- [Prompt mestre de reprodução](PROMPT-MESTRE-REPRODUCAO-LOGOTIPO-OFICIAL.md)
-- [Imagem oficial original em WEBP](../LOGOTIPO%20VIDA%20POR%20VIDAS%20OFICIAL.webp)
+Deve conter apenas o símbolo gráfico aprovado. Não pode conter nome, letras, iniciais, slogan ou legenda.
 
-## Qual arquivo prevalece?
+### Logotipo completo — símbolo + lettering próprio
+[LOGOTIPO-COMPLETO-VIDA-POR-VIDAS.svg](LOGOTIPO-COMPLETO-VIDA-POR-VIDAS.svg)
 
-A imagem WEBP indicada acima é o **arquivo original aprovado e a referência visual primária**. Ela foi mantida em 02-MARCA/ para preservar o arquivo existente e seu histórico no repositório.
+Usa o mesmo símbolo, acompanhado do nome “VIDA POR VIDAS”. O lettering deve ser exclusivo, desenvolvido para a marca, com linguagem editorial, terapêutica e artística. O SVG atual é um estudo preliminar de letras vetoriais, ainda não aprovado como arte-final.
 
-O SVG desta pasta é uma reconstrução vetorial de referência feita a partir da imagem oficial. Ele facilita aplicações e ajustes técnicos, mas ainda precisa de conferência óptica fina com o original antes de ser tratado como matriz vetorial definitiva.
+## Matriz visual aprovada
+[WEBP original](../LOGOTIPO%20VIDA%20POR%20VIDAS%20OFICIAL.webp)
 
-O prompt documenta como reproduzir o logotipo sem alterar a identidade aprovada.
+O WEBP original permanece preservado e prevalece em caso de divergência com qualquer reconstrução vetorial.
 
-## Status
+## Diretrizes
+- Símbolo isolado sempre sem texto.
+- Logotipo completo com o mesmo símbolo e lettering autoral.
+- Não usar fonte genérica como solução final.
+- A tipografia deve conversar visualmente com as curvas, o movimento e o caráter humano do símbolo.
+- Manter legibilidade, refinamento editorial e acolhimento terapêutico.
+- Estudos B1/B2/B3 anteriores permanecem como histórico, não como versões oficiais concorrentes.
 
-- Logotipo oficial: **APROVADO**.
-- WEBP original: **preservado sem alteração**.
-- SVG: **reconstrução de referência; requer validação de fidelidade**.
-- Estudos conceituais anteriores em ESTUDOS-VISUAIS/: material histórico e exploratório; não substituem o logotipo oficial.
+Consulte o [prompt mestre](PROMPT-MESTRE-REPRODUCAO-LOGOTIPO-OFICIAL.md).
