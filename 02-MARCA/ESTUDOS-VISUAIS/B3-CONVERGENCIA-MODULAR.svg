@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+<title id="title">Estudo B3 — Convergência modular</title><desc id="desc">Quatro módulos alongados convergem em um ponto de encontro, formando um símbolo abstrato de conexão.</desc>
+<rect width="320" height="240" fill="#F8F5EF"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M54 42 L160 184 L266 42" fill="none" stroke="#647C86" stroke-width="14"/>
+<path d="M88 42 L160 139 L232 42" fill="none" stroke="#C47C62" stroke-width="12"/>
+<path d="M116 42 L160 104 L204 42" fill="none" stroke="#D8C4A6" stroke-width="10"/>
+<path d="M140 42 L160 70 L180 42" fill="none" stroke="#647C86" stroke-width="8"/>
+</g></svg>
