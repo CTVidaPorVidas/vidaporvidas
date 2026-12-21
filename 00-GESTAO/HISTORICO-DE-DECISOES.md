@@ -159,3 +159,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Manter a linguagem modular B3 e as quatro faixas integradas. A aprovação refere-se ao conceito para exploração, não a uma arte-final.
 - Criadas três variações: B3-A (coração contínuo), B3-B (coração geométrico) e B3-C (coração compacto), além de HTML comparativo e prompts profissionais.
 - Próxima decisão: escolher a variação a refinar. Paleta, tipografia, assinatura e logotipo final permanecem pendentes; não publicar os estudos como marca oficial.
+
+
+## Decisão de marca — combinar B3-A, B3-B e B3-C (2026-12-21)
+- Decisão expressa do responsável: **COMBINAR** as três propostas de refinamento B3 em uma construção única.
+- Observação obrigatória: manter **dois grupos de três pessoas**, sendo um grupo integrado em cada V.
+- Direção da síntese: fluidez contínua da B3-A + precisão geométrica/modular da B3-B + compacidade da B3-C.
+- Requisitos que permanecem: dois Vs unidos formam o coração; cada V contém seu próprio grupo de três pessoas; quatro faixas integradas; pictogramas incorporados à estrutura, não sobrepostos como adesivos.
+- Criados SVG vetorial editável, HTML comparativo e prompt profissional específicos da síntese combinada.
+- Esta decisão aprova a combinação conceitual para a próxima rodada, não o desenho como logotipo final. Cores, tipografia, assinatura, aplicações e publicação continuam pendentes.
+- Próxima etapa: validar a síntese; somente após aprovação avançar para refinamento técnico final, versões monocromáticas, redução, favicon e assinatura tipográfica.
