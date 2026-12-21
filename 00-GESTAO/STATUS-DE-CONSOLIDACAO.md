@@ -112,3 +112,10 @@
 - Criado `07-ANALISE/AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md`, com mapa da página, transcrição do conteúdo legível, observações de interface, compatibilidade estratégica, alegações a validar, recomendações e backlog.
 - Achado prioritário: a redação atual pode apresentar a central como operadora de tratamentos, unidades e remoções, contrariando a diretriz consolidada de central independente.
 - A auditoria visual inicial está concluída; testes navegáveis, técnicos, mobile, SEO e comprovação documental permanecem pendentes. Nenhuma alteração no site foi executada.
+
+
+## Atualização — arquitetura da nova página inicial (2026-12-21)
+- Criada proposta `07-ANALISE/ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md`, versão 0.1.
+- A proposta organiza a página por públicos e necessidades, explicita os quatro núcleos e separa responsabilidades da central, instituições parceiras e prestadores independentes.
+- Inclui estrutura da home, páginas internas, linguagem recomendada, formulário com coleta mínima, critérios de aceite e decisões ainda pendentes.
+- Documento é proposta para validação; não houve alteração ou publicação no site.
