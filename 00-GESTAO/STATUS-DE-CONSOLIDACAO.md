@@ -229,3 +229,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A etapa seguinte é a análise de prontidão de cada oferta com base no inventário de capacidade, classificando-a como execução direta comprovada, estruturação prévia, dependente de parceiro ou roadmap futuro.
 - A formalização de participantes, o cadastro completo de profissionais e a negociação de parcerias continuam em fase posterior, conforme diretriz consolidada.
 - O CRM comercial permanece separado do sistema próprio das clínicas. Não misturar pacientes, prontuários, internações, prescrições, farmácia ou rotinas internas no CRM comercial.
+
+
+## Atualização — auditoria de prontidão e resposta estrutural à Q4 (2026-12-21)
+- Criada a auditoria `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md`, cobrindo os 25 códigos N1–N4.
+- A auditoria diferencia base documental existente de capacidade operacional comprovada.
+- Nenhuma oferta foi classificada como apta para oferta; todas exigem estruturação, documentação ou validação específica.
+- A Q4 foi reformulada para avaliar governança, processos, sistemas, infraestrutura, competências organizacionais, qualidade, financeiro, contratos, privacidade e segurança — sem novo levantamento nominal de pessoas.
+- Experiência e portfólio declarados, empresas próprias declaradas e ativos digitais não auditados não foram tratados como capacidade institucional comprovada da Vida por Vidas.
+- Próximo foco: desenhar o modelo operacional por núcleo e selecionar poucas ofertas-piloto candidatas, sem anunciar disponibilidade, contratar parceiros ou iniciar operação antes das validações necessárias.
