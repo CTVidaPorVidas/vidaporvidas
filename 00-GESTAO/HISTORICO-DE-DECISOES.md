@@ -190,3 +190,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O SVG recém-criado é uma reconstrução vetorial de referência baseada no WEBP, não uma conversão automática nem uma garantia de correspondência perfeita. Deve passar por conferência óptica fina antes de uso como matriz vetorial final.
 - O prompt mestre foi ajustado para reproduzir fielmente o logotipo existente, sem propor nova identidade ou alterar seus elementos.
 - Próxima etapa técnica: revisar o SVG lado a lado com o WEBP e finalizar curvas, proporções, paleta e tipografia, preservando integralmente a arte aprovada.
+
+
+## Especificação das duas versões do logotipo — consolidação (2026-12-21)
+
+- A identidade deve disponibilizar duas versões coordenadas: **símbolo isolado**, contendo somente a imagem e nenhum texto; e **logotipo completo**, com o mesmo símbolo acompanhado do nome “VIDA POR VIDAS”.
+- O lettering do logotipo completo deve ser autoral, desenvolvido especificamente para a marca, em linguagem editorial, terapêutica e artística, conectada às curvas e ao caráter humano do símbolo. Não utilizar fonte genérica como solução final.
+- O WEBP original aprovado permanece intacto e é a referência visual primária. As reconstruções SVG são materiais vetoriais de trabalho, não arte-final definitivamente aprovada.
+- O SVG isolado deve conter apenas o símbolo; o SVG completo deve reutilizar a mesma geometria do símbolo e acrescentar somente o lettering próprio.
+- O lettering vetorial existente é estudo preliminar e permanece sujeito a refinamento e aprovação. Conferir os dois SVGs lado a lado com o WEBP antes de qualquer uso final.
+- Esta especificação complementa a aprovação do logotipo original e não reabre as explorações B1/B2/B3 nem autoriza alterações no WEBP.
