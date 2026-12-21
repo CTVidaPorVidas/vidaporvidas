@@ -68,3 +68,12 @@
 
 ## Regra de atualização
 Registrar responsável, data, evidência e status. A ausência de evidência mantém a tarefa como pendente ou em validação. A aprovação de uma proposta visual não equivale à aprovação jurídica, institucional ou operacional do conteúdo do site.
+
+
+## Atualização — exploração de direções visuais (2026-12-21)
+- Criado 02-MARCA/EXPLORACAO-DIRECOES-VISUAIS-VIDA-POR-VIDAS.md, versão 0.1.
+- O estudo compara três rotas: A — Confiança humana contemporânea; B — Proximidade e acolhimento; C — Clareza e inovação institucional.
+- Cada rota apresenta paleta HEX de referência, linguagem visual, fotografia, aplicações em home/cartões/conteúdo, pontos fortes e riscos.
+- A Proposta A foi recomendada para prototipagem, aproveitando referências editoriais da B e recursos de organização da C. A recomendação não equivale a aprovação.
+- Permanecem pendentes a escolha dos responsáveis, os estudos de logotipo/símbolo e o protótipo desktop/mobile.
+- Nenhuma alteração ou publicação foi realizada no site.
