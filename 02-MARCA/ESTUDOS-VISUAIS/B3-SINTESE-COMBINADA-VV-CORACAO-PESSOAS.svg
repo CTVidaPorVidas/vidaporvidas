@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+<title id="title">Vida por Vidas — síntese B3 combinada</title>
+<desc id="desc">Símbolo vetorial exploratório formado por dois Vs espelhados que se unem para criar um coração. Cada V contém um grupo integrado de três pessoas. Quatro faixas estruturais compõem o desenho.</desc>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M320 430 C270 382 118 278 98 184 C78 92 171 45 238 91 C275 116 300 151 320 191" stroke="#173A45" stroke-width="28"/>
+  <path d="M320 430 C370 382 522 278 542 184 C562 92 469 45 402 91 C365 116 340 151 320 191" stroke="#2F8C83" stroke-width="28"/>
+  <path d="M320 430 C275 386 151 294 132 204 C116 132 183 92 235 124 C270 145 296 178 320 218" stroke="#E58B6B" stroke-width="17"/>
+  <path d="M320 430 C365 386 489 294 508 204 C524 132 457 92 405 124 C370 145 344 178 320 218" stroke="#D5A943" stroke-width="17"/>
+</g>
+<!-- Grupo humano esquerdo: três pessoas integradas ao interior do V -->
+<g fill="#173A45">
+  <circle cx="194" cy="188" r="17"/><circle cx="145" cy="218" r="15"/><circle cx="243" cy="218" r="15"/>
+</g>
+<g fill="none" stroke="#173A45" stroke-width="14" stroke-linecap="round">
+  <path d="M165 251 Q194 216 223 251"/>
+  <path d="M119 272 Q145 244 171 272"/>
+  <path d="M217 272 Q243 244 269 272"/>
+</g>
+<!-- Grupo humano direito: espelhamento óptico do grupo esquerdo -->
+<g fill="#2F8C83">
+  <circle cx="446" cy="188" r="17"/><circle cx="397" cy="218" r="15"/><circle cx="495" cy="218" r="15"/>
+</g>
+<g fill="none" stroke="#2F8C83" stroke-width="14" stroke-linecap="round">
+  <path d="M417 251 Q446 216 475 251"/>
+  <path d="M371 272 Q397 244 423 272"/>
+  <path d="M469 272 Q495 244 521 272"/>
+</g>
+</svg>
