@@ -150,3 +150,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A recomendação preliminar pela Rota A registrada anteriormente fica superada para a etapa atual; a Rota B passa a ser a direção aprovada para aprofundamento.
 - Cores, tipografia, proporções, assinatura e desenho final continuam pendentes de validação. Não usar os estudos como identidade oficial nem publicar.
 - Próxima decisão: selecionar qual construção B1/B2/B3 deve ser refinada.
+
+
+## Decisão de refinamento de marca — B3 com coração e grupos de pessoas (2026-12-21)
+- O responsável selecionou **B3 — Convergência modular** como a construção a aprofundar dentro da Rota B.
+- Acrescentou dois elementos à composição: os dois Vs devem se unir formando um coração; cada V deve conter um ícone abstrato de pessoas, representando união de pessoas.
+- Orientação de desenho: o coração deve surgir da união estrutural dos Vs, não ser um coração independente sobreposto. O pictograma de pessoas deve estar integrado ao interior de cada V.
+- Manter a linguagem modular B3 e as quatro faixas integradas. A aprovação refere-se ao conceito para exploração, não a uma arte-final.
+- Criadas três variações: B3-A (coração contínuo), B3-B (coração geométrico) e B3-C (coração compacto), além de HTML comparativo e prompts profissionais.
+- Próxima decisão: escolher a variação a refinar. Paleta, tipografia, assinatura e logotipo final permanecem pendentes; não publicar os estudos como marca oficial.
