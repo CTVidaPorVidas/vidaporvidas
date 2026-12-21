@@ -50,3 +50,7 @@ Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados id
 - [Wireframe textual detalhado da página inicial](WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md) — especificação textual seção por seção, com conteúdo proposto, CTAs, hierarquia, comportamento desktop/mobile, acessibilidade, formulário e critérios de aceite. Documento para validação; não implementado no site.
 - [Matriz de conteúdo da página inicial](MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md) — redação-base por seção, status editorial, CTAs, perguntas frequentes, SEO, vocabulário e evidências necessárias antes da publicação. Proposta para aprovação; não publicada no site.
 - [Briefing de identidade visual e interface (UI/UX)](../02-MARCA/BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md) — documento preliminar com rotas visuais, paleta, tipografia, componentes, responsividade e acessibilidade. Ainda depende de avaliação; não implementado no site.
+
+
+## Dicionário operacional
+- [Dicionário de indicadores operacionais — v1](DICIONARIO-INDICADORES-OPERACIONAIS-V1.md) — definições, fórmulas, painéis e governança de métricas para central, rede B2B/B2C e marketing.

@@ -150,3 +150,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 3. Preparar aviso de privacidade e canal de direitos dos titulares.
 4. Definir retenção, descarte, resposta a incidentes e fornecedores.
 5. Especificar CRM mínimo e testar com dados fictícios antes de qualquer implantação.
+
+
+## Atualização — especificação CRM e indicadores (2026-12-21)
+- PR #6 — protocolo de atendimento e matriz de privacidade — confirmada como merged na branch principal.
+- Criada a especificação funcional do CRM mínimo em `06-ATENDIMENTO-COMERCIAL/ESPECIFICACAO-CRM-MINIMO-V1.md`, com três pipelines separados, campos mínimos, permissões, automações permitidas/bloqueadas, critérios para seleção de fornecedor e testes de aceitação com dados fictícios.
+- Criado o dicionário de indicadores em `07-ANALISE/DICIONARIO-INDICADORES-OPERACIONAIS-V1.md`, com métricas distintas para central, rede B2B, rede B2C e marketing.
+- Atualizados os índices de Atendimento e Análise.
+- Nenhuma plataforma CRM foi escolhida. Não foram importados dados reais nem autorizada coleta/compartilhamento. A próxima tarefa é comparar ferramentas com base nos requisitos e custo total, após as validações de privacidade e responsabilidades.

@@ -55,3 +55,7 @@ Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhe
 ## Documentos operacionais
 - [Protocolo operacional de atendimento da central — v1](PROTOCOLO-OPERACIONAL-ATENDIMENTO-CENTRAL-V1.md) — fluxo, limites, textos-base, campos mínimos, reclamações e critérios de prontidão. Proposta para validação; não autoriza operação real.
 - [Pipeline inicial de atendimento e CRM](PIPELINE-CRM.md) — modelo proposto para validação.
+
+
+## Especificação do CRM
+- [Especificação funcional do CRM mínimo — v1](ESPECIFICACAO-CRM-MINIMO-V1.md) — objetos, campos mínimos, pipelines separados, permissões, automações permitidas/bloqueadas, critérios de seleção e testes com dados fictícios. Não autoriza implantação nem importação de contatos reais.
