@@ -142,3 +142,21 @@ As respostas devem ser registradas como declarações do responsável até que h
 ## 8. Próxima etapa
 
 Validar as oito perguntas da seção 6 com o responsável e, a partir das respostas, produzir uma matriz operacional por oferta com quatro decisões: **executar diretamente**, **estruturar antes de vender**, **contratar parceiro** ou **manter no roadmap futuro**. Em seguida, selecionar apenas um pequeno conjunto de serviços para detalhamento de escopo e piloto, sem anunciar disponibilidade antes da validação.
+
+
+## Atualização — Q4 reformulada: capacidade estrutural (2026-12-21)
+
+A pergunta Q4 foi reformulada para avaliar o negócio e sua capacidade de escala, sem transformar esta etapa em levantamento nominal de colaboradores:
+
+**Quais recursos estruturais, processos, sistemas, infraestrutura e competências organizacionais precisam existir para entregar os serviços e soluções da Vida por Vidas com qualidade e possibilidade de escala?**
+
+A resposta documental está registrada em `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md` e cobre:
+- governança e separação operacional entre frentes/núcleos;
+- operação comercial, atendimento e jornadas;
+- gestão e entrega de serviços;
+- tecnologia, sistemas, ativos digitais e direitos;
+- competências organizacionais, qualidade e continuidade;
+- financeiro, contratos e conformidade;
+- dados, privacidade e segurança.
+
+**Conclusão preliminar:** há base documental e estratégica, mas não há evidência suficiente para declarar capacidade operacional comercial da Vida por Vidas ou qualquer oferta apta para venda. A classificação por código e os requisitos estruturais estão detalhados na auditoria. A formalização nominal de profissionais, societária e de parceiros permanece em fase posterior.
