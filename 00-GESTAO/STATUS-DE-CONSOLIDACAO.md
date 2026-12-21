@@ -208,3 +208,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Não duplicar no CRM comercial pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou rotinas internas das unidades.
 - O sistema próprio das clínicas será especificado em trilha independente. Integrações entre as plataformas não estão presumidas e exigem autorização e desenho próprios.
 - A contratação de CRM externo para a Vida por Vidas também não é obrigatória: deve ser justificada frente à possibilidade de desenvolver as jornadas comerciais na própria plataforma do negócio.
+
+
+## Atualização — inventário preliminar de capacidade para infraestrutura de clínicas (2026-12-21)
+- Criado `01-ESTRATEGIA/INVENTARIO-CAPACIDADE-VIDA-POR-VIDAS-V1.md` após a aprovação do catálogo preliminar (PR #17).
+- O inventário distingue ativos documentais existentes de capacidade real de execução; classifica as 34 oportunidades por linha e registra lacunas e oito perguntas para validação do responsável.
+- Não presume equipe, disponibilidade, parceiros, contratos, preços, licenças, sistema próprio concluído ou experiência comercial comprovada.
+- O documento não autoriza acesso a sistemas/dados, movimentação financeira, integrações ou atividades clínicas.
+- Próxima etapa: validar as perguntas do inventário e, com evidências, classificar cada oferta como execução direta, estruturação prévia, parceria ou roadmap futuro.

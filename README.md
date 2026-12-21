@@ -31,6 +31,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Roadmap de 90 dias](00-GESTAO/ROADMAP-90-DIAS.md)
 - [Estratégia](01-ESTRATEGIA/README.md)
 - [Modelo de negócio](01-ESTRATEGIA/MODELO-DE-NEGOCIO.md)
+- [Inventário preliminar de capacidade da Vida por Vidas](01-ESTRATEGIA/INVENTARIO-CAPACIDADE-VIDA-POR-VIDAS-V1.md)
 - [Rede de serviços terapêuticos, psicanalíticos e psicopedagógicos — B2B/B2C](01-ESTRATEGIA/REDE-SERVICOS-TERAPEUTICOS-PSICOPEDAGOGICOS.md)
 - [Portfólio profissional individual de Thales](01-ESTRATEGIA/PORTFOLIO-SERVICOS-THALES.md)
 - [Currículo-proposta de parceria de Thales — Markdown](01-ESTRATEGIA/CURRICULO-PROPOSTA-THALES.md)
