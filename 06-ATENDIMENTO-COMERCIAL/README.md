@@ -63,3 +63,5 @@ Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhe
 - [Comparativo preliminar de plataformas CRM — v1](COMPARATIVO-PLATAFORMAS-CRM-V1.md) — preços públicos consultados, recursos, privacidade, exportação, riscos e roteiro de prova funcional. Não seleciona fornecedor nem autoriza contratação ou uso de dados reais.
 
 - [Plano de prova funcional comparativa de CRM — v1](PLANO-PROVA-FUNCIONAL-CRM-DADOS-FICTICIOS-V1.md) — roteiro de 20 testes, perfis, dados fictícios, critérios eliminatórios, evidências e pontuação. Não executado; não autoriza contratação ou uso de dados reais.
+
+- [Questionário de esclarecimentos a fornecedores de CRM — v1](QUESTIONARIO-ESCLARECIMENTOS-FORNECEDORES-CRM-V1.md) — modelo interno de perguntas, matriz comparativa e ficha de avaliação. Ainda não enviado; não autoriza contato, conta de demonstração, contratação ou dados reais.
