@@ -156,7 +156,7 @@ A prioridade imediata é avaliar a prontidão de cada oferta com base no invent�
 ## 14. Auditoria de prontidão e capacidade estrutural — 2026-12-21
 Consultar `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md` antes de planejar divulgação, proposta, contratação ou execução de qualquer oferta.
 
-A auditoria avalia os 25 códigos N1–N4 e conclui que o projeto possui base documental e estratégica, mas ainda não demonstrou capacidade operacional comercial suficiente para liberar ofertas. Nenhuma oferta está apta automaticamente.
+A auditoria avalia os 22 códigos N1–N4 e conclui que o projeto possui base documental e estratégica, mas ainda não demonstrou capacidade operacional comercial suficiente para liberar ofertas. Nenhuma oferta está apta automaticamente.
 
 A Q4 deve avaliar requisitos estruturais e competências organizacionais, não fazer novo levantamento nominal de pessoas. Considerar:
 - governança e separação entre frentes/núcleos;
