@@ -233,3 +233,11 @@ Após a avaliação deste briefing, desenvolver duas ou três propostas visuais 
 ---
 
 **Documentos relacionados:** [README de marca e identidade](README.md), [Arquitetura estratégica da nova página inicial](../07-ANALISE/ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md), [Wireframe textual da home](../07-ANALISE/WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md), [Matriz de conteúdo da home](../07-ANALISE/MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md), [Auditoria visual do site](../07-ANALISE/AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md).
+
+
+## Adendo de decisão — Rota B aprovada para aprofundamento (2026-12-21)
+A avaliação do responsável selecionou a **Rota B — Quatro faixas integradas** como direção de desenvolvimento da marca. Esta decisão atualiza a recomendação preliminar anterior pela Rota A: a Rota B passa a ser a direção aprovada para exploração, sem que isso represente aprovação de logotipo, símbolo específico, paleta ou tipografia final.
+
+A primeira rodada de exploração está organizada em três construções de um símbolo VV com quatro faixas: B1 paralelas, B2 fluxo integrado e B3 convergência modular. Os arquivos editáveis e a comparação estão em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-ROTA-B.html). Prompts profissionais estão no mesmo diretório.
+
+**Próxima etapa:** avaliar as três construções e aprofundar a alternativa mais promissora, com testes de proporção, espessura, espaçamento, monocromia, assinatura com o nome, favicon e leitura em escala reduzida. As cores permanecem provisórias. Não publicar nem tratar os estudos como identidade final.
