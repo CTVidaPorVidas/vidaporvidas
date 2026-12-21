@@ -5,6 +5,8 @@ Diretriz operacional inicial, não parecer jurídico. Regras específicas devem 
 ## Privacidade e LGPD
 Dados de saúde são dados pessoais sensíveis. O CRM de marketing deve coletar o mínimo necessário, informar finalidade, controlar acessos, definir retenção e permitir atendimento aos direitos dos titulares. Não carregar listas de pacientes, prontuários, diagnósticos ou históricos clínicos em GPTs, planilhas de marketing, pixels, plataformas de anúncios ou públicos personalizados.
 
+Não presumir que consentimento seja a base legal adequada para todo tratamento. A base legal deve ser avaliada por finalidade, contexto, agentes envolvidos e fluxo concreto.
+
 ## Publicidade e serviços de saúde
 A classificação de cada unidade importa. Comunidade terapêutica, clínica médica e outros serviços não devem ser descritos como equivalentes. Confirmar regras aplicáveis à natureza do serviço, profissionais, conselhos, vigilância sanitária, publicidade e plataforma.
 
@@ -19,3 +21,6 @@ Obter autorização e avaliar necessidade, finalidade, contexto e riscos. Em ser
 
 ## Segurança
 Não colocar segredos, senhas, tokens, chaves de API ou dados pessoais em arquivos versionados. Usar variáveis de ambiente e controles de acesso apropriados.
+
+## Documento de trabalho
+- [Matriz de privacidade e governança de dados — v1](MATRIZ-PRIVACIDADE-GOVERNANCA-DADOS-V1.md) — mapa preliminar de finalidades, minimização, acessos, retenção, direitos, compartilhamento, incidentes e checklist. Exige validação jurídica/técnica antes de implantação.
