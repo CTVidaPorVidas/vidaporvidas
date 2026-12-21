@@ -241,3 +241,11 @@ A avaliação do responsável selecionou a **Rota B — Quatro faixas integradas
 A primeira rodada de exploração está organizada em três construções de um símbolo VV com quatro faixas: B1 paralelas, B2 fluxo integrado e B3 convergência modular. Os arquivos editáveis e a comparação estão em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-ROTA-B.html). Prompts profissionais estão no mesmo diretório.
 
 **Próxima etapa:** avaliar as três construções e aprofundar a alternativa mais promissora, com testes de proporção, espessura, espaçamento, monocromia, assinatura com o nome, favicon e leitura em escala reduzida. As cores permanecem provisórias. Não publicar nem tratar os estudos como identidade final.
+
+
+## Adendo de decisão — refinamento B3 com coração e pessoas (2026-12-21)
+O responsável selecionou **B3 — Convergência modular** como base visual a aprofundar e acrescentou dois elementos conceituais obrigatórios para a exploração: (1) os dois Vs devem se unir para formar um coração; (2) cada V deve conter um ícone abstrato de pessoas, comunicando união de pessoas.
+
+A composição deve preservar a construção modular e as quatro faixas integradas da Rota B. O coração precisa surgir da união dos próprios Vs, não ser um desenho independente sobreposto. Os pictogramas humanos devem integrar a arquitetura de cada V, com formas simples, simétricas e legíveis em tamanho reduzido.
+
+Foram produzidas três variações exploratórias B3-A, B3-B e B3-C, com SVGs editáveis, comparativo HTML e prompts específicos em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-B3-CORACAO-PESSOAS.html). A decisão aprova a direção de exploração, não uma arte-final. Permanecem pendentes a escolha da variação, validação de monocromia, redução, paleta, tipografia e assinatura.
