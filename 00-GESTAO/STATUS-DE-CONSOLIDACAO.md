@@ -93,3 +93,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criado 07-ANALISE/PROTOTIPO-HOME-VIDA-POR-VIDAS.html com homepage conceitual responsiva, baseada na direção A e nos quatro núcleos de apresentação.
 - Os arquivos são materiais de trabalho. Símbolos, cores, textos e aplicações não constituem identidade final nem conteúdo aprovado para publicação. Não foram incluídos contatos, preços, unidades, disponibilidade ou alegações operacionais não validadas.
 - O site publicado não foi alterado.
+
+
+## Atualização — marca / Rota B aprovada para aprofundamento (2026-12-21)
+- Decisão humana registrada: **B — Quatro faixas integradas: APROVADO para aprofundamento**.
+- A decisão substitui a recomendação preliminar pela Rota A como direção de trabalho. Não significa aprovação de logotipo final.
+- Materiais criados/atualizados na branch `marca/rota-b-quatro-faixas`: três SVGs editáveis, comparativo HTML e documento de prompts profissionais em `02-MARCA/ESTUDOS-VISUAIS/`.
+- Os três estudos exploram o símbolo VV com quatro faixas: paralelas, fluxo integrado e convergência modular.
+- Cores, tipografia, proporções finais e assinatura continuam pendentes. Nenhuma publicação de identidade foi autorizada.
+- Próximo passo: comparar os três estudos, escolher a construção a refinar e produzir testes monocromáticos, redução, favicon e assinatura com o nome.
