@@ -3,7 +3,7 @@
 A identidade da marca central será desenvolvida do zero, com pesquisa, estratégia e planejamento. Não simplesmente reutilizar a identidade visual de uma unidade participante.
 
 ## Arquitetura
-- Marca central: Vida por Vida.
+- Marca central: Vida por Vidas.
 - Marcas das unidades: individuais, preservadas e corretamente identificadas.
 - Co-branding e menção de parceria: somente com autorização e descrição verdadeira da relação.
 
@@ -20,5 +20,15 @@ A identidade da marca central será desenvolvida do zero, com pesquisa, estraté
 ## Direção de comunicação
 Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito. A dimensão espiritual pode aparecer de modo acolhedor e inclusivo, sem impor crenças ou sugerir que fé substitui cuidados clínicos.
 
-## Briefing pendente
-Preferências de cores, símbolos, estilos, referências, concorrentes, público, percepção desejada e restrições. Não presumir direção visual antes da pesquisa e aprovação.
+## Briefing de identidade visual e UI/UX
+- [Briefing de identidade visual e interface (UI/UX) — versão 0.1](BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md).
+- Documento preliminar para avaliação: apresenta três rotas visuais, recomenda a Rota A para prototipagem, propõe paleta inicial, tipografia, fotografia, iconografia, componentes, responsividade, acessibilidade e critérios de aceite.
+- Nenhuma rota, cor, tipografia, símbolo ou logotipo está aprovado definitivamente.
+- O briefing não autoriza implementação nem publicação no site.
+
+## Pendências de branding
+- Escolher ou ajustar a rota visual.
+- Validar paleta e contraste em aplicações reais.
+- Definir referências visuais, preferências e restrições.
+- Desenvolver propostas de logotipo e aplicações após aprovação da direção.
+- Confirmar orçamento, responsável e processo de validação.
