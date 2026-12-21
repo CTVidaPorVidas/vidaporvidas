@@ -65,3 +65,5 @@ Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhe
 - [Plano de prova funcional comparativa de CRM — v1](PLANO-PROVA-FUNCIONAL-CRM-DADOS-FICTICIOS-V1.md) — roteiro de 20 testes, perfis, dados fictícios, critérios eliminatórios, evidências e pontuação. Não executado; não autoriza contratação ou uso de dados reais.
 
 - [Questionário de esclarecimentos a fornecedores de CRM — v1](QUESTIONARIO-ESCLARECIMENTOS-FORNECEDORES-CRM-V1.md) — modelo interno de perguntas, matriz comparativa e ficha de avaliação. Ainda não enviado; não autoriza contato, conta de demonstração, contratação ou dados reais.
+
+- [Registro de respostas e evidências da avaliação de CRM — v1](REGISTRO-RESPOSTAS-E-EVIDENCIAS-CRM-V1.md) — modelo vazio para controlar respostas, documentos, testes, riscos e decisão comparativa. Nenhuma resposta recebida; não autoriza contato ou contratação.
