@@ -233,3 +233,31 @@ Após a avaliação deste briefing, desenvolver duas ou três propostas visuais 
 ---
 
 **Documentos relacionados:** [README de marca e identidade](README.md), [Arquitetura estratégica da nova página inicial](../07-ANALISE/ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md), [Wireframe textual da home](../07-ANALISE/WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md), [Matriz de conteúdo da home](../07-ANALISE/MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md), [Auditoria visual do site](../07-ANALISE/AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md).
+
+
+## Adendo de decisão — Rota B aprovada para aprofundamento (2026-12-21)
+A avaliação do responsável selecionou a **Rota B — Quatro faixas integradas** como direção de desenvolvimento da marca. Esta decisão atualiza a recomendação preliminar anterior pela Rota A: a Rota B passa a ser a direção aprovada para exploração, sem que isso represente aprovação de logotipo, símbolo específico, paleta ou tipografia final.
+
+A primeira rodada de exploração está organizada em três construções de um símbolo VV com quatro faixas: B1 paralelas, B2 fluxo integrado e B3 convergência modular. Os arquivos editáveis e a comparação estão em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-ROTA-B.html). Prompts profissionais estão no mesmo diretório.
+
+**Próxima etapa:** avaliar as três construções e aprofundar a alternativa mais promissora, com testes de proporção, espessura, espaçamento, monocromia, assinatura com o nome, favicon e leitura em escala reduzida. As cores permanecem provisórias. Não publicar nem tratar os estudos como identidade final.
+
+
+## Adendo de decisão — refinamento B3 com coração e pessoas (2026-12-21)
+O responsável selecionou **B3 — Convergência modular** como base visual a aprofundar e acrescentou dois elementos conceituais obrigatórios para a exploração: (1) os dois Vs devem se unir para formar um coração; (2) cada V deve conter um ícone abstrato de pessoas, comunicando união de pessoas.
+
+A composição deve preservar a construção modular e as quatro faixas integradas da Rota B. O coração precisa surgir da união dos próprios Vs, não ser um desenho independente sobreposto. Os pictogramas humanos devem integrar a arquitetura de cada V, com formas simples, simétricas e legíveis em tamanho reduzido.
+
+Foram produzidas três variações exploratórias B3-A, B3-B e B3-C, com SVGs editáveis, comparativo HTML e prompts específicos em [ESTUDOS-VISUAIS](ESTUDOS-VISUAIS/COMPARATIVO-B3-CORACAO-PESSOAS.html). A decisão aprova a direção de exploração, não uma arte-final. Permanecem pendentes a escolha da variação, validação de monocromia, redução, paleta, tipografia e assinatura.
+
+
+## Atualização da direção de símbolo — síntese combinada B3 (2026-12-21)
+A direção visual em desenvolvimento passa a consolidar a decisão humana de combinar B3-A, B3-B e B3-C. A síntese deve reunir fluidez orgânica, precisão geométrica e compacidade, preservando quatro faixas integradas. Os dois Vs devem se unir estruturalmente para formar o coração; cada V deve conter um grupo de exatamente três pessoas, totalizando dois grupos e seis figuras. Os pictogramas precisam integrar a arquitetura do símbolo, sem parecer elementos sobrepostos.
+
+Esta decisão aprova a combinação como direção de desenvolvimento, não o logotipo final. A paleta permanece provisória; tipografia, assinatura, proporções finais, aplicações e publicação continuam pendentes. O estudo vetorial, comparativo HTML e prompt profissional estão em ESTUDOS-VISUAIS/.
+
+
+## Correção prioritária de direção — VV de quatro camadas e grupo central (2026-12-21)
+Após avaliação do responsável, a síntese anterior foi rejeitada por perder a forma dos Vs e apresentar acabamento amador. A orientação vigente passa a ser preservar a construção B3 original, com quatro camadas e os dois Vs claramente reconhecíveis, integrando a ela **somente um grupo central de três pessoas**. O grupo deve constituir uma única forma corporal fluida, conectada visualmente às camadas internas, e não um ícone independente. Usar uma cor de destaque exclusiva para o grupo, distinta das quatro cores das faixas, criando separação e hierarquia.
+
+Esta orientação substitui a proposta anterior de dois grupos (um em cada V) e a leitura de coração como elemento central. Não adicionar pessoas laterais nem coração independente. O novo estudo vetorial, comparativo HTML e prompt profissional estão em 02-MARCA/ESTUDOS-VISUAIS/. A proposta está em avaliação e não constitui aprovação do logotipo final.

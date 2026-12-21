@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+<title id="title">B3-C — Símbolo compacto de coração, dois Vs e pessoas</title><desc id="desc">Duas formas em V, com quatro faixas modulares, fecham uma silhueta de coração. Pequenos grupos de pessoas aparecem integrados em cada lado.</desc>
+<rect width="360" height="280" rx="18" fill="#F5F7F6"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 221 C145 187 75 145 67 93 C60 49 107 34 139 65 L180 111" stroke="#173A45" stroke-width="16"/>
+<path d="M180 221 C215 187 285 145 293 93 C300 49 253 34 221 65 L180 111" stroke="#2F8C83" stroke-width="16"/>
+<path d="M180 221 C148 190 91 151 84 105 C78 76 108 62 132 84 L180 132" stroke="#E58B6B" stroke-width="7"/>
+<path d="M180 221 C212 190 269 151 276 105 C282 76 252 62 228 84 L180 132" stroke="#D5A943" stroke-width="7"/>
+</g>
+<g fill="#173A45"><circle cx="112" cy="112" r="8"/><circle cx="87" cy="126" r="7"/><circle cx="137" cy="126" r="7"/></g>
+<g fill="none" stroke="#173A45" stroke-width="7" stroke-linecap="round"><path d="M97 145q15-18 30 0"/><path d="M74 151q13-15 26 0"/><path d="M124 151q13-15 26 0"/></g>
+<g fill="#2F8C83"><circle cx="248" cy="112" r="8"/><circle cx="223" cy="126" r="7"/><circle cx="273" cy="126" r="7"/></g>
+<g fill="none" stroke="#2F8C83" stroke-width="7" stroke-linecap="round"><path d="M233 145q15-18 30 0"/><path d="M210 151q13-15 26 0"/><path d="M260 151q13-15 26 0"/></g>
+</svg>

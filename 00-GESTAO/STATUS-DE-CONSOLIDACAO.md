@@ -93,3 +93,43 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criado 07-ANALISE/PROTOTIPO-HOME-VIDA-POR-VIDAS.html com homepage conceitual responsiva, baseada na direção A e nos quatro núcleos de apresentação.
 - Os arquivos são materiais de trabalho. Símbolos, cores, textos e aplicações não constituem identidade final nem conteúdo aprovado para publicação. Não foram incluídos contatos, preços, unidades, disponibilidade ou alegações operacionais não validadas.
 - O site publicado não foi alterado.
+
+
+## Atualização — marca / Rota B aprovada para aprofundamento (2026-12-21)
+- Decisão humana registrada: **B — Quatro faixas integradas: APROVADO para aprofundamento**.
+- A decisão substitui a recomendação preliminar pela Rota A como direção de trabalho. Não significa aprovação de logotipo final.
+- Materiais criados/atualizados na branch `marca/rota-b-quatro-faixas`: três SVGs editáveis, comparativo HTML e documento de prompts profissionais em `02-MARCA/ESTUDOS-VISUAIS/`.
+- Os três estudos exploram o símbolo VV com quatro faixas: paralelas, fluxo integrado e convergência modular.
+- Cores, tipografia, proporções finais e assinatura continuam pendentes. Nenhuma publicação de identidade foi autorizada.
+- Próximo passo: comparar os três estudos, escolher a construção a refinar e produzir testes monocromáticos, redução, favicon e assinatura com o nome.
+
+
+## Atualização — refinamento B3: coração e pessoas (2026-12-21)
+- Decisão humana: **B3 — Convergência modular selecionada como base de refinamento**.
+- Nova orientação confirmada: os dois Vs devem se unir formando um coração; cada V deve conter um pictograma de pessoas, comunicando união de pessoas.
+- O coração deve nascer da união das duas estruturas em V; não deve ser um coração solto/sobreposto. Os pictogramas devem integrar cada V.
+- Preservar a linguagem modular B3 e as quatro faixas integradas da Rota B.
+- Criadas três variações editáveis (B3-A, B3-B, B3-C), comparativo HTML e prompts profissionais em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: conceito aprovado para exploração; nenhuma variação é logotipo final. Cores e tipografia continuam provisórias.
+- Próxima decisão: escolher B3-A/B3-B/B3-C; em seguida refinar proporções, espessuras, espaços negativos, monocromia e legibilidade em tamanhos pequenos.
+
+
+## Atualização — decisão COMBINAR e síntese B3 (2026-12-21)
+- O responsável decidiu **COMBINAR** as três alternativas B3-A, B3-B e B3-C em uma única construção.
+- Restrição expressa: manter dois grupos de três pessoas, um em cada V — seis figuras no total.
+- A síntese deve combinar: fluidez orgânica da B3-A; precisão geométrica e organização modular da B3-B; compacidade e redução de ruído da B3-C.
+- Requisitos preservados: dois Vs estruturalmente unidos formando o coração; quatro faixas integradas; um grupo humano de três figuras em cada V.
+- Criados B3-SINTESE-COMBINADA-VV-CORACAO-PESSOAS.svg, COMPARATIVO-B3-SINTESE-COMBINADA.html e PROMPT-B3-SINTESE-COMBINADA.md em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: combinação aprovada como direção de desenvolvimento, não como logotipo final. Paleta, tipografia, assinatura, proporções finais e aplicações permanecem pendentes.
+- Próxima ação: avaliação humana da síntese; se aprovada, refinar curvas, espessuras, espaços negativos, monocromia e redução. Nenhuma publicação do site ou uso público da marca foi autorizado.
+
+
+## Correção de direção — preservação B3 e um grupo humano central (2026-12-21)
+- O responsável rejeitou a síntese B3 combinada anterior por perder a leitura dos Vs e apresentar acabamento amador.
+- A orientação vigente substitui a instrução anterior de dois grupos: usar **somente um grupo de três pessoas no centro**.
+- Preservar a construção B3 original de quatro camadas e os dois Vs reconhecíveis.
+- Integrar o grupo central como uma única forma corporal fluida, ligada visualmente às camadas internas; não usar ícone solto ou adesivo.
+- O grupo deve ter cor de destaque exclusiva, diferente das quatro cores das camadas.
+- A proposta anterior de coração e seis pessoas fica superada; não inserir coração independente nem grupos laterais.
+- Criados novo SVG editável, HTML e prompt profissional em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: correção em avaliação, não logotipo final. Próximo passo: validar a integração, depois refinar curvas, proporções, espaços negativos, monocromia e redução.

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+<title id="title">B3-A — Dois Vs formam um coração com grupos de pessoas</title><desc id="desc">Duas estruturas em V espelhadas formam o contorno de um coração. Em cada lado há um ícone simples de três pessoas. As quatro faixas são representadas por duas linhas em cada V.</desc>
+<rect width="360" height="280" rx="18" fill="#F5F7F6"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 226 C151 197 63 139 54 91 C45 45 94 25 128 47 C151 62 166 86 180 104" stroke="#173A45" stroke-width="13"/>
+<path d="M180 226 C209 197 297 139 306 91 C315 45 266 25 232 47 C209 62 194 86 180 104" stroke="#2F8C83" stroke-width="13"/>
+<path d="M180 226 C154 199 82 151 72 105 C64 70 98 53 124 68 C145 80 162 101 180 123" stroke="#E58B6B" stroke-width="8"/>
+<path d="M180 226 C206 199 278 151 288 105 C296 70 262 53 236 68 C215 80 198 101 180 123" stroke="#D5A943" stroke-width="8"/>
+</g>
+<g fill="#173A45">
+<circle cx="104" cy="105" r="9"/><circle cx="132" cy="119" r="8"/><circle cx="78" cy="124" r="8"/>
+</g><g fill="none" stroke="#173A45" stroke-width="7" stroke-linecap="round">
+<path d="M88 139 Q104 121 120 139"/><path d="M119 150 Q132 135 145 150"/><path d="M65 151 Q78 136 91 151"/>
+</g>
+<g fill="#2F8C83">
+<circle cx="256" cy="105" r="9"/><circle cx="228" cy="119" r="8"/><circle cx="282" cy="124" r="8"/>
+</g><g fill="none" stroke="#2F8C83" stroke-width="7" stroke-linecap="round">
+<path d="M240 139 Q256 121 272 139"/><path d="M215 150 Q228 135 241 150"/><path d="M269 151 Q282 136 295 151"/>
+</g></svg>

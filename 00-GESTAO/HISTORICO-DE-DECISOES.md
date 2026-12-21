@@ -140,3 +140,41 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O endereço `https://vidaporvidastratamentos.lovable.app/` não retornou conteúdo legível/indexado na ferramenta de pesquisa. Isso não comprova que esteja fora do ar; a auditoria visual e técnica permanece pendente.
 - Oportunidade estratégica registrada: diferenciar o Vida por Vidas por clareza de papéis, informação verificável, conexão autorizada e ecossistema de quatro núcleos, sem alegar capacidades ainda não comprovadas.
 - Não foram iniciados cadastros de profissionais, coleta societária ou negociação/confirmação de parcerias.
+
+
+## Decisão de identidade visual — aprovação da Rota B (2026-12-21)
+- O responsável aprovou **B — Quatro faixas integradas** para aprofundamento.
+- A aprovação refere-se à direção de construção visual, não a um logotipo ou símbolo final.
+- A direção selecionada explora um símbolo VV construído por quatro faixas integradas, mantendo a identidade própria e independente da central Vida por Vidas.
+- Foram criadas três alternativas vetoriais exploratórias: B1 — quatro faixas paralelas; B2 — fluxo integrado; B3 — convergência modular. Também foi criada/atualizada a apresentação HTML comparativa e o documento de prompts profissionais.
+- A recomendação preliminar pela Rota A registrada anteriormente fica superada para a etapa atual; a Rota B passa a ser a direção aprovada para aprofundamento.
+- Cores, tipografia, proporções, assinatura e desenho final continuam pendentes de validação. Não usar os estudos como identidade oficial nem publicar.
+- Próxima decisão: selecionar qual construção B1/B2/B3 deve ser refinada.
+
+
+## Decisão de refinamento de marca — B3 com coração e grupos de pessoas (2026-12-21)
+- O responsável selecionou **B3 — Convergência modular** como a construção a aprofundar dentro da Rota B.
+- Acrescentou dois elementos à composição: os dois Vs devem se unir formando um coração; cada V deve conter um ícone abstrato de pessoas, representando união de pessoas.
+- Orientação de desenho: o coração deve surgir da união estrutural dos Vs, não ser um coração independente sobreposto. O pictograma de pessoas deve estar integrado ao interior de cada V.
+- Manter a linguagem modular B3 e as quatro faixas integradas. A aprovação refere-se ao conceito para exploração, não a uma arte-final.
+- Criadas três variações: B3-A (coração contínuo), B3-B (coração geométrico) e B3-C (coração compacto), além de HTML comparativo e prompts profissionais.
+- Próxima decisão: escolher a variação a refinar. Paleta, tipografia, assinatura e logotipo final permanecem pendentes; não publicar os estudos como marca oficial.
+
+
+## Decisão de marca — combinar B3-A, B3-B e B3-C (2026-12-21)
+- Decisão expressa do responsável: **COMBINAR** as três propostas de refinamento B3 em uma construção única.
+- Observação obrigatória: manter **dois grupos de três pessoas**, sendo um grupo integrado em cada V.
+- Direção da síntese: fluidez contínua da B3-A + precisão geométrica/modular da B3-B + compacidade da B3-C.
+- Requisitos que permanecem: dois Vs unidos formam o coração; cada V contém seu próprio grupo de três pessoas; quatro faixas integradas; pictogramas incorporados à estrutura, não sobrepostos como adesivos.
+- Criados SVG vetorial editável, HTML comparativo e prompt profissional específicos da síntese combinada.
+- Esta decisão aprova a combinação conceitual para a próxima rodada, não o desenho como logotipo final. Cores, tipografia, assinatura, aplicações e publicação continuam pendentes.
+- Próxima etapa: validar a síntese; somente após aprovação avançar para refinamento técnico final, versões monocromáticas, redução, favicon e assinatura tipográfica.
+
+
+## Correção de marca — preservar B3 original e integrar grupo humano central (2026-12-21)
+- Feedback do responsável: o SVG anterior ficou amador e perdeu o formato de V. A orientação é **preservar o logotipo VV original de quatro camadas** e integrar os novos elementos à construção existente.
+- Nova regra expressa: inserir apenas **um grupo de três pessoas no centro** do logo, como composição única e fluida, conectada à estrutura VV; não usar pictograma solto.
+- O grupo central deve usar uma cor de destaque diferente das quatro cores das camadas para criar separação visual.
+- Esta decisão mais recente **substitui** a instrução anterior de dois grupos de três pessoas (um em cada V) e a direção de formar coração como elemento adicional. Não criar coração independente.
+- Criados B3-REFINAMENTO-VV-GRUPO-CENTRAL.svg, COMPARATIVO-B3-VV-GRUPO-CENTRAL.html e PROMPT-B3-VV-GRUPO-CENTRAL.md.
+- Status: novo conceito para avaliação; não é aprovação final de símbolo, cores ou assinatura.
