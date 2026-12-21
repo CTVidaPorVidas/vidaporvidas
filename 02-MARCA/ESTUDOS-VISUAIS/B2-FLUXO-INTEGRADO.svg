@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+<title id="title">Estudo B2 — Faixas em fluxo</title><desc id="desc">Quatro faixas suaves fluem de lados opostos e se integram em um percurso comum.</desc>
+<rect width="320" height="240" fill="#F8F5EF"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 52 C86 52 103 91 160 184 C217 91 234 52 278 52" stroke="#647C86" stroke-width="13"/>
+<path d="M42 86 C91 86 113 119 160 184 C207 119 229 86 278 86" stroke="#C47C62" stroke-width="11"/>
+<path d="M42 120 C96 120 125 146 160 184 C195 146 224 120 278 120" stroke="#D8C4A6" stroke-width="10"/>
+<path d="M42 154 C105 154 135 169 160 184 C185 169 215 154 278 154" stroke="#647C86" stroke-width="8"/>
+</g></svg>
