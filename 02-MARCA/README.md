@@ -134,3 +134,13 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 O WEBP aprovado prevalece sobre todos os estudos anteriores. Os SVGs e comparativos de B1/B2/B3 e refinamentos anteriores permanecem apenas como histórico de exploração, não como alternativas oficiais e não devem ser usados em aplicações públicas no lugar do logotipo aprovado.
 
 A aprovação do logotipo não significa que todo o sistema de identidade esteja concluído: manual de marca, especificações finais de cor, tipografia, área de proteção, reduções e aplicações ainda podem ser documentados a partir desta matriz aprovada.
+
+
+## Especificação vigente — duas versões coordenadas (2026-12-21)
+
+A orientação mais recente estabelece duas aplicações da marca:
+
+1. **Símbolo isolado:** somente imagem, sem nome, letras, iniciais, slogan ou legenda.
+2. **Logotipo completo:** o mesmo símbolo, acompanhado de “VIDA POR VIDAS” em lettering autoral próprio, com linguagem editorial, terapêutica e artística.
+
+O WEBP aprovado permanece como matriz visual primária. Os SVGs são reconstruções vetoriais de trabalho; o lettering atual é preliminar e depende de refinamento e aprovação. Consulte a pasta LOGOTIPO-OFICIAL para os arquivos e critérios atualizados. Esta seção prevalece sobre as anotações históricas anteriores que indiquem que a marca ainda não possui logotipo aprovado.
