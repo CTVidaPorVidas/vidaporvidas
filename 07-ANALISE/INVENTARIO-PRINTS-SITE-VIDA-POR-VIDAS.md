@@ -1,6 +1,6 @@
 # Inventário dos prints do site Vida por Vidas
 
-**Status:** inventário técnico concluído; leitura visual e auditoria de conteúdo pendentes de acesso às imagens em formato visual.
+**Status:** inventário técnico e auditoria visual inicial concluídos em 2026-12-21. Auditoria navegável, técnica, mobile, SEO e validações documentais permanecem pendentes.
 
 ## Origem
 
@@ -51,3 +51,8 @@ Para realizar a leitura fiel de cada tela, será necessário disponibilizar as i
 - [ ] Criar backlog de melhorias priorizado por impacto, esforço e dependências.
 - [ ] Atualizar este inventário e o índice da pasta após a auditoria visual.
 
+
+
+## Atualização — acesso às capturas e auditoria visual (2026-12-21)
+
+As capturas foram recebidas diretamente em ZIP e abertas visualmente. O pacote contém seis arquivos, mas apenas duas imagens binárias distintas. A auditoria visual e a transcrição do conteúdo legível foram registradas em [Auditoria visual do site Vida por Vidas — 2026-12-21](AUDITORIA-VISUAL-SITE-VIDA-POR-VIDAS-2026-12-21.md). A inspeção identificou divergência entre a apresentação atual do site (que pode sugerir operação própria de unidades, tratamentos e remoções) e a diretriz estratégica da central independente. A auditoria completa também registra alegações a comprovar, recomendações e limitações do escopo. A leitura visual não substitui teste navegável ou validação documental.
