@@ -209,3 +209,14 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Não usar CRM comercial externo para gerir pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou rotinas internas das clínicas.
 - Não presumir integração nem duplicidade de cadastros entre sistema próprio das clínicas e plataforma comercial Vida por Vidas. Qualquer integração futura exige avaliação e autorização específicas.
 - A contratação de CRM externo não é obrigatória: deverá ser justificada pela necessidade comercial e comparada com a possibilidade de atender essas jornadas na plataforma própria da Vida por Vidas.
+
+
+## Consolidação da arquitetura comercial, catálogo e matriz mestre — 2026-12-21
+
+- **PR #20 — “Consolidar arquitetura comercial em duas frentes e quatro núcleos”** — mesclada na branch `main` (merge commit `9213a5f`). Consolida duas frentes: (A) central independente de conexão/encaminhamento; (B) ecossistema comercial de serviços profissionais e soluções. A Frente B fica organizada em quatro núcleos: N1 — conexão e encaminhamento; N2 — serviços profissionais; N3 — soluções institucionais; N4 — educação e desenvolvimento.
+- **PR #21 — “Consolidar catálogo comercial nos quatro núcleos”** — mesclada na branch `main`. Criado/atualizado `01-ESTRATEGIA/CATALOGO-COMERCIAL-CONSOLIDADO-V2.md`, classificando ofertas por produto, serviço, projeto, modalidade e complemento; relacionando público, necessidade, proposta de valor e hipóteses de receita.
+- **PR #22 — “Atualizar matriz mestre para os quatro núcleos”** — mesclada na branch `main` (merge commit `c9bde720`). Atualizado `01-ESTRATEGIA/MATRIZ-MESTRE-DE-SERVICOS.md`, com códigos mestres N1–N4, segmentos B2B/B2C sem duplicação artificial, consolidação das ofertas de infraestrutura e checklist de validação.
+- A consolidação não aprova automaticamente preços, comissões, margens, profissionais, parceiros, contratos, capacidade, disponibilidade ou liberação comercial.
+- Cada oferta deverá passar por validação própria antes de ser divulgada, proposta, contratada ou executada. O inventário de capacidade é a base para classificar ofertas como execução direta comprovada, estruturação prévia, dependente de parceiro ou roadmap futuro.
+- Permanece vigente a separação entre a central independente e as instituições prestadoras; a central não assume decisões clínicas ou de admissão.
+- O sistema próprio das clínicas permanece separado do CRM comercial da Vida por Vidas. Não duplicar no CRM comercial dados de pacientes, prontuários, internações, prescrições, farmácia ou rotinas internas das unidades.
