@@ -53,3 +53,19 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - [Direção de arte e prompts — versão 0.1](DIRECAO-DE-ARTE-E-PROMPTS-VIDA-POR-VIDAS.md): prompts detalhados para símbolos, fotografia e interface, além de restrições e critérios de avaliação.
 - [Estudos de símbolo em SVG](ESTUDOS-DE-SIMBOLO-VIDA-POR-VIDAS.svg): três alternativas vetoriais exploratórias (conexão, percurso e continuidade), não aprovadas.
 - [Protótipo HTML da página inicial](../07-ANALISE/PROTOTIPO-HOME-VIDA-POR-VIDAS.html): estrutura responsiva inicial para avaliação; não publicado.
+
+
+## Atualização de decisão — Rota B aprovada para aprofundamento (2026-12-21)
+- O responsável aprovou explicitamente a **Rota B — Quatro faixas integradas** para aprofundamento.
+- A aprovação seleciona a direção de construção; não aprova nenhum desenho como logotipo final, nem cores, tipografia ou assinatura.
+- Criada a pasta `ESTUDOS-VISUAIS/` com três estudos vetoriais editáveis (B1 paralelas, B2 fluxo integrado, B3 convergência modular), apresentação HTML comparativa e prompts profissionais de exploração.
+- A linguagem deve preservar a marca independente Vida por Vidas e explorar um símbolo VV com quatro faixas integradas.
+- Próxima etapa: comparar B1/B2/B3 e refinar proporções, espessuras, espaçamentos, versões monocromáticas, assinatura com o nome e legibilidade reduzida.
+- Paleta permanece provisória; nenhum estudo está autorizado para uso público como identidade final.
+
+### Arquivos da rodada Rota B
+- [Comparativo HTML — Rota B](ESTUDOS-VISUAIS/COMPARATIVO-ROTA-B.html)
+- [B1 — Quatro faixas paralelas (SVG)](ESTUDOS-VISUAIS/B1-QUATRO-FAIXAS-PARALELAS.svg)
+- [B2 — Fluxo integrado (SVG)](ESTUDOS-VISUAIS/B2-FLUXO-INTEGRADO.svg)
+- [B3 — Convergência modular (SVG)](ESTUDOS-VISUAIS/B3-CONVERGENCIA-MODULAR.svg)
+- [Prompts profissionais — Rota B](ESTUDOS-VISUAIS/PROMPTS-ROTA-B.md)
