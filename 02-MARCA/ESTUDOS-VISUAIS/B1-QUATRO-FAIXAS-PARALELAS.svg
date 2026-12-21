@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
-<title id="title">Estudo B1 — Quatro faixas paralelas</title><desc id="desc">Quatro linhas curvas paralelas convergem em uma forma abstrata de V.</desc>
-<rect width="320" height="240" fill="#F8F5EF"/>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M58 42 C92 42 111 112 160 184 C209 112 228 42 262 42" stroke="#647C86" stroke-width="12"/>
-<path d="M82 42 C108 42 123 108 160 165 C197 108 212 42 238 42" stroke="#C47C62" stroke-width="10"/>
-<path d="M106 42 C125 42 137 101 160 146 C183 101 195 42 214 42" stroke="#D8C4A6" stroke-width="10"/>
-<path d="M130 42 C143 42 151 92 160 127 C169 92 177 42 190 42" stroke="#647C86" stroke-width="8"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="t d"><title id="t">B1 — Quatro faixas paralelas formando VV</title><desc id="d">Quatro traços contínuos e paralelos desenham dois Vs integrados.</desc><rect width="320" height="240" fill="#F5F7F6"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M48 48 L82 174 L116 48" stroke="#173A45" stroke-width="13"/><path d="M65 48 L99 174 L133 48" stroke="#2F8C83" stroke-width="13"/><path d="M155 48 L189 174 L223 48" stroke="#E58B6B" stroke-width="13"/><path d="M172 48 L206 174 L240 48" stroke="#D5A943" stroke-width="13"/></g></svg>
