@@ -223,7 +223,7 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 
 
 ## Auditoria de prontidão das ofertas e capacidade estrutural — 2026-12-21
-- Criada a auditoria `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md`, com análise dos 25 códigos N1–N4.
+- Criada a auditoria `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md`, com análise dos 22 códigos N1–N4.
 - Conclusão: a base estratégica e documental está estruturada, mas não há evidência suficiente de capacidade operacional comercial da Vida por Vidas nem de ofertas aptas para divulgação, contratação ou execução.
 - A Q4 foi reformulada para avaliar capacidades estruturais e organizacionais do negócio, e não nomes ou quantidade de colaboradores.
 - A auditoria registra requisitos de governança, processos, atendimento, gestão de serviços, tecnologia, direitos/licenças, qualidade, financeiro, contratos, conformidade, privacidade e segurança.
