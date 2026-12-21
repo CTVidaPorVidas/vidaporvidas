@@ -32,3 +32,10 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - Definir referências visuais, preferências e restrições.
 - Desenvolver propostas de logotipo e aplicações após aprovação da direção.
 - Confirmar orçamento, responsável e processo de validação.
+
+
+## Exploração de direções visuais
+- [Exploração de direções visuais — versão 0.1](EXPLORACAO-DIRECOES-VISUAIS-VIDA-POR-VIDAS.md).
+- Estudo comparativo das rotas A (Confiança humana contemporânea), B (Proximidade e acolhimento) e C (Clareza e inovação institucional), com paletas de referência, linguagem fotográfica, aplicações, pontos fortes, riscos e recomendação.
+- A Proposta A é recomendada para prototipagem, com referências editoriais da B e estruturais da C. Trata-se de recomendação, não de escolha aprovada.
+- Próxima decisão humana: escolher ou ajustar a direção antes de desenhar logotipo e protótipo. Nenhuma proposta foi implementada no site.
