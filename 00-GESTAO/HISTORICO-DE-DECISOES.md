@@ -169,3 +169,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Criados SVG vetorial editável, HTML comparativo e prompt profissional específicos da síntese combinada.
 - Esta decisão aprova a combinação conceitual para a próxima rodada, não o desenho como logotipo final. Cores, tipografia, assinatura, aplicações e publicação continuam pendentes.
 - Próxima etapa: validar a síntese; somente após aprovação avançar para refinamento técnico final, versões monocromáticas, redução, favicon e assinatura tipográfica.
+
+
+## Correção de marca — preservar B3 original e integrar grupo humano central (2026-12-21)
+- Feedback do responsável: o SVG anterior ficou amador e perdeu o formato de V. A orientação é **preservar o logotipo VV original de quatro camadas** e integrar os novos elementos à construção existente.
+- Nova regra expressa: inserir apenas **um grupo de três pessoas no centro** do logo, como composição única e fluida, conectada à estrutura VV; não usar pictograma solto.
+- O grupo central deve usar uma cor de destaque diferente das quatro cores das camadas para criar separação visual.
+- Esta decisão mais recente **substitui** a instrução anterior de dois grupos de três pessoas (um em cada V) e a direção de formar coração como elemento adicional. Não criar coração independente.
+- Criados B3-REFINAMENTO-VV-GRUPO-CENTRAL.svg, COMPARATIVO-B3-VV-GRUPO-CENTRAL.html e PROMPT-B3-VV-GRUPO-CENTRAL.md.
+- Status: novo conceito para avaliação; não é aprovação final de símbolo, cores ou assinatura.
