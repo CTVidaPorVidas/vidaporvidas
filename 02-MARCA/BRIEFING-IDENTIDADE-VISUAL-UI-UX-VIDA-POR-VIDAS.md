@@ -255,3 +255,9 @@ Foram produzidas três variações exploratórias B3-A, B3-B e B3-C, com SVGs ed
 A direção visual em desenvolvimento passa a consolidar a decisão humana de combinar B3-A, B3-B e B3-C. A síntese deve reunir fluidez orgânica, precisão geométrica e compacidade, preservando quatro faixas integradas. Os dois Vs devem se unir estruturalmente para formar o coração; cada V deve conter um grupo de exatamente três pessoas, totalizando dois grupos e seis figuras. Os pictogramas precisam integrar a arquitetura do símbolo, sem parecer elementos sobrepostos.
 
 Esta decisão aprova a combinação como direção de desenvolvimento, não o logotipo final. A paleta permanece provisória; tipografia, assinatura, proporções finais, aplicações e publicação continuam pendentes. O estudo vetorial, comparativo HTML e prompt profissional estão em ESTUDOS-VISUAIS/.
+
+
+## Correção prioritária de direção — VV de quatro camadas e grupo central (2026-12-21)
+Após avaliação do responsável, a síntese anterior foi rejeitada por perder a forma dos Vs e apresentar acabamento amador. A orientação vigente passa a ser preservar a construção B3 original, com quatro camadas e os dois Vs claramente reconhecíveis, integrando a ela **somente um grupo central de três pessoas**. O grupo deve constituir uma única forma corporal fluida, conectada visualmente às camadas internas, e não um ícone independente. Usar uma cor de destaque exclusiva para o grupo, distinta das quatro cores das faixas, criando separação e hierarquia.
+
+Esta orientação substitui a proposta anterior de dois grupos (um em cada V) e a leitura de coração como elemento central. Não adicionar pessoas laterais nem coração independente. O novo estudo vetorial, comparativo HTML e prompt profissional estão em 02-MARCA/ESTUDOS-VISUAIS/. A proposta está em avaliação e não constitui aprovação do logotipo final.
