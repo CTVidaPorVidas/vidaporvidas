@@ -173,3 +173,9 @@ Não confundir experiência pessoal declarada, empresas de propriedade declarada
 Consultar `01-ESTRATEGIA/MODELO-OPERACIONAL-QUATRO-NUCLEOS-V1.md` como desenho operacional em validação. Ele organiza as jornadas N1–N4, portões de controle G0–G6, papéis funcionais, segregação, interfaces, reclamações/incidentes, indicadores candidatos e registros mínimos.
 
 N1 é a central independente da Frente A; N2, N3 e N4 compõem a Frente B. Não atribuir responsabilidades nominais nem presumir capacidade instalada. Nenhuma oferta é liberada pelo modelo. A seleção de pilotos, contratação, contato externo, acesso a dados/sistemas e execução exigem validações e autorizações específicas.
+
+
+## 16. Shortlist de candidatas a piloto — 2026-12-21
+Consultar `01-ESTRATEGIA/MATRIZ-SELECAO-CANDIDATAS-PILOTO-V1.md` para a recomendação de priorização documental. A shortlist sugere N3-02 (processos/documentação) como primeira candidata a protótipo interno com cenário fictício, N4-05 (design instrucional) como segunda e N4-02 (oficinas educativas) como terceira, condicional.
+
+A shortlist não seleciona definitivamente uma oferta, não altera a auditoria de prontidão e não autoriza piloto externo. Nenhuma oferta está liberada. Não iniciar contato externo, divulgação, contratação, acesso a sistemas/dados reais ou execução com clientes sem decisão e autorizações específicas. A próxima decisão humana é aprovar/ajustar a shortlist e escolher uma candidata para aprofundamento documental.

@@ -240,3 +240,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Papéis foram descritos por função, sem atribuição nominal ou definição de cargos, vínculo, participação ou remuneração.
 - Indicadores são candidatos sem metas aprovadas. Não foram escolhidos pilotos nem autorizados contatos, contratos, acessos, testes com dados reais ou operação.
 - O documento segue para validação; alterações estruturais devem ser aprovadas antes da seleção de pilotos.
+
+
+## Shortlist documental de candidatas a piloto — 2026-12-21
+- Após o merge do PR #25 (modelo operacional dos quatro núcleos), foi criada `01-ESTRATEGIA/MATRIZ-SELECAO-CANDIDATAS-PILOTO-V1.md`.
+- A matriz recomenda para aprofundamento documental: N3-02 Processos, documentação e rotina de gestão; N4-05 Design instrucional e consultoria educacional; N4-02 Palestras, oficinas e workshops educativos.
+- N3-02 foi indicada como primeira candidata para protótipo interno com cenário fictício, por permitir entregáveis documentais e revisão objetiva sem acesso a dados reais.
+- A ordem é uma recomendação de preparação, não seleção definitiva, comprovação de capacidade ou autorização de piloto.
+- Nenhum contato externo, divulgação, contratação, coleta de dados reais, acesso a sistemas de terceiros ou execução com clientes foi autorizado.
+- A escolha de uma candidata e qualquer autorização de protótipo/piloto dependem de decisão humana separada e validação de responsável, escopo, capacidade, custos, conformidade e controles.
