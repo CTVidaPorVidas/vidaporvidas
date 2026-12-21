@@ -168,3 +168,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Preços são referências públicas da data da pesquisa e devem ser reconfirmados diretamente. A existência de certificações, DPA ou conformidade com outros regimes não comprova, isoladamente, adequação da operação à LGPD.
 - Permanecem bloqueados: contratação, implantação, importação de planilhas/contatos reais, conexão de canais e coleta real no CRM.
 - Próxima etapa: se aprovada a comparação, executar prova funcional com dados fictícios e solicitar respostas formais aos fornecedores; em paralelo, validar DPA, região, suboperadores e transferências com responsável jurídico.
+
+
+## Atualização — plano de prova funcional comparativa CRM (2026-12-21)
+- PR #9 — comparativo preliminar de plataformas CRM — confirmada como merged na branch principal em 21/12/2026 (merge commit `31bf47dad32e9f2d1a5a4d2f08faf2f9c31eab54`).
+- Criado `06-ATENDIMENTO-COMERCIAL/PLANO-PROVA-FUNCIONAL-CRM-DADOS-FICTICIOS-V1.md`, roteiro para avaliar Zoho CRM e Bitrix24 em ambiente de demonstração.
+- O plano contém conjunto de dados fictícios, perfis de teste, 20 casos de aceitação, registro de evidências, pontuação ponderada e critérios eliminatórios.
+- Nenhum teste prático foi executado; nenhum fornecedor foi homologado ou selecionado.
+- A execução depende de autorização para ambiente de demonstração e confirmação de condições do teste. Permanecem proibidos dados reais, importação de planilhas, conexões com canais e contratação sem decisão posterior.
+- Próxima etapa: submeter o plano à aprovação; após aprovação, solicitar esclarecimentos formais e executar os testes autorizados exclusivamente com dados fictícios.
