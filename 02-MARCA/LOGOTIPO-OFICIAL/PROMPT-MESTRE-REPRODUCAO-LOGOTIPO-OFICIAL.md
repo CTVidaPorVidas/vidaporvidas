@@ -1,45 +1,33 @@
-# Prompt mestre — reprodução do logotipo oficial Vida por Vidas
+# Diretriz e prompt mestre — sistema de logotipos Vida por Vidas
 
-**Status:** referência de reprodução do logotipo já aprovado.  
-**Arquivo oficial de referência:** [LOGOTIPO VIDA POR VIDAS OFICIAL.webp](../LOGOTIPO%20VIDA%20POR%20VIDAS%20OFICIAL.webp).  
-**Regra principal:** não criar uma nova identidade, não reinterpretar o conceito e não alterar a marca aprovada. Reproduzir fielmente a composição existente.
+## Estrutura obrigatória
+A marca terá duas versões coordenadas:
+1. **Símbolo isolado:** somente a imagem aprovada, sem nome, letras, iniciais, slogan ou qualquer texto.
+2. **Logotipo completo:** o mesmo símbolo, sem alteração, acompanhado de **VIDA POR VIDAS**, com lettering próprio desenvolvido exclusivamente para a marca.
 
-## Prompt
+A imagem WEBP original em [LOGOTIPO VIDA POR VIDAS OFICIAL.webp](../LOGOTIPO%20VIDA%20POR%20VIDAS%20OFICIAL.webp) é a referência visual primária. Não alterar o original.
 
-Use a imagem de referência anexada — o logotipo oficial aprovado de **VIDA POR VIDAS** — como fonte visual obrigatória. Reproduza o logotipo com máxima fidelidade, preservando a composição, as proporções, a silhueta, a paleta, a hierarquia e a tipografia percebidas na referência.
+## Direção do lettering autoral
+Desenvolver letras exclusivas, preferencialmente em curvas vetoriais editáveis. A tipografia deve seguir um padrão **editorial, terapêutico e artístico**, conectando-se ao símbolo por meio de curvas e terminais que dialoguem com o movimento das faixas, ritmo sereno, acolhimento, refinamento editorial, espaçamento intencional e legibilidade. Não usar fonte genérica como solução final nem imitar marcas ou famílias tipográficas existentes.
 
-O símbolo principal é uma forma de coração construída por faixas/ribbons coloridas contínuas e integradas. A silhueta deve manter o movimento orgânico e a união dos dois lados, com o coração surgindo da própria estrutura do símbolo — nunca acrescentar um coração separado.
+## Prompt de criação
+Use o WEBP oficial anexado como referência obrigatória. Preserve fielmente o símbolo aprovado: forma geral, faixas coloridas integradas, coração sugerido pela estrutura, grupo central único de três pessoas, proporções, cores e espaços negativos.
 
-No interior do símbolo existe **um único grupo central de exatamente três pessoas**, representado por formas humanas estilizadas, conectadas e acolhedoras. As três figuras devem permanecer integradas visualmente ao conjunto, com uma linguagem simples, fluida e orgânica. Não acrescentar pessoas, grupos extras, mãos, cruzes, símbolos médicos ou elementos decorativos.
+Crie duas entregas coordenadas:
 
-Preserve a sequência cromática observada na referência: azul-petróleo/azul-marinho, verde, dourado/amarelo, coral e o tom quente alaranjado do grupo humano. Mantenha o contraste entre as faixas e os espaços negativos claros. Não invente novas cores nem substitua a paleta por gradientes chamativos.
+**A — Símbolo isolado:** reproduza exclusivamente o símbolo gráfico. Não inclua texto, nome, letras, iniciais, slogan ou legenda. Fundo transparente ou branco, centralizado, sem mockup.
 
-Abaixo do símbolo, mantenha o nome escrito exatamente como **VIDA POR VIDAS**, em letras maiúsculas, tipografia sem serifa, limpa, elegante e espaçada, na cor azul-petróleo escura. Centralize a assinatura em relação ao símbolo e preserve a proporção entre ícone e nome.
+**B — Logotipo completo:** utilize exatamente o mesmo símbolo, sem redesenhá-lo ou modificá-lo, e acrescente “VIDA POR VIDAS”. Crie lettering autoral exclusivo, editorial, terapêutico e artístico. As letras devem dialogar com a fluidez, as curvas e o caráter humano do símbolo. Desenvolva desenho, peso, espaçamento, proporções e terminais próprios, equilibrados e legíveis. Preferir entrega vetorial com letras convertidas em curvas editáveis.
 
-Apresente o logotipo isolado, centralizado, em fundo branco ou transparente, com bordas limpas, alta definição e acabamento profissional. O resultado deve parecer uma reprodução técnica do mesmo logotipo, não uma proposta alternativa.
+Apresente as duas versões lado a lado, em fundo neutro, sem slogan, moldura, selo, efeitos 3D, sombras pesadas ou elementos externos.
 
-## Restrições obrigatórias
+## Critérios de aceite
+1. Símbolo isolado sem qualquer texto.
+2. Logotipo completo com o mesmo símbolo, sem diferenças.
+3. Nome exatamente “VIDA POR VIDAS”.
+4. Lettering autoral, não fonte genérica aplicada.
+5. Conexão visual entre tipografia e símbolo, com leitura clara.
+6. Funcionamento em aplicações pequenas e grandes.
 
-- Não alterar o desenho aprovado nem propor outro símbolo.
-- Não separar os elementos que formam o coração.
-- Não alterar o número de pessoas: são exatamente três.
-- Não transformar as pessoas em pictogramas genéricos independentes ou bonecos de palito.
-- Não acrescentar slogan, subtítulo, moldura, selo, ícone de saúde ou elemento externo.
-- Não mudar a grafia: **VIDA POR VIDAS**.
-- Não aplicar perspectiva, mockup, relevo exagerado, brilho plástico, sombras pesadas ou efeitos 3D.
-- Não cortar nenhuma parte do símbolo ou da assinatura.
-- Não apresentar variações de conceito como se fossem o logotipo oficial.
-
-## Orientação para uso técnico
-
-A imagem oficial WEBP permanece a referência visual primária. A versão SVG do repositório é uma reconstrução vetorial de referência e deve ser comparada visualmente com o original antes de ser usada em impressão, aplicações institucionais ou produção final. Se houver divergência de curvas, proporções, tipografia ou cores, corrigir o SVG a partir do WEBP aprovado — nunca modificar o WEBP para fazê-lo coincidir com o SVG.
-
-## Critério de aceite
-
-A reprodução só é considerada fiel quando mantém, em conjunto:
-1. a silhueta de coração formada pelas faixas integradas;
-2. as quatro faixas coloridas e seus espaços negativos;
-3. o grupo central único de três pessoas;
-4. a paleta e a hierarquia cromática da referência;
-5. o nome **VIDA POR VIDAS** centralizado e legível;
-6. a composição geral e as proporções do logotipo aprovado.
+## Estado dos arquivos
+O WEBP é a matriz visual aprovada. O SVG do símbolo é reconstrução vetorial de referência. O SVG completo contém um primeiro estudo de lettering em curvas, ainda preliminar. Ambos precisam de conferência e aprovação antes de serem tratados como matrizes vetoriais finais.
