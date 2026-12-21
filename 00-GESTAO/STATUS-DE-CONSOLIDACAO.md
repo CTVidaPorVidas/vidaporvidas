@@ -133,3 +133,20 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A proposta anterior de coração e seis pessoas fica superada; não inserir coração independente nem grupos laterais.
 - Criados novo SVG editável, HTML e prompt profissional em 02-MARCA/ESTUDOS-VISUAIS/.
 - Status: correção em avaliação, não logotipo final. Próximo passo: validar a integração, depois refinar curvas, proporções, espaços negativos, monocromia e redução.
+
+
+## Atualização — aprovação da etapa de identidade/interface e avanço para operações/privacidade (2026-12-21)
+- PR #5 — “Identidade e interface: proposta visual v1 e protótipo responsivo da home” — foi confirmado como merged na branch principal.
+- A entrega permanece como proposta e protótipo de validação; o merge documental não autoriza publicação do site nem aprova automaticamente paleta, tipografia, conteúdo institucional ou alegações operacionais.
+- Iniciada a etapa P1 — Operação, privacidade e experiência, respeitando os guardrails já definidos para a central independente e para a rede profissional B2B/B2C.
+- Criado `06-ATENDIMENTO-COMERCIAL/PROTOCOLO-OPERACIONAL-ATENDIMENTO-CENTRAL-V1.md`: fluxo de atendimento, limites de atuação, campos mínimos, separação das jornadas, reclamações e checklist de prontidão.
+- Criado `08-GOVERNANCA/MATRIZ-PRIVACIDADE-GOVERNANCA-DADOS-V1.md`: mapa preliminar de finalidades e dados, minimização, segurança, retenção, transparência, direitos, compartilhamento e incidentes.
+- README principal e índices de Atendimento e Governança foram atualizados para localizar os documentos.
+- Os documentos são propostas de desenho operacional, não parecer jurídico nem autorização para iniciar coleta ou compartilhamento real. Bases legais, papéis dos agentes, aviso de privacidade, canal de titulares, retenção, contratos e segurança devem ser validados antes do piloto.
+
+### Próximos passos da etapa
+1. Revisar e aprovar o protocolo de atendimento.
+2. Definir os papéis e responsabilidades de dados em cada fluxo com assessoria competente.
+3. Preparar aviso de privacidade e canal de direitos dos titulares.
+4. Definir retenção, descarte, resposta a incidentes e fornecedores.
+5. Especificar CRM mínimo e testar com dados fictícios antes de qualquer implantação.

@@ -43,8 +43,10 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Marketing e conteúdo](04-MARKETING/README.md)
 - [Tecnologia](05-TECNOLOGIA/README.md)
 - [Atendimento e CRM](06-ATENDIMENTO-COMERCIAL/README.md)
+- [Protocolo operacional de atendimento da central — v1](06-ATENDIMENTO-COMERCIAL/PROTOCOLO-OPERACIONAL-ATENDIMENTO-CENTRAL-V1.md)
 - [Indicadores e análise](07-ANALISE/README.md)
 - [Governança e conformidade](08-GOVERNANCA/README.md)
+- [Matriz de privacidade e governança de dados — v1](08-GOVERNANCA/MATRIZ-PRIVACIDADE-GOVERNANCA-DADOS-V1.md)
 - [Central de GPTs](09-GPTS/README.md)
 
 ## Estado do repositório

@@ -28,12 +28,11 @@ Não registrar diagnóstico, substâncias utilizadas, prontuários, histórico m
 A unidade confirma serviços, critérios, capacidade, disponibilidade e condições. A central registra quando e por quem a informação foi confirmada. Contratos devem definir responsabilidades, dados compartilhados, remuneração, atendimento e reclamações.
 
 ## Segunda jornada comercial — rede de serviços profissionais
-
-O CRM da central de encaminhamento de internação não deve ser usado como pipeline único para a rede profissional. A rede de terapeutas, psicanalistas e psicopedagogos atende dois públicos:
+O CRM da central de encaminhamento de internação não deve ser usado como pipeline único para a rede profissional.
 
 ### Pipeline institucional (B2B)
 1. Instituição prospectada.
-2. Necessidade institucional identificada (acolhidos, familiares ou programa específico).
+2. Necessidade institucional identificada.
 3. Escopo e modalidade levantados.
 4. Profissionais, credenciais e disponibilidade verificados.
 5. Proposta e orçamento enviados.
@@ -44,7 +43,7 @@ O CRM da central de encaminhamento de internação não deve ser usado como pipe
 
 ### Pipeline externo (B2C)
 1. Pessoa ou familiar solicita informações.
-2. Identifica modalidade pretendida (individual, familiar, psicopedagógica ou outra oferta validada).
+2. Identifica modalidade pretendida.
 3. Recebe informações sobre profissional, qualificação, modalidade, valor e disponibilidade.
 4. Autoriza contato/agendamento.
 5. Contratação e pagamento são formalizados pela estrutura responsável.
@@ -52,3 +51,7 @@ O CRM da central de encaminhamento de internação não deve ser usado como pipe
 7. Acompanhamento limitado a agenda, pagamento, suporte e satisfação.
 
 Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhes íntimos no CRM comercial. Dados de saúde e registros profissionais devem permanecer em ambiente adequado, com acesso restrito e finalidade definida. A central não faz avaliação clínica nem escolhe conduta terapêutica.
+
+## Documentos operacionais
+- [Protocolo operacional de atendimento da central — v1](PROTOCOLO-OPERACIONAL-ATENDIMENTO-CENTRAL-V1.md) — fluxo, limites, textos-base, campos mínimos, reclamações e critérios de prontidão. Proposta para validação; não autoriza operação real.
+- [Pipeline inicial de atendimento e CRM](PIPELINE-CRM.md) — modelo proposto para validação.
