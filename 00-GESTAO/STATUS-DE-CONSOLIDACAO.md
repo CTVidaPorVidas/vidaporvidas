@@ -102,3 +102,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Os três estudos exploram o símbolo VV com quatro faixas: paralelas, fluxo integrado e convergência modular.
 - Cores, tipografia, proporções finais e assinatura continuam pendentes. Nenhuma publicação de identidade foi autorizada.
 - Próximo passo: comparar os três estudos, escolher a construção a refinar e produzir testes monocromáticos, redução, favicon e assinatura com o nome.
+
+
+## Atualização — refinamento B3: coração e pessoas (2026-12-21)
+- Decisão humana: **B3 — Convergência modular selecionada como base de refinamento**.
+- Nova orientação confirmada: os dois Vs devem se unir formando um coração; cada V deve conter um pictograma de pessoas, comunicando união de pessoas.
+- O coração deve nascer da união das duas estruturas em V; não deve ser um coração solto/sobreposto. Os pictogramas devem integrar cada V.
+- Preservar a linguagem modular B3 e as quatro faixas integradas da Rota B.
+- Criadas três variações editáveis (B3-A, B3-B, B3-C), comparativo HTML e prompts profissionais em 02-MARCA/ESTUDOS-VISUAIS/.
+- Status: conceito aprovado para exploração; nenhuma variação é logotipo final. Cores e tipografia continuam provisórias.
+- Próxima decisão: escolher B3-A/B3-B/B3-C; em seguida refinar proporções, espessuras, espaços negativos, monocromia e legibilidade em tamanhos pequenos.
