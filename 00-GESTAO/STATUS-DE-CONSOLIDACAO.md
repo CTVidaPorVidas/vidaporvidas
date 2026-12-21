@@ -177,3 +177,10 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Nenhum teste prático foi executado; nenhum fornecedor foi homologado ou selecionado.
 - A execução depende de autorização para ambiente de demonstração e confirmação de condições do teste. Permanecem proibidos dados reais, importação de planilhas, conexões com canais e contratação sem decisão posterior.
 - Próxima etapa: submeter o plano à aprovação; após aprovação, solicitar esclarecimentos formais e executar os testes autorizados exclusivamente com dados fictícios.
+
+
+## Atualização — prova funcional do CRM e preparação de consulta a fornecedores (2026-12-21)
+- PR #10 — Plano de prova funcional do CRM com dados fictícios v1 — foi mesclada. O plano define 20 testes, perfis, critérios eliminatórios e pontuação comparativa para Zoho CRM e Bitrix24.
+- Próxima etapa documental: criado `06-ATENDIMENTO-COMERCIAL/QUESTIONARIO-ESCLARECIMENTOS-FORNECEDORES-CRM-V1.md`, com 31 perguntas, lista de documentos, matriz de respostas e ficha de avaliação.
+- O questionário ainda não foi enviado. Não houve contato externo, criação de contas, execução de testes, contratação, integração de canais ou uso de dados reais.
+- Nenhum fornecedor foi selecionado. Qualquer envio, demonstração ou contratação depende de autorização expressa e validações competentes.
