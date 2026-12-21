@@ -140,3 +140,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O endereço `https://vidaporvidastratamentos.lovable.app/` não retornou conteúdo legível/indexado na ferramenta de pesquisa. Isso não comprova que esteja fora do ar; a auditoria visual e técnica permanece pendente.
 - Oportunidade estratégica registrada: diferenciar o Vida por Vidas por clareza de papéis, informação verificável, conexão autorizada e ecossistema de quatro núcleos, sem alegar capacidades ainda não comprovadas.
 - Não foram iniciados cadastros de profissionais, coleta societária ou negociação/confirmação de parcerias.
+
+
+## Decisão de identidade visual — aprovação da Rota B (2026-12-21)
+- O responsável aprovou **B — Quatro faixas integradas** para aprofundamento.
+- A aprovação refere-se à direção de construção visual, não a um logotipo ou símbolo final.
+- A direção selecionada explora um símbolo VV construído por quatro faixas integradas, mantendo a identidade própria e independente da central Vida por Vidas.
+- Foram criadas três alternativas vetoriais exploratórias: B1 — quatro faixas paralelas; B2 — fluxo integrado; B3 — convergência modular. Também foi criada/atualizada a apresentação HTML comparativa e o documento de prompts profissionais.
+- A recomendação preliminar pela Rota A registrada anteriormente fica superada para a etapa atual; a Rota B passa a ser a direção aprovada para aprofundamento.
+- Cores, tipografia, proporções, assinatura e desenho final continuam pendentes de validação. Não usar os estudos como identidade oficial nem publicar.
+- Próxima decisão: selecionar qual construção B1/B2/B3 deve ser refinada.
