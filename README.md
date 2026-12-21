@@ -37,6 +37,8 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Currículo-proposta de parceria de Thales — DOCX](01-ESTRATEGIA/CURRÍCULO%20E%20PROPOSTA%20DE%20PARCERIA%20PROFISSIONAL%20-%20THALES.docx)
 - [Marca e identidade](02-MARCA/README.md)
 - [Briefing de identidade visual e UI/UX](02-MARCA/BRIEFING-IDENTIDADE-VISUAL-UI-UX-VIDA-POR-VIDAS.md)
+- [Proposta visual v1 — paleta, tipografia e interface](02-MARCA/PROPOSTA-VISUAL-IDENTIDADE-INTERFACE-V1.md)
+- [Protótipo responsivo da página inicial v1 — não publicado](02-MARCA/PROTOTIPO-HOME-VIDA-POR-VIDAS-V1.html)
 - [Cadastro e status das unidades](03-UNIDADES/README.md)
 - [Marketing e conteúdo](04-MARKETING/README.md)
 - [Tecnologia](05-TECNOLOGIA/README.md)
