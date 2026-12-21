@@ -123,3 +123,31 @@ O responsável confirmou que **Thales Wallison e Rodrigo Tumas também atuam com
 
 ## Regra de organização da oferta — prioridade aos serviços (2026-12-20)
 O catálogo, o site, as campanhas, o CRM e as jornadas comerciais devem ser organizados **pelos serviços e pelas necessidades dos públicos**, e não por uma lista fixa ou fechada de nomes de profissionais. Os profissionais são a capacidade de execução associada a cada serviço e devem ser apresentados quando houver compatibilidade e dados individuais validados. Thales Wallison, Rodrigo Tumas e Coutinho são nomes já identificados como terapeutas, mas não constituem a lista completa da rede. O responsável informou que a relação completa está distribuída em grupos de WhatsApp e contatos; a consolidação dessa relação ainda é pendente. Não inventar, presumir ou apresentar os três como totalidade da rede. Antes de anunciar disponibilidade, validar qualificação, escopo, agenda e autorização do profissional.
+
+
+## 13. Arquitetura comercial aprovada — duas frentes e quatro núcleos
+
+A arquitetura comercial foi consolidada nos documentos estratégicos e confirmada pelos PRs #20, #21 e #22, todos mesclados na branch `main`. Para tarefas novas, utilizar como referências principais:
+- `01-ESTRATEGIA/MODELO-DE-NEGOCIO.md`
+- `01-ESTRATEGIA/CATALOGO-COMERCIAL-CONSOLIDADO-V2.md`
+- `01-ESTRATEGIA/MATRIZ-MESTRE-DE-SERVICOS.md`
+
+### Frente A — central independente de conexão e encaminhamento
+Recebe pessoas e famílias que procuram informações e alternativas de acolhimento/tratamento, organiza administrativamente o contato e facilita conexão transparente e autorizada com instituições verificadas. Não é clínica, não administra unidades, não realiza diagnóstico ou triagem clínica, não prescreve, não decide admissão, não garante vaga e não promete resultados. O modelo de remuneração e sua formalização exigem validação jurídica e contábil.
+
+### Frente B — ecossistema de serviços profissionais e soluções
+Organiza ofertas comerciais próprias, com jornadas, contratos, execução, faturamento, controles e indicadores separados conforme a natureza de cada oferta:
+
+- **N1 — Conexão e encaminhamento:** estrutura de informação e conexão responsável, preservando os limites da Frente A e sem duplicar a central como uma oferta clínica.
+- **N2 — Serviços profissionais:** serviços terapêuticos, psicanalíticos, psicopedagógicos, familiares e correlatos, sempre condicionados à validação individual de qualificação, escopo, disponibilidade e contratação.
+- **N3 — Soluções institucionais:** gestão, processos, marketing, comunicação, vendas, atendimento, tecnologia, sistemas, infraestrutura e consultoria institucional, com escopo e entregáveis definidos.
+- **N4 — Educação e desenvolvimento:** cursos, treinamentos, palestras, oficinas, materiais e programas formativos, conforme competência e escopo.
+
+### Taxonomia e validação
+Cada item deve ser classificado como produto, serviço, projeto, modalidade de entrega ou complemento. B2B e B2C são segmentos/jornadas e não justificam duplicar artificialmente a mesma oferta. O catálogo e a matriz não comprovam disponibilidade nem liberam a comercialização: cada oferta precisa de validação própria de executor/responsável, qualificação quando aplicável, escopo, entregáveis, requisitos, custos, condições, riscos e aprovações.
+
+### Separação tecnológica e de dados
+O sistema próprio das clínicas é uma trilha independente para administrar operações internas das unidades. O CRM comercial, se adotado ou desenvolvido, atende somente as jornadas comerciais da Vida por Vidas. Não inserir no CRM comercial pacientes, prontuários, internações, prescrições, farmácia, evolução terapêutica ou rotinas internas das clínicas. Integrações futuras não estão presumidas e exigem avaliação e autorização específicas.
+
+### Direção da próxima etapa
+A prioridade imediata é avaliar a prontidão de cada oferta com base no inventário de capacidade e nas evidências disponíveis. Não antecipar formalização societária, cadastro completo de profissionais ou negociação de parcerias enquanto essas atividades permanecerem reservadas para fase posterior.
