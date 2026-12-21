@@ -104,3 +104,14 @@ Acolhimento, esperança responsável, dignidade, confiança, clareza e respeito.
 - [Prompt profissional — síntese combinada](ESTUDOS-VISUAIS/PROMPT-B3-SINTESE-COMBINADA.md)
 
 **Próxima etapa:** avaliar a construção única e, se aprovada, refinar curvas, proporções, espaços negativos, monocromia e legibilidade reduzida. Não avançar para assinatura final ou publicação antes da validação.
+
+
+## Correção de direção — preservar VV original e grupo central único (2026-12-21)
+- O responsável rejeitou a síntese combinada anterior: o desenho perdeu a leitura do V e ficou visualmente amador.
+- A instrução mais recente **substitui** a orientação anterior de dois grupos laterais: usar somente **um grupo central de três pessoas**.
+- Preservar a construção B3 original com **quatro camadas** e manter os dois Vs claramente reconhecíveis. Os novos elementos devem ser integrados à marca original, não redesenhá-la.
+- O grupo humano deve ser uma única composição fluida, com corpo coletivo conectado à estrutura VV; não pode parecer ícone solto, adesivo ou clipart.
+- O grupo terá uma cor de destaque exclusiva, diferente das quatro cores das camadas, para criar separação cromática e hierarquia.
+- Criados novo SVG editável, HTML de apresentação e prompt profissional: B3-REFINAMENTO-VV-GRUPO-CENTRAL.svg, COMPARATIVO-B3-VV-GRUPO-CENTRAL.html e PROMPT-B3-VV-GRUPO-CENTRAL.md.
+- A proposta anterior de coração e seis pessoas fica superada. Não inserir coração independente nem pessoas separadas nos dois Vs.
+- Status: nova direção de correção em avaliação; não é logotipo final. Cores, proporções finais e assinatura continuam pendentes.
