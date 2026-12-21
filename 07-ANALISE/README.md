@@ -50,3 +50,5 @@ Não usar diagnósticos, conteúdo de sessões, resultados clínicos ou dados id
 - [Arquitetura estratégica da nova página inicial](ARQUITETURA-ESTRATEGICA-NOVA-PAGINA-INICIAL.md) — proposta de navegação, seções, mensagens, páginas internas, conversão e critérios de aceite, alinhada ao papel de central independente.
 
 - [Wireframe textual detalhado da página inicial](WIREFRAME-TEXTUAL-HOME-VIDA-POR-VIDAS.md) — especificação textual seção por seção, com conteúdo proposto, CTAs, hierarquia, comportamento desktop/mobile, acessibilidade, formulário e critérios de aceite. Documento para validação; não implementado no site.
+
+- [Matriz de conteúdo da página inicial](MATRIZ-DE-CONTEUDO-HOME-VIDA-POR-VIDAS.md) — redação-base por seção, status editorial, CTAs, perguntas frequentes, SEO, vocabulário e evidências necessárias antes da publicação. Proposta para aprovação; não publicada no site.
