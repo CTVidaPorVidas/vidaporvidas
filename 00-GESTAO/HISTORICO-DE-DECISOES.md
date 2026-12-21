@@ -231,3 +231,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Nenhum preço, comissão, contrato, parceiro, investimento, CRM ou piloto foi aprovado.
 - Próxima etapa: desenhar modelo operacional por núcleo e selecionar ofertas-piloto candidatas; liberação individual dependerá de evidência e aprovação.
 
+
+
+## Desenho do modelo operacional dos quatro núcleos — 2026-12-21
+- Elaborado `01-ESTRATEGIA/MODELO-OPERACIONAL-QUATRO-NUCLEOS-V1.md` como tradução operacional da arquitetura aprovada e da auditoria de prontidão.
+- O desenho adota portões de controle G0–G6: entrada, qualificação administrativa, prontidão, autorização/contratação, execução, revisão/aceite e encerramento/continuidade.
+- Define jornadas separadas para N1 (conexão/encaminhamento), N2 (serviços profissionais), N3 (soluções institucionais) e N4 (educação/desenvolvimento), além de regras para passagens entre núcleos.
+- Papéis foram descritos por função, sem atribuição nominal ou definição de cargos, vínculo, participação ou remuneração.
+- Indicadores são candidatos sem metas aprovadas. Não foram escolhidos pilotos nem autorizados contatos, contratos, acessos, testes com dados reais ou operação.
+- O documento segue para validação; alterações estruturais devem ser aprovadas antes da seleção de pilotos.

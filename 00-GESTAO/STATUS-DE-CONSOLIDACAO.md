@@ -238,3 +238,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A Q4 foi reformulada para avaliar governança, processos, sistemas, infraestrutura, competências organizacionais, qualidade, financeiro, contratos, privacidade e segurança — sem novo levantamento nominal de pessoas.
 - Experiência e portfólio declarados, empresas próprias declaradas e ativos digitais não auditados não foram tratados como capacidade institucional comprovada da Vida por Vidas.
 - Próximo foco: desenhar o modelo operacional por núcleo e selecionar poucas ofertas-piloto candidatas, sem anunciar disponibilidade, contratar parceiros ou iniciar operação antes das validações necessárias.
+
+
+## Atualização — modelo operacional dos quatro núcleos (2026-12-21)
+- Criado `01-ESTRATEGIA/MODELO-OPERACIONAL-QUATRO-NUCLEOS-V1.md` na branch `docs/modelo-operacional-quatro-nucleos-v1`, para revisão por pull request.
+- O documento traduz a arquitetura em jornadas N1–N4, portões G0–G6, papéis funcionais, segregação de responsabilidades, interfaces entre núcleos, reclamações/incidentes, indicadores candidatos e registros necessários.
+- N1 permanece como central independente (Frente A); N2, N3 e N4 compõem a Frente B. As passagens entre núcleos exigem nova finalidade e contratação/registro próprios.
+- Foram preservados os limites: sem decisões clínicas ou de admissão pela central; sem prontuários/conteúdo de sessões no CRM comercial; sem acesso a sistemas, dados ou ativos de clientes sem autorização formal.
+- O modelo é documental e não libera ofertas, não nomeia responsáveis, não aprova preços/comissões, fornecedores, ferramentas, pilotos ou operação.
+- Próxima etapa, após validação deste desenho: selecionar poucas ofertas-piloto candidatas e preparar fichas de prontidão e procedimentos mínimos, sem iniciar execução externa antes de autorização específica.

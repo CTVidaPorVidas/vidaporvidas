@@ -167,3 +167,9 @@ A Q4 deve avaliar requisitos estruturais e competências organizacionais, não f
 - dados, privacidade e segurança.
 
 Não confundir experiência pessoal declarada, empresas de propriedade declarada, portfólio, repositórios ou projetos não auditados com capacidade institucional comprovada da Vida por Vidas. Não declarar disponibilidade, preço, parceria, licença, capacidade, contrato ou aptidão comercial sem evidência e aprovação. Formalização nominal, societária e de parceiros permanece em fase posterior.
+
+
+## 15. Modelo operacional dos quatro núcleos — 2026-12-21
+Consultar `01-ESTRATEGIA/MODELO-OPERACIONAL-QUATRO-NUCLEOS-V1.md` como desenho operacional em validação. Ele organiza as jornadas N1–N4, portões de controle G0–G6, papéis funcionais, segregação, interfaces, reclamações/incidentes, indicadores candidatos e registros mínimos.
+
+N1 é a central independente da Frente A; N2, N3 e N4 compõem a Frente B. Não atribuir responsabilidades nominais nem presumir capacidade instalada. Nenhuma oferta é liberada pelo modelo. A seleção de pilotos, contratação, contato externo, acesso a dados/sistemas e execução exigem validações e autorizações específicas.
