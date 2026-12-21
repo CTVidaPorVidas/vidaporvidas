@@ -43,6 +43,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Marketing e conteúdo](04-MARKETING/README.md)
 - [Tecnologia](05-TECNOLOGIA/README.md)
 - [Atendimento e CRM](06-ATENDIMENTO-COMERCIAL/README.md)
+- [Minuta de autorização interna para consulta documental a fornecedores de CRM — não aprovada](06-ATENDIMENTO-COMERCIAL/AUTORIZACAO-INTERNA-CONSULTA-FORNECEDORES-CRM-V1.md)
 - [Protocolo operacional de atendimento da central — v1](06-ATENDIMENTO-COMERCIAL/PROTOCOLO-OPERACIONAL-ATENDIMENTO-CENTRAL-V1.md)
 - [Indicadores e análise](07-ANALISE/README.md)
 - [Governança e conformidade](08-GOVERNANCA/README.md)

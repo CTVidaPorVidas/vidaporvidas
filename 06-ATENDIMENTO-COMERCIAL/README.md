@@ -67,3 +67,10 @@ Não coletar diagnóstico, conteúdo de sessões, histórico clínico ou detalhe
 - [Questionário de esclarecimentos a fornecedores de CRM — v1](QUESTIONARIO-ESCLARECIMENTOS-FORNECEDORES-CRM-V1.md) — modelo interno de perguntas, matriz comparativa e ficha de avaliação. Ainda não enviado; não autoriza contato, conta de demonstração, contratação ou dados reais.
 
 - [Registro de respostas e evidências da avaliação de CRM — v1](REGISTRO-RESPOSTAS-E-EVIDENCIAS-CRM-V1.md) — modelo vazio para controlar respostas, documentos, testes, riscos e decisão comparativa. Nenhuma resposta recebida; não autoriza contato ou contratação.
+
+
+## Consulta documental a fornecedores — etapa condicionada
+- [Minuta de autorização interna para consulta documental a fornecedores de CRM — v1](AUTORIZACAO-INTERNA-CONSULTA-FORNECEDORES-CRM-V1.md).
+- Estado atual: minuta não aprovada; nenhum fornecedor contatado.
+- O eventual envio do questionário Q01–Q31 depende da aprovação expressa e rastreável dos fornecedores, responsável, canal institucional e dados que poderão ser compartilhados.
+- Esta etapa não autoriza demonstração, trial, conta, teste, integração, importação, contratação ou implantação.
