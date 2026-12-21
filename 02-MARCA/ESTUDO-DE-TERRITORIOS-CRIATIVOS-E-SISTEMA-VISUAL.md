@@ -2,7 +2,7 @@
 
 **Versão:** 0.1 — estudo conceitual para escolha de direção  
 **Data:** 2026-12-21  
-**Status:** etapa iniciada após aprovação (AS) do fundamento estratégico. Nenhuma rota visual, cor, tipografia, slogan ou logotipo está aprovada ainda.
+**Status:** Rota B selecionada (B) pelo responsável em 2026-12-21 para aprofundamento. A seleção aprova o território criativo de exploração, não o desenho final do logotipo, paleta, tipografia ou slogan.
 
 ## 1. Objetivo desta etapa
 
@@ -65,11 +65,15 @@ As rotas abaixo são hipóteses de direção, não propostas finais de logotipo.
 - Cor: explorar uma base institucional sóbria com quatro acentos cromáticos diferenciados.
 - Risco a evitar: aparência fria, corporativa demais ou semelhante a uma plataforma tecnológica.
 
-## 5. Recomendação de trabalho
+## 5. Decisão do responsável — Rota B selecionada
 
-A recomendação inicial é desenvolver primeiro a **Rota B — Caminhos integrados**, porque ela aproveita o conceito VV de quatro percursos já estabelecido e conecta visualmente os quatro núcleos. A Rota A deve funcionar como referência de calor humano e acolhimento; a Rota C, como referência de organização e flexibilidade do sistema.
+**Decisão:** B — **Rota B: Caminhos integrados**.
 
-Isso é uma recomendação de exploração, não uma escolha definitiva. As três rotas devem ser comparadas antes da decisão.
+O responsável selecionou a Rota B em 2026-12-21 para aprofundamento. A direção escolhida parte de quatro percursos/camadas conectados, formando um monograma VV com leitura clara e comunicando conexão, cooperação, continuidade e expansão.
+
+A escolha da rota não significa aprovação antecipada de qualquer desenho específico. A execução deverá preservar a humanidade e o acolhimento da Rota A como qualidade expressiva, e a organização e flexibilidade da Rota C como critérios de sistema.
+
+A partir desta decisão, a exploração principal será concentrada na Rota B; A e C deixam de ser alternativas de território e passam a funcionar apenas como referências secundárias de atributos.
 
 ## 6. Sistema de cores — critérios, não códigos finais
 
@@ -117,4 +121,4 @@ A frase **“Conexões que aproximam. Caminhos que desenvolvem.”** permanece c
 
 ## 11. Próxima decisão do responsável
 
-Após a apresentação dos estudos visuais comparáveis, escolher uma rota ou solicitar ajustes. Até lá, as três direções permanecem abertas.
+A escolha do território criativo foi realizada: **Rota B selecionada (B)**. A próxima decisão será avaliar os estudos concretos do monograma VV, paleta, tipografia e aplicações exploratórias. Até aprovação específica, nenhum elemento visual final está autorizado para publicação.
