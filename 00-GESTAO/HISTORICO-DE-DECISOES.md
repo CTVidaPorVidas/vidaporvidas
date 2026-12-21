@@ -220,3 +220,14 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Cada oferta deverá passar por validação própria antes de ser divulgada, proposta, contratada ou executada. O inventário de capacidade é a base para classificar ofertas como execução direta comprovada, estruturação prévia, dependente de parceiro ou roadmap futuro.
 - Permanece vigente a separação entre a central independente e as instituições prestadoras; a central não assume decisões clínicas ou de admissão.
 - O sistema próprio das clínicas permanece separado do CRM comercial da Vida por Vidas. Não duplicar no CRM comercial dados de pacientes, prontuários, internações, prescrições, farmácia ou rotinas internas das unidades.
+
+
+## Auditoria de prontidão das ofertas e capacidade estrutural — 2026-12-21
+- Criada a auditoria `01-ESTRATEGIA/AUDITORIA-PRONTIDAO-OFERTAS-CAPACIDADE-V1.md`, com análise dos 25 códigos N1–N4.
+- Conclusão: a base estratégica e documental está estruturada, mas não há evidência suficiente de capacidade operacional comercial da Vida por Vidas nem de ofertas aptas para divulgação, contratação ou execução.
+- A Q4 foi reformulada para avaliar capacidades estruturais e organizacionais do negócio, e não nomes ou quantidade de colaboradores.
+- A auditoria registra requisitos de governança, processos, atendimento, gestão de serviços, tecnologia, direitos/licenças, qualidade, financeiro, contratos, conformidade, privacidade e segurança.
+- Declarações profissionais, empresas, repositórios, projetos e ativos digitais não auditados permanecem identificados como declarações ou evidências incompletas, sem conversão automática em capacidade institucional.
+- Nenhum preço, comissão, contrato, parceiro, investimento, CRM ou piloto foi aprovado.
+- Próxima etapa: desenhar modelo operacional por núcleo e selecionar ofertas-piloto candidatas; liberação individual dependerá de evidência e aprovação.
+
