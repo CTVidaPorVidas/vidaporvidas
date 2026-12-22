@@ -367,3 +367,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Criada minuta com orientações sobre continuidade do cuidado na rede pública, reorganização gradual da rotina, reconstrução de vínculos, retomada de estudo/trabalho/participação comunitária, apoio familiar, retorno ao uso sem estigmatização e situações de urgência.
 - Fontes principais: Ministério da Saúde (RAPS, CAPS e Saúde Mental) e Guia de Acolhimento à Crise em Saúde Mental. O conteúdo diferencia informação geral de avaliação individual e não promete resultados.
 - Estado: minuta não publicada. Revisão técnica de saúde mental, editorial e institucional pendentes. Nenhuma campanha, anúncio, captação, contato externo ou publicação foi autorizada.
+
+
+## Conteúdo P1-07 — apoio familiar, limites e cuidado sem culpa (2026-12-22)
+- Pauta aprovada pelo responsável com “AS”: **Como a família pode ajudar na recuperação: apoio, limites e cuidado sem culpa**.
+- Minuta criada em `04-MARKETING/CONTEUDO-P1-07-APOIO-FAMILIA-LIMITES-CUIDADO-SEM-CULPA-V1.md` e registro de chat/decisão em `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-07.md`.
+- Conteúdo: apoio sem julgamento, limites possíveis, comunicação, autocuidado dos familiares, participação respeitosa e caminhos de ajuda. Complementa P1-06 sem repetir o foco da reinserção social.
+- Fontes: Ministério da Saúde, PUCRS e SAMHSA TIP 39.
+- Estado: submetido a revisão por PR; não publicado. Revisão técnica de saúde mental, revisão editorial e validação institucional pendentes. Publicação exige autorização específica.

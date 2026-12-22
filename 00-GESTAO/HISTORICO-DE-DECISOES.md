@@ -344,3 +344,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Criada a minuta P1-06 e o registro REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-06.md.
 - A aprovação da pauta não equivale à aprovação técnica, jurídica ou institucional do texto final nem autoriza publicação, campanha, anúncio, captação ou contato externo.
 - Pendências: revisão técnica de saúde mental, revisão editorial e institucional, conferência de dados territoriais e aprovação específica para publicação.
+
+
+## Atualização — aprovação da pauta e produção do conteúdo P1-07 (2026-12-22)
+- O responsável respondeu “AS” à proposta P1-07 — **Como a família pode ajudar na recuperação: apoio, limites e cuidado sem culpa** — autorizando o desenvolvimento da minuta, não sua publicação.
+- Criada `04-MARKETING/CONTEUDO-P1-07-APOIO-FAMILIA-LIMITES-CUIDADO-SEM-CULPA-V1.md`, com orientações sobre apoio sem julgamento, limites saudáveis e possíveis, ajuda sem assumir responsabilidades clínicas, comunicação, autocuidado familiar, participação respeitosa e busca de ajuda.
+- A pauta complementa P1-06 (recomeço, continuidade do cuidado e reinserção social) e aprofunda o papel da família sem duplicar esse conteúdo.
+- Pesquisa: Ministério da Saúde (Linha de Cuidado para transtornos por uso de álcool e Cadernos de Atenção Básica nº 34), material educativo da PUCRS e SAMHSA TIP 39.
+- Salvaguardas: não atribuir culpa à família; não usar rótulos estigmatizantes; não prescrever, alterar medicamentos ou orientar desintoxicação domiciliar; respeitar segurança, vontade da pessoa e confidencialidade; indicar urgência sem substituir avaliação profissional.
+- O registro da aprovação e do trabalho foi criado em `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-07.md`.
+- Estado: minuta em pull request, não publicada. Revisão técnica de saúde mental, editorial e validação institucional pendentes. A aprovação da pauta não autoriza campanha, anúncio, captação, contato externo ou publicação.
