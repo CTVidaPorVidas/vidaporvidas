@@ -317,3 +317,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A referência principal é a Linha de Cuidado do Ministério da Saúde para transtornos por uso de álcool; foram consultados materiais complementares da UFMG e SAMHSA.
 - O conteúdo distingue conversa familiar de intervenção clínica e não promete que o diálogo resulte em mudança ou adesão ao tratamento.
 - Estado: minuta não publicada, sujeita a revisão técnica de saúde mental, revisão editorial e aprovação institucional. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+
+## Aprovação do PR #43 e produção do conteúdo P1-04 — 2026-12-22
+- Após a resposta “AS”, a consulta ao GitHub confirmou que o PR #43 — “Marketing: conteúdo P1-03 sobre conversa sem julgamento” — já estava `closed` e `merged` na `main`, com merge commit `c6fa9ccbf83a8f0833f1627f9fb23cc312078c36`. Nenhum merge duplicado foi executado.
+- A entrega incorporada inclui a minuta P1-03 e as atualizações dos índices, status e histórico. Sua incorporação não equivale a autorização de publicação.
+- Próxima pauta editorial definida: P1-04 — sinais de alerta e quando buscar ajuda. O objetivo é responder à dúvida de familiares sobre quando o uso pode estar causando prejuízos e quando procurar avaliação, sem oferecer diagnóstico ou lista para rotular pessoas.
+- A pesquisa usou a Linha de Cuidado do Ministério da Saúde para transtornos por uso de álcool, a página “Sou Paciente”, RAPS, CAPS e SAMU 192. Como a fonte clínica detalhada se refere ao álcool, os critérios específicos não foram apresentados como universais para outras substâncias.
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-04-SINAIS-DE-ALERTA-E-QUANDO-BUSCAR-AJUDA-V1.md` na branch `marketing/conteudo-p1-04-sinais-alerta-v1`; atualizados os índices de marketing e o README principal, além deste histórico e do status.
+- Salvaguardas: sem autodiagnóstico, rotulação ou desintoxicação doméstica; orientação de avaliação profissional e urgência; nenhuma publicação, campanha, contato externo, captação, contratação ou piloto foi autorizado.
