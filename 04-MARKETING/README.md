@@ -151,3 +151,6 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes oficiais: LGPD (Lei nº 13.709/2018); ANPD (direitos dos titulares, hipóteses legais, petição de titular e comunicação de incidentes); Resolução CD/ANPD nº 15/2024.
 - Salvaguardas: consentimento não é a única base legal; a hipótese de tutela da saúde do art. 11, II, “f”, é restrita a procedimentos realizados por profissionais de saúde, serviços de saúde ou autoridade sanitária; familiar ou pagador não tem acesso automático e irrestrito; autorização para registro interno não equivale automaticamente a autorização para publicidade.
 - Estado: minuta v1.0 preparada em branch para revisão por pull request. Não publicada. Revisões jurídica, técnica, editorial e institucional pendentes; publicação depende de autorização específica.
+
+
+- **Integração P1-12:** PR #52 confirmado como merged na `main`, merge commit `fafc2a28865c298435eda145e21afc8b69ed03c1` (cinco arquivos; 251 adições; nenhuma exclusão). O responsável confirmou “AS” após a integração, aprovando editorialmente o conteúdo e orientando seguir para a próxima pauta. A minuta não está publicada; revisões jurídica, técnica, editorial e institucional e autorização específica de publicação continuam pendentes.
