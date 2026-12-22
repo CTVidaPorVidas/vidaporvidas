@@ -397,3 +397,10 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Salvaguardas: dados de saúde são sensíveis; consentimento não é a única base legal; a hipótese de tutela da saúde do art. 11, II, “f”, tem escopo restrito; familiar ou responsável financeiro não tem acesso automático e irrestrito; autorização para registro interno não equivale a autorização geral para publicidade; eliminação e revogação dependem das bases legais e deveres de conservação; incidentes seguem critérios específicos da LGPD e da Resolução CD/ANPD nº 15/2024.
 - A aprovação “AS” autorizou a pauta e a minuta, não parecer jurídico, validação institucional final ou publicação. O conteúdo permanece não publicado e depende de revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
 - Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
+
+
+## Aprovação editorial e merge da pauta P1-12 — 2026-12-22
+- Após a minuta P1-12 ser submetida no PR #52, o GitHub foi consultado novamente e confirmou o estado `closed`, `merged: true`, com merge commit `fafc2a28865c298435eda145e21afc8b69ed03c1`.
+- O PR integrou cinco arquivos, com 251 adições e nenhuma exclusão: conteúdo P1-12, registro da aprovação, atualização de status, histórico de decisões e índice de Marketing.
+- Em seguida, o responsável respondeu “AS”, aprovando editorialmente o conteúdo P1-12 e determinando o avanço para a próxima pauta.
+- A aprovação editorial e a integração no repositório não equivalem à autorização de publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
