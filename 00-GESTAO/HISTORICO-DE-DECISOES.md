@@ -275,3 +275,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Os conteúdos incluem fontes da Anvisa, MDS, Ministério da Saúde e legislação federal; os trechos sobre saúde, direitos, voluntariedade e enquadramento exigem revisão técnica e jurídica atualizada, inclusive quanto à Portaria MDS nº 1.233/2026.
 - Estado: minutas preparadas em branch para revisão. Nenhuma publicação de site, campanha, contato externo, contratação ou piloto foi autorizado.
 - Diretriz aplicada: manter a central como agente independente de informação/conexão e separar a Frente B de serviços profissionais; não afirmar oferta, capacidade, vaga, preço, cobertura, parceria ou credencial sem evidência.
+
+
+## Aprovação do pacote editorial P0 e início da revisão regulatória — 2026-12-22
+- O responsável respondeu “AS” ao pacote editorial P0. A consulta ao GitHub confirmou que o PR #38 já estava `closed` e `merged` na `main`, com merge commit `67b2e3facd779b1f90866c41168b80264c9de803`; não foi realizado merge duplicado.
+- O pacote contém quatro minutas editoriais e um plano editorial. A incorporação não equivale a autorização de publicação.
+- Pesquisa complementar em fonte oficial do MDS confirmou que a Portaria MDS nº 1.233/2026 regulamenta as Comunidades Terapêuticas Acolhedoras contratadas pelo Ministério, e que o prazo de 180 dias divulgado se refere às entidades com contratos vigentes.
+- Foi criada a revisão `04-MARKETING/REVISAO-EDITORIAL-REGULATORIA-PACOTE-P0-V1.md`, na branch `marketing/revisao-editorial-regulatoria-p0-v1`, para orientar a revisão das quatro minutas e evitar generalização indevida do escopo da Portaria.
+- A leitura integral do PDF oficial da Portaria no DOU permanece pendente, pois o link oficial exigiu autenticação nesta consulta. A notícia do MDS foi usada apenas para os fatos gerais que ela declara.
+- Próximo passo: aplicar a matriz de revisão às quatro minutas e preparar versão 1.1, mantendo revisão técnica/jurídica, validação institucional e autorização específica antes de publicação.
+- Limites: nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
