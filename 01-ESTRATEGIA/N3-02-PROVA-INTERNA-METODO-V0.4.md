@@ -138,4 +138,4 @@ Classificar cada cenário separadamente como “Atende”, “Atende parcialment
 - Análise do achado A-06: `01-ESTRATEGIA/N3-02-ANALISE-CONSISTENCIA-T09D-A06-V1.md`.
 - Próxima etapa: reteste manual e fictício dos subcenários T-09D1 e T-09D2, em registro separado.
 
-**Status:** revisão v0.4 proposta, aguardando aprovação. Não declarar os cenários T-09D1 e T-09D2 aprovados antes do reteste documentado.
+**Status:** revisão v0.4 aprovada e incorporada à `main` pelo PR #34 (merge commit `7a3b3dc69f6ce168da859676ee0e7abd9bb8d3cc`). Os retestes complementares T-09D1 e T-09D2 foram registrados no documento `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09D1-D2-V1.md` e incorporados à `main` pelo PR #35 (merge commit `a7a307e219e56fda2f8dc349486205d7284ac803`). O ramo de autorização expressamente negada foi retestado separadamente em `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09E-NEGATIVA-AUTORIZACAO-V1.md`, ainda sujeito à revisão humana. Os resultados permanecem limitados à consistência documental fictícia; não representam validação operacional nem autorização de piloto.
