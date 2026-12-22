@@ -316,3 +316,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Pesquisa pública consultou Lei nº 11.343/2006, Anvisa, MDS e Ministério da Saúde. A íntegra da Portaria no DOU ainda precisa ser conferida antes de qualquer análise artigo por artigo.
 - Estado: minutas v1.1 preparadas na branch `marketing/pacote-editorial-p0-v1-1`; aguardam revisão técnica, jurídica e validação institucional. Não publicar ainda.
 - Próximo passo: revisar as quatro minutas com profissionais competentes, conferir a íntegra da Portaria no DOU e validar a descrição institucional. Publicação exige autorização expressa por peça/canal. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+## Atualização — novo conteúdo P1 sobre caminhos de atendimento no SUS (2026-12-22)
+- PR #40 — pacote editorial P0 v1.1 — confirmado como merged na `main`, commit `127e27ca7f17108d764ada4892e8d8f7b0a19a4c`.
+- Criada na branch `marketing/conteudo-p1-sus-rede-atencao-v1` a minuta `04-MARKETING/CONTEUDO-P1-01-ONDE-BUSCAR-AJUDA-SUS-ALCOOL-OUTRAS-DROGAS-V1.md`.
+- O conteúdo explica os caminhos gerais da RAPS/SUS: UBS, CAPS/CAPS AD, UPA/pronto-socorro e SAMU 192; diferencia procura direta pelo primeiro acolhimento no CAPS de encaminhamentos e situações de urgência.
+- Fontes oficiais consultadas: Ministério da Saúde (RAPS, CAPS, saúde mental no SUS e SAMU) e Secretaria Municipal da Saúde de São Paulo para referência local, sem extrapolar seus fluxos para todo o país.
+- Estado: minuta informativa; revisão técnica de saúde mental e aprovação editorial pendentes. Páginas locais exigem confirmação atual de endereço, horário e área de referência.
+- Próximo passo: submeter a minuta à revisão humana e, após aprovação, avaliar sua inclusão no calendário editorial P1. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
