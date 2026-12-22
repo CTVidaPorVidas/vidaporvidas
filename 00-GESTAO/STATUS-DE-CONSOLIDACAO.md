@@ -333,3 +333,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Fontes públicas principais: Ministério da Saúde — RAPS, CAPS, acesso à saúde mental no SUS e Linha de Cuidado para transtornos por uso de álcool.
 - Status: minuta editorial, não publicada. Revisão técnica de saúde mental, revisão editorial e aprovação institucional pendentes. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
 - Próximo passo: submeter o texto à revisão humana; depois, priorizar o próximo tema de conteúdo com base nas dúvidas e intenções de busca de familiares, sem iniciar nova auditoria técnica sem hipótese ou risco novo.
+
+
+## Atualização — conteúdo P1-03 sobre conversa sem julgamento (2026-12-22)
+- Preparada a minuta `04-MARKETING/CONTEUDO-P1-03-COMO-CONVERSAR-SOBRE-USO-DE-ALCOOL-E-OUTRAS-DROGAS-V1.md`.
+- Tema: como familiares podem conversar sobre o uso de álcool ou outras drogas com empatia, sem acusações, rótulos ou coerção; inclui momento seguro, escuta, perguntas abertas, oferta de apoio, limites e encaminhamento para ajuda quando necessário.
+- Base principal: Ministério da Saúde — Linha de Cuidado para transtornos por uso de álcool, com apoio de materiais educativos da UFMG e SAMHSA.
+- A pauta complementa P0-02 e P1-02, sem repetir o conteúdo sobre recusa de ajuda nem o guia de apoio à família.
+- Status: minuta não publicada. Revisão técnica de saúde mental, revisão editorial e aprovação institucional pendentes. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
