@@ -50,3 +50,10 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Registrado o escopo específico informado pelo MDS para a Portaria nº 1.233/2026: regulamento de comunidades terapêuticas acolhedoras contratadas pelo Ministério; o prazo de 180 dias divulgado refere-se às entidades com contratos vigentes.
 - O documento registra que o PDF oficial vinculado à notícia não pôde ser lido diretamente nesta consulta. A leitura integral no DOU permanece pendente antes de análise artigo por artigo.
 - O pacote P0 permanece em minuta. Revisão técnica/jurídica, validação institucional e aprovação específica para publicação continuam obrigatórias.
+
+## Versão editorial 1.1 do pacote P0 (2026-12-22)
+- Preparadas quatro novas minutas v1.1, preservando as versões 1.0 como histórico: escolha de instituição; orientação a familiares; diferenças entre modalidades; apresentação institucional da Vida por Vidas.
+- Atualizado o plano editorial para v1.1 com critérios aplicados, escopo informado pelo MDS para a Portaria nº 1.233/2026 e portões de revisão.
+- Ajustes principais: perguntas de verificação documental mais objetivas; reforço da voluntariedade do acolhimento em Comunidade Terapêutica Acolhedora; distinção entre acolhimento residencial e internação em serviço de saúde; CAPS e SAMU como referências públicas; separação entre Frente A e Frente B; remoção de linguagem que pudesse sugerir capacidade ou oferta já disponível.
+- Fontes públicas consultadas: Lei nº 11.343/2006, Anvisa (Nota Técnica nº 14/2025 e conceitos), MDS (notícia sobre Portaria nº 1.233/2026) e Ministério da Saúde (CAPS/SAMU).
+- A leitura integral da Portaria no DOU e revisões técnica, jurídica e institucional permanecem pendentes. As versões 1.1 não estão liberadas para publicação.
