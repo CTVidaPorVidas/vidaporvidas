@@ -249,3 +249,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A ordem é uma recomendação de preparação, não seleção definitiva, comprovação de capacidade ou autorização de piloto.
 - Nenhum contato externo, divulgação, contratação, coleta de dados reais, acesso a sistemas de terceiros ou execução com clientes foi autorizado.
 - A escolha de uma candidata e qualquer autorização de protótipo/piloto dependem de decisão humana separada e validação de responsável, escopo, capacidade, custos, conformidade e controles.
+
+
+## Registro de decisão e evidência documental — reteste N3-02 T-09D1 e T-09D2 (2026-12-22)
+- A aprovação “AS” foi dada para prosseguir após a revisão v0.4, incorporada na `main` pelo PR #34 (merge commit `7a3b3dc69f6ce168da859676ee0e7abd9bb8d3cc`).
+- Foram percorridos dois subcenários fictícios independentes definidos pela v0.4: T-09D1 (pedido recebido, ainda sem autorização) e T-09D2 (reabertura autorizada, mas sem base suficiente para selecionar o estado de retorno).
+- Resultado da simulação documental: T-09D1 — Atende; T-09D2 — Atende. Em ambos, a execução permanece bloqueada enquanto a fase ou o enquadramento exigir decisão; não foi criado estado alternativo.
+- Registro detalhado: `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09D1-D2-V1.md`, branch `n3-02/reteste-t09d1-d2-v1` (aguardando revisão/merge).
+- Natureza e limite: exercício manual, conceitual e fictício; não é teste de software, validação operacional, comprovação de capacidade, aprovação integral de N3-02 ou autorização comercial/piloto.
+- Salvaguardas: nenhum dado pessoal ou clínico real; nenhum contato externo, entrevista, oferta, contratação ou piloto.
+- Próxima providência: submeter o registro à revisão humana e, após aprovação, consolidar seu resultado no status do projeto.
