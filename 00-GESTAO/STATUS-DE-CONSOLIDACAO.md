@@ -351,3 +351,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Base principal: Ministério da Saúde — Linha de Cuidado para transtornos por uso de álcool; fontes complementares: página pública “Sou Paciente”, RAPS, CAPS e SAMU 192.
 - Limite de escopo: a fonte clínica detalhada consultada trata especificamente de álcool. O texto não generaliza sinais clínicos específicos para todas as drogas e recomenda avaliação profissional para situações relacionadas a outras substâncias.
 - Estado do P1-04: minuta não publicada, sujeita a revisão técnica, editorial e aprovação institucional. Não autoriza campanha, contato externo, captação ou publicação.
+
+
+## Conteúdo P1-05 — direitos da pessoa acolhida (2026-12-22)
+- O responsável aprovou a pauta P1-05 com a resposta “AS”: **Direitos da pessoa acolhida: voluntariedade, dignidade e proteção durante o acolhimento**. A aprovação autorizou desenvolver a minuta, não sua publicação nem substituiu revisão jurídica/técnica.
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-05-DIREITOS-PESSOA-ACOLHIDA-V1.md`, com foco em voluntariedade, dignidade, não discriminação, privacidade, liberdade de crença, sigilo, participação no Plano de Atendimento Singular (PAS), acesso à rede de saúde, recursos financeiros e canais de proteção.
+- A pauta aprofunda direitos práticos e exercício de garantias sem reproduzir o foco de P0-01 (escolha de instituição) ou P0-03 (diferenças entre modalidades).
+- Fontes consultadas: Lei nº 11.343/2006, art. 26-A; Resolução CONAD nº 1/2015; Guia de Direitos e Deveres do MDS/UFF (2026); RDC Anvisa nº 29/2011; parecer da Defensoria Pública de SP como referência complementar e de alcance institucional delimitado.
+- Salvaguardas: não confundir acolhimento voluntário em Comunidade Terapêutica com internação em serviço de saúde; não tratar a minuta como aconselhamento jurídico individual; não generalizar a Portaria MDS nº 1.233/2026, cujo regulamento divulgado se dirige às entidades contratadas pelo Ministério.
+- Estado: minuta não publicada. Revisão jurídica especializada, técnica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação, contato externo ou publicação foi autorizada.
