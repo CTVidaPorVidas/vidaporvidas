@@ -62,3 +62,10 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Criada a minuta `CONTEUDO-P1-01-ONDE-BUSCAR-AJUDA-SUS-ALCOOL-OUTRAS-DROGAS-V1.md`, explicando UBS, CAPS/CAPS AD, UPA, pronto-socorro e SAMU 192, com base em fontes oficiais do Ministério da Saúde.
 - O texto diferencia acompanhamento na rede pública de situações de urgência e não apresenta a Vida por Vidas como serviço de saúde ou emergência.
 - Conteúdo permanece em minuta, sujeito a revisão técnica de saúde mental e validação editorial. Endereços, horários e áreas de referência locais não devem ser publicados sem confirmação atual.
+
+
+## Conteúdo P1-02 — apoio a familiares (2026-12-22)
+- Criada a minuta `CONTEUDO-P1-02-COMO-FAMILIARES-PODEM-BUSCAR-APOIO-V1.md`, com orientação para familiares que convivem com problemas relacionados ao uso de álcool e outras drogas.
+- O conteúdo aborda busca de apoio pela própria família, UBS, CAPS/CAPS AD, limites do papel familiar e acesso à urgência; não repete o foco do P0-02 (recusa de ajuda) nem apresenta a Vida por Vidas como serviço de saúde.
+- Fontes principais: Ministério da Saúde (RAPS, CAPS, acesso ao SUS e Linha de Cuidado para transtornos por uso de álcool).
+- Estado: minuta sujeita a revisão técnica de saúde mental, revisão editorial e aprovação institucional. Não publicada; não autoriza campanha, contato externo ou captação.
