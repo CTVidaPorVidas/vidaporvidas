@@ -257,3 +257,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A primeira prova sugerida para N3-02 é um protótipo interno com cenário e dados fictícios. N4-05 e N4-02 também podem ter protótipos documentais, condicionados a autoria, conteúdo e responsável validados.
 - N1, serviços profissionais N2, controles financeiros, CRM/tecnologia/segurança e conteúdos sujeitos a direitos foram mantidos fora da primeira prioridade devido às dependências jurídicas, profissionais, técnicas, financeiras, de privacidade ou licenciamento.
 - Próxima decisão humana: aprovar ou ajustar a shortlist e escolher qual candidata aprofundar. Contato externo, divulgação, contratação, acesso a sistemas/dados reais e execução com clientes continuam não autorizados.
+
+
+## Atualização — reteste complementar N3-02 T-09D1 e T-09D2 (2026-12-22)
+- Após o merge do PR #34, que incorporou a revisão documental v0.4 e formalizou as fases de pedido recebido, autorização expressa e enquadramento do retorno, foi realizado o reteste manual, conceitual e integralmente fictício dos subcenários T-09D1 e T-09D2.
+- Criado `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09D1-D2-V1.md` na branch `n3-02/reteste-t09d1-d2-v1`, com registros simulados separados, campos mínimos, verificação dos bloqueios e classificação individual.
+- Resultado documental simulado: T-09D1 — Atende; T-09D2 — Atende. A conclusão limita-se à coerência dos critérios e registros documentais; não representa teste de software, validação operacional, eficácia ou aprovação integral de N3-02.
+- Salvaguardas mantidas: cenários e papéis fictícios; sem dados pessoais/reais, contato externo, oferta comercial, contratação ou piloto.
+- Status: entrega preparada para revisão humana por pull request. Não declarar a etapa consolidada na `main` antes do merge.
+- Próxima etapa após aprovação: atualizar o status consolidado de N3-02 e identificar a próxima lacuna documental prioritária, sem liberar piloto externo.
