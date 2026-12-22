@@ -341,3 +341,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Base principal: Ministério da Saúde — Linha de Cuidado para transtornos por uso de álcool, com apoio de materiais educativos da UFMG e SAMHSA.
 - A pauta complementa P0-02 e P1-02, sem repetir o conteúdo sobre recusa de ajuda nem o guia de apoio à família.
 - Status: minuta não publicada. Revisão técnica de saúde mental, revisão editorial e aprovação institucional pendentes. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+
+## Atualização — aprovação e incorporação do conteúdo P1-03; produção do P1-04 (2026-12-22)
+- O responsável respondeu “AS” ao PR #43. A consulta ao GitHub confirmou que o PR #43 — conteúdo P1-03 sobre conversa sem julgamento — já estava fechado e mesclado na `main`, com merge commit `c6fa9ccbf83a8f0833f1627f9fb23cc312078c36`; não foi realizado merge duplicado.
+- O P1-03 foi incorporado com a minuta, atualizações de índice, status e histórico. Continua não publicado e depende de revisão técnica de saúde mental, revisão editorial e aprovação institucional.
+- Em continuidade à prioridade de pesquisa e conteúdo, foi preparada a minuta P1-04 `04-MARKETING/CONTEUDO-P1-04-SINAIS-DE-ALERTA-E-QUANDO-BUSCAR-AJUDA-V1.md`, na branch `marketing/conteudo-p1-04-sinais-alerta-v1`.
+- A pauta orienta familiares a reconhecer possíveis prejuízos na rotina, relações, saúde e segurança, sem diagnosticar ou rotular; inclui limites da observação familiar, busca de avaliação na rede pública e alerta sobre possíveis riscos da abstinência alcoólica.
+- Base principal: Ministério da Saúde — Linha de Cuidado para transtornos por uso de álcool; fontes complementares: página pública “Sou Paciente”, RAPS, CAPS e SAMU 192.
+- Limite de escopo: a fonte clínica detalhada consultada trata especificamente de álcool. O texto não generaliza sinais clínicos específicos para todas as drogas e recomenda avaliação profissional para situações relacionadas a outras substâncias.
+- Estado do P1-04: minuta não publicada, sujeita a revisão técnica, editorial e aprovação institucional. Não autoriza campanha, contato externo, captação ou publicação.
