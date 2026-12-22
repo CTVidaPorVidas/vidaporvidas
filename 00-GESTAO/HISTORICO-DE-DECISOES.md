@@ -259,3 +259,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Natureza e limite: exercício manual, conceitual e fictício; não é teste de software, validação operacional, comprovação de capacidade, aprovação integral de N3-02 ou autorização comercial/piloto.
 - Salvaguardas: nenhum dado pessoal ou clínico real; nenhum contato externo, entrevista, oferta, contratação ou piloto.
 - Próxima providência: submeter o registro à revisão humana e, após aprovação, consolidar seu resultado no status do projeto.
+
+## Decisão e evidência — merge do PR #35 e reteste T-09E (2026-12-22)
+- Após aprovação expressa “AS”, PR #35 foi confirmado como merged na `main`, merge commit `a7a307e219e56fda2f8dc349486205d7284ac803`.
+- O PR incorporou o registro documental fictício T-09D1 e T-09D2, a atualização de status e este histórico. Resultados: ambos “Atende”, exclusivamente quanto à consistência dos registros simulados.
+- A lacuna seguinte identificada foi o ramo de autorização expressamente negada, previsto na v0.4, mas ainda não coberto por reteste isolado.
+- Criado `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09E-NEGATIVA-AUTORIZACAO-V1.md`, na branch `n3-02/reteste-t09e-negativa-autorizacao-v1`. Resultado simulado: “Atende”; registro aguardando revisão humana.
+- A revisão v0.4 também foi atualizada para refletir o status aprovado/merged e a rastreabilidade dos retestes. A atualização está na mesma branch do T-09E e aguarda revisão.
+- Limites: nenhum teste de software, validação operacional, dado pessoal/clínico real, contato externo, oferta, contratação ou piloto. A aprovação do documento não poderá ser interpretada como liberação comercial.
+- Direção de trabalho aprovada para a sequência: após concluir esta lacuna pontual, priorizar pesquisa e conteúdo de negócio (demanda, SEO e conteúdo informativo), evitando ciclos de auditoria sem nova hipótese relevante.
