@@ -154,3 +154,11 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 
 
 - **Integração P1-12:** PR #52 confirmado como merged na `main`, merge commit `fafc2a28865c298435eda145e21afc8b69ed03c1` (cinco arquivos; 251 adições; nenhuma exclusão). O responsável confirmou “AS” após a integração, aprovando editorialmente o conteúdo e orientando seguir para a próxima pauta. A minuta não está publicada; revisões jurídica, técnica, editorial e institucional e autorização específica de publicação continuam pendentes.
+
+
+## Conteúdo P1-13 — proteção diante de violência e violações de direitos (2026-12-22)
+- Após a resposta “AS”, foi preparada a minuta `CONTEUDO-P1-13-PROTECAO-DIREITOS-VIOLENCIA-ACOLHIMENTO-V1.md`, sobre proteção imediata, ameaça, violência, possível impedimento indevido de saída, preservação segura de informações e canais públicos.
+- A pauta complementa P1-05 (direitos da pessoa acolhida) e P1-12 (privacidade e proteção de dados), sem repetir seus focos: concentra-se em como agir e a quem recorrer diante de situações graves.
+- Fontes oficiais consultadas: Ministério dos Direitos Humanos e da Cidadania (Disque 100), Ministério da Saúde (SAMU 192), Polícia Militar de SP (190), Defensoria Pública de SP, Ministério Público de SP, SIVISA/SP e Procon-SP.
+- Salvaguardas: emergência policial 190; urgência médica 192; Disque 100 para denúncias de violações de direitos humanos; não aguardar protocolo administrativo em risco imediato; não orientar confronto nem coleta perigosa de provas; não atribuir à Vida por Vidas função fiscalizatória, policial, emergencial ou jurídica.
+- Estado: minuta v1.0 em branch para revisão. Não publicada. Revisão jurídica, técnica, editorial e institucional pendentes; publicação depende de autorização específica.
