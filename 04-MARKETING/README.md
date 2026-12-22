@@ -76,3 +76,11 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Inclui limites de segurança, situações em que a conversa deve ceder lugar à procura por atendimento e caminhos para a própria família buscar orientação.
 - Referências: Ministério da Saúde (Linha de Cuidado para transtornos por uso de álcool, RAPS e CAPS), UFMG e SAMHSA como fonte complementar.
 - Estado: minuta não publicada, sujeita a revisão técnica de saúde mental e revisão editorial. Não autoriza campanha, contato externo ou captação.
+
+
+## Conteúdo P1-04 — sinais de alerta e quando buscar ajuda (2026-12-22)
+- Criada a minuta `CONTEUDO-P1-04-SINAIS-DE-ALERTA-E-QUANDO-BUSCAR-AJUDA-V1.md`, voltada a familiares e pessoas próximas que querem reconhecer quando o uso de álcool ou outras drogas pode estar causando prejuízos.
+- O texto aborda mudanças na rotina, dificuldade de controlar o consumo, impactos nas relações e na saúde, situações de risco, sinais de possível abstinência alcoólica e caminhos para buscar avaliação na rede pública.
+- A Linha de Cuidado do Ministério da Saúde para transtornos por uso de álcool é a fonte clínica principal. O texto não transforma critérios clínicos em autodiagnóstico e explicita que os sinais variam entre substâncias e pessoas.
+- O conteúdo alerta para não conduzir desintoxicação em casa nem recomendar interrupção abrupta de álcool em caso de possível dependência; inclui orientação de emergência sem substituir avaliação profissional.
+- Estado: minuta não publicada, sujeita a revisão técnica de saúde, revisão editorial e aprovação institucional. Não autoriza campanha, contato externo, captação ou publicação.
