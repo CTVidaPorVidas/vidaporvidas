@@ -2,7 +2,7 @@
 
 **Data:** 2026-12-22  
 **Pauta:** Como identificar promessas enganosas e práticas abusivas na oferta de tratamento  
-**Situação:** minuta editorial v1.0 preparada; aguardando revisão.
+**Situação:** minuta editorial v1.0 integrada à `main` pelo PR #50; aguardando revisões especializadas.
 
 ## Relevância
 A pauta complementa P1-08 (escolha segura de instituição) e P1-09 (primeiro contato). Ajuda o público a reconhecer sinais de alerta em publicidade, pressão comercial, falta de transparência, promessas absolutas, custos, contratos, avaliação e respeito à voluntariedade.
@@ -24,3 +24,9 @@ A minuta não acusa instituições nem conclui infrações a partir de sinais is
 5. Aprovação específica para publicação.
 
 **Não autorizado:** publicação no site, campanha, anúncio, captação ou contato externo.
+
+
+## Integração no repositório
+- PR #50: merged na `main`.
+- Merge commit: `7fb6faaf560ef2f958f5398b4fa799483002fc45`.
+- A integração registra a minuta e sua rastreabilidade; não significa aprovação técnica/jurídica nem autorização de publicação.
