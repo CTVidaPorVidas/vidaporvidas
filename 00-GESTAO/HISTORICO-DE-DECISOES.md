@@ -369,3 +369,14 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Merge commit confirmado: `7fb6faaf560ef2f958f5398b4fa799483002fc45`.
 - Foram incorporados cinco arquivos: minuta P1-10, registro da aprovação, atualização de status, adendo de histórico e índice editorial.
 - A incorporação ao repositório não equivale à liberação editorial ou autorização de publicação. Revisões técnica, jurídica, editorial e institucional permanecem pendentes.
+
+
+
+## Aprovação e desenvolvimento da pauta P1-11 — 2026-12-22
+- O responsável respondeu “AS” à pauta **Contratos, custos e regras de permanência: o que a família precisa entender antes de contratar**, autorizando o desenvolvimento da minuta editorial.
+- A pauta complementa P1-08 (escolha segura), P1-09 (primeiro contato) e P1-10 (promessas enganosas e práticas abusivas), aprofundando a análise de valores, contrato, permanência, saída e acerto financeiro.
+- Pesquisa consultou o Código de Defesa do Consumidor (informação clara, oferta, orçamento, conhecimento prévio do contrato, arrependimento em hipóteses legais e cláusulas abusivas); Lei nº 11.343/2006, art. 26-A; Anvisa (permanência voluntária, diferenças entre modalidades e Nota Técnica nº 14/2025); Procon-SP; e notícia oficial do MDS sobre Portaria nº 1.233/2026, sem generalizar seu escopo.
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-11-CONTRATOS-CUSTOS-REGRAS-PERMANENCIA-V1.md`, além do registro `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-11.md` e do status `00-GESTAO/ATUALIZACAO-STATUS-P1-11-2026-12-22.md`.
+- Salvaguardas: não estabelecer percentual universal de multa ou fórmula geral de reembolso; não generalizar o direito de arrependimento de sete dias; distinguir direito de interromper acolhimento voluntário de eventual acerto financeiro; não confundir Comunidade Terapêutica Acolhedora com clínica médica; não aplicar automaticamente a Portaria MDS nº 1.233/2026 a entidades fora de seu âmbito.
+- A aprovação “AS” autorizou a pauta e a minuta, não parecer jurídico, validação institucional final ou publicação. O conteúdo permanece não publicado e depende de revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
+- Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
