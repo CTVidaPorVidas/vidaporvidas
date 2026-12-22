@@ -354,3 +354,11 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Salvaguardas: não atribuir culpa à família; não usar rótulos estigmatizantes; não prescrever, alterar medicamentos ou orientar desintoxicação domiciliar; respeitar segurança, vontade da pessoa e confidencialidade; indicar urgência sem substituir avaliação profissional.
 - O registro da aprovação e do trabalho foi criado em `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-07.md`.
 - Estado: minuta em pull request, não publicada. Revisão técnica de saúde mental, editorial e validação institucional pendentes. A aprovação da pauta não autoriza campanha, anúncio, captação, contato externo ou publicação.
+
+
+## Decisão e entrega — conteúdo P1-08 (2026-12-22)
+- O responsável aprovou com “AS” a pauta **Como escolher uma instituição de acolhimento com segurança: o que perguntar antes de decidir**. A aprovação autorizou desenvolver a minuta, não sua publicação.
+- Pesquisa consultou Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos e fiscalização); SIVISA/SP; e Guia de Direitos e Deveres MDS/UFF (2026).
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-08-ESCOLHER-INSTITUICAO-ACOLHIMENTO-SEGURANCA-V1.md` e o registro de chat `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-08.md`.
+- O conteúdo orienta a verificar modalidade, CNPJ/endereço, licença, programa, avaliação, plano individual, equipe, direitos, voluntariedade, contrato, custos e sinais de alerta. Distingue Comunidade Terapêutica Acolhedora de clínica médica e não atribui à central papel fiscalizador ou clínico.
+- Estado: submetido a revisão por PR; não publicado. Revisões técnica, jurídica, editorial e institucional pendentes. Publicação depende de autorização específica.
