@@ -380,3 +380,10 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Salvaguardas: não estabelecer percentual universal de multa ou fórmula geral de reembolso; não generalizar o direito de arrependimento de sete dias; distinguir direito de interromper acolhimento voluntário de eventual acerto financeiro; não confundir Comunidade Terapêutica Acolhedora com clínica médica; não aplicar automaticamente a Portaria MDS nº 1.233/2026 a entidades fora de seu âmbito.
 - A aprovação “AS” autorizou a pauta e a minuta, não parecer jurídico, validação institucional final ou publicação. O conteúdo permanece não publicado e depende de revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
 - Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
+
+
+## Aprovação e integração do conteúdo P1-11 — 2026-12-22
+- Após a confirmação “AS” do responsável, o estado do PR #51 foi consultado novamente no GitHub e já constava como `closed` e `merged` na `main`. Nenhuma operação de merge duplicada foi executada.
+- Merge commit confirmado: `94db46fc3951f58f362d79fc31749a2a51f973d1`.
+- O PR incorporou cinco arquivos: minuta P1-11, registro da aprovação, atualização de status, histórico de decisões e índice de marketing; 243 adições e nenhuma exclusão.
+- A integração ao repositório não representa liberação para publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
