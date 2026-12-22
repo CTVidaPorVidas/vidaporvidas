@@ -43,3 +43,10 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Criado `PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.md`, com matriz de conteúdos, fontes oficiais, critérios e fluxo de revisão.
 - Todos os materiais estão em estado de minuta. Exigem revisão editorial, técnica/jurídica conforme o tema e aprovação humana. Não foram publicados no site.
 - Conteúdos preservam a separação entre Frente A (central independente) e Frente B (serviços profissionais); não presumem unidades, credenciais, preços, vagas, cobertura ou disponibilidade.
+
+
+## Revisão editorial e regulatória do pacote P0 (2026-12-22)
+- Criada `REVISAO-EDITORIAL-REGULATORIA-PACOTE-P0-V1.md`, com matriz de revisão dos quatro conteúdos, regras transversais de linguagem e portões prévios à publicação.
+- Registrado o escopo específico informado pelo MDS para a Portaria nº 1.233/2026: regulamento de comunidades terapêuticas acolhedoras contratadas pelo Ministério; o prazo de 180 dias divulgado refere-se às entidades com contratos vigentes.
+- O documento registra que o PDF oficial vinculado à notícia não pôde ser lido diretamente nesta consulta. A leitura integral no DOU permanece pendente antes de análise artigo por artigo.
+- O pacote P0 permanece em minuta. Revisão técnica/jurídica, validação institucional e aprovação específica para publicação continuam obrigatórias.
