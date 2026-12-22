@@ -383,3 +383,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Pesquisa baseada em fontes oficiais: Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos e fiscalização); SIVISA/SP; Guia de Direitos e Deveres MDS/UFF (2026).
 - O material contém checklist verificável, perguntas frequentes, distinção entre modalidades, orientações sobre documentos, voluntariedade, contrato, equipe, emergência e sinais de alerta.
 - Estado: minuta submetida a revisão por PR. Não publicada. Revisão técnica, jurídica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
+
+
+## Conteúdo P1-13 — proteção diante de violência e violações de direitos (2026-12-22)
+- Pauta aprovada pelo responsável com “AS”: **Como agir diante de violência, ameaça ou violação de direitos durante o acolhimento: caminhos de proteção e canais competentes**.
+- Minuta preparada em `04-MARKETING/CONTEUDO-P1-13-PROTECAO-DIREITOS-VIOLENCIA-ACOLHIMENTO-V1.md`; decisão registrada em `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-13.md` e status detalhado em `00-GESTAO/ATUALIZACAO-STATUS-P1-13-2026-12-22.md`.
+- Escopo: proteção imediata; violência, ameaça e possível impedimento indevido de saída; registro seguro dos fatos; distinção entre socorro, denúncia e reclamação; canais de saúde, segurança pública, direitos humanos, assistência jurídica, vigilância sanitária e defesa do consumidor.
+- Fontes oficiais consultadas: MDHC (Disque 100), Ministério da Saúde (SAMU 192), Polícia Militar de SP (190), Defensoria Pública de SP, MPSP, SIVISA/SP e Procon-SP.
+- Salvaguardas: não esperar resposta administrativa em emergência; não orientar confronto ou coleta perigosa de provas; não confundir as modalidades institucionais; a Vida por Vidas não fiscaliza, investiga, presta emergência ou representa juridicamente pessoas.
+- Estado: minuta v1.0 em branch para revisão; não publicada. Revisão jurídica, técnica, editorial e institucional e autorização específica de publicação pendentes.
