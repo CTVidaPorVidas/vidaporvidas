@@ -324,3 +324,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Fontes oficiais consultadas: Ministério da Saúde (RAPS, CAPS, saúde mental no SUS e SAMU) e Secretaria Municipal da Saúde de São Paulo para referência local, sem extrapolar seus fluxos para todo o país.
 - Estado: minuta informativa; revisão técnica de saúde mental e aprovação editorial pendentes. Páginas locais exigem confirmação atual de endereço, horário e área de referência.
 - Próximo passo: submeter a minuta à revisão humana e, após aprovação, avaliar sua inclusão no calendário editorial P1. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+
+## Atualização — conteúdo P1-02 de apoio a familiares (2026-12-22)
+- Preparada a minuta `04-MARKETING/CONTEUDO-P1-02-COMO-FAMILIARES-PODEM-BUSCAR-APOIO-V1.md`.
+- Tema: apoio e orientação para familiares e pessoas próximas, incluindo caminhos para buscar suporte na UBS e nos CAPS/CAPS AD, limites do papel familiar e urgência.
+- A entrega complementa o P1-01 (caminhos de atendimento no SUS) e evita duplicar o P0-02 (quando a pessoa não aceita ajuda).
+- Fontes públicas principais: Ministério da Saúde — RAPS, CAPS, acesso à saúde mental no SUS e Linha de Cuidado para transtornos por uso de álcool.
+- Status: minuta editorial, não publicada. Revisão técnica de saúde mental, revisão editorial e aprovação institucional pendentes. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+- Próximo passo: submeter o texto à revisão humana; depois, priorizar o próximo tema de conteúdo com base nas dúvidas e intenções de busca de familiares, sem iniciar nova auditoria técnica sem hipótese ou risco novo.
