@@ -360,3 +360,10 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Fontes consultadas: Lei nº 11.343/2006, art. 26-A; Resolução CONAD nº 1/2015; Guia de Direitos e Deveres do MDS/UFF (2026); RDC Anvisa nº 29/2011; parecer da Defensoria Pública de SP como referência complementar e de alcance institucional delimitado.
 - Salvaguardas: não confundir acolhimento voluntário em Comunidade Terapêutica com internação em serviço de saúde; não tratar a minuta como aconselhamento jurídico individual; não generalizar a Portaria MDS nº 1.233/2026, cujo regulamento divulgado se dirige às entidades contratadas pelo Ministério.
 - Estado: minuta não publicada. Revisão jurídica especializada, técnica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação, contato externo ou publicação foi autorizada.
+
+
+## Atualização — conteúdo P1-06 sobre recomeço e reinserção social (2026-12-22)
+- Após a resposta “AS”, foi aprovada a pauta P1-06 — **Recomeço após o acolhimento: rede de apoio, rotina e reinserção social**.
+- Criada minuta com orientações sobre continuidade do cuidado na rede pública, reorganização gradual da rotina, reconstrução de vínculos, retomada de estudo/trabalho/participação comunitária, apoio familiar, retorno ao uso sem estigmatização e situações de urgência.
+- Fontes principais: Ministério da Saúde (RAPS, CAPS e Saúde Mental) e Guia de Acolhimento à Crise em Saúde Mental. O conteúdo diferencia informação geral de avaliação individual e não promete resultados.
+- Estado: minuta não publicada. Revisão técnica de saúde mental, editorial e institucional pendentes. Nenhuma campanha, anúncio, captação, contato externo ou publicação foi autorizada.
