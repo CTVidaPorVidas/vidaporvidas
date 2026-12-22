@@ -362,3 +362,10 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Criada a minuta `04-MARKETING/CONTEUDO-P1-08-ESCOLHER-INSTITUICAO-ACOLHIMENTO-SEGURANCA-V1.md` e o registro de chat `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-08.md`.
 - O conteúdo orienta a verificar modalidade, CNPJ/endereço, licença, programa, avaliação, plano individual, equipe, direitos, voluntariedade, contrato, custos e sinais de alerta. Distingue Comunidade Terapêutica Acolhedora de clínica médica e não atribui à central papel fiscalizador ou clínico.
 - Estado: submetido a revisão por PR; não publicado. Revisões técnica, jurídica, editorial e institucional pendentes. Publicação depende de autorização específica.
+
+
+## Confirmação de merge — conteúdo P1-10 (2026-12-22)
+- Após a aprovação “AS”, foi consultado o PR #50. O GitHub já o apresentava como `closed` e `merged` na `main`; não foi executado merge duplicado.
+- Merge commit confirmado: `7fb6faaf560ef2f958f5398b4fa799483002fc45`.
+- Foram incorporados cinco arquivos: minuta P1-10, registro da aprovação, atualização de status, adendo de histórico e índice editorial.
+- A incorporação ao repositório não equivale à liberação editorial ou autorização de publicação. Revisões técnica, jurídica, editorial e institucional permanecem pendentes.
