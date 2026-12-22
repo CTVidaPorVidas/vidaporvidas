@@ -298,3 +298,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - O conteúdo não presume disponibilidade, vagas, cobertura, profissionais, credenciais, preços ou capacidade. A central não é apresentada como prestadora clínica ou administradora das instituições.
 - Estado: material preparado para revisão; nenhuma peça foi publicada no site. Revisão técnica/jurídica, validação institucional e aprovação humana permanecem pendentes. O PR desta entrega está aberto para revisão.
 - Próximo passo: avaliar o pacote e, após aprovação, ajustar cada conteúdo ao site/protótipo, criar links internos e metadados. Publicação depende de autorização separada.
+
+
+## Atualização — revisão editorial/regulatória do pacote P0 (2026-12-22)
+- PR #38 — pacote editorial P0 — confirmado como merged na `main`, merge commit `67b2e3facd779b1f90866c41168b80264c9de803`.
+- Criada na branch `marketing/revisao-editorial-regulatoria-p0-v1` a revisão `04-MARKETING/REVISAO-EDITORIAL-REGULATORIA-PACOTE-P0-V1.md`, com matriz de revisão das quatro minutas, salvaguardas de linguagem e portões de publicação.
+- Achado prioritário: a notícia oficial do MDS delimita a Portaria nº 1.233/2026 às Comunidades Terapêuticas Acolhedoras contratadas pelo Ministério. O prazo de 180 dias é informado para entidades com contratos vigentes; não deve ser generalizado automaticamente a todas as instituições.
+- O PDF oficial vinculado não pôde ser acessado diretamente nesta consulta. A leitura integral no DOU permanece pendente antes de análise detalhada do ato.
+- Próxima etapa: aplicar a matriz às quatro minutas e preparar versão editorial 1.1 para revisão técnica/jurídica e validação institucional. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+- PR #39 será submetido para revisão humana; até merge, o documento e as atualizações desta etapa permanecem na branch de trabalho.
