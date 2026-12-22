@@ -307,3 +307,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - O PDF oficial vinculado não pôde ser acessado diretamente nesta consulta. A leitura integral no DOU permanece pendente antes de análise detalhada do ato.
 - Próxima etapa: aplicar a matriz às quatro minutas e preparar versão editorial 1.1 para revisão técnica/jurídica e validação institucional. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
 - PR #39 será submetido para revisão humana; até merge, o documento e as atualizações desta etapa permanecem na branch de trabalho.
+
+## Atualização — PR #39 merged e versões editoriais P0 v1.1 preparadas (2026-12-22)
+- PR #39 — revisão editorial e regulatória preliminar — confirmado como merged na `main`, merge commit `c67b95fb4a2b05ded813a543fa20618a7ebf6c2d`.
+- Aplicada a matriz de revisão aos quatro conteúdos P0, criando novas minutas v1.1 e preservando os arquivos v1.0 como histórico.
+- Criado `04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.1.md`, com critérios aplicados, matriz de estado e portões de revisão/publicação.
+- Ajustes de conteúdo: checklist verificável para seleção de instituições; orientação familiar com ênfase em apoio, limites e urgência; distinção entre Comunidade Terapêutica Acolhedora e estabelecimento de saúde; escopo da Portaria MDS nº 1.233/2026 delimitado aos serviços contratados pelo MDS; apresentação da central sem afirmar serviços, cobertura ou capacidade já disponíveis.
+- Pesquisa pública consultou Lei nº 11.343/2006, Anvisa, MDS e Ministério da Saúde. A íntegra da Portaria no DOU ainda precisa ser conferida antes de qualquer análise artigo por artigo.
+- Estado: minutas v1.1 preparadas na branch `marketing/pacote-editorial-p0-v1-1`; aguardam revisão técnica, jurídica e validação institucional. Não publicar ainda.
+- Próximo passo: revisar as quatro minutas com profissionais competentes, conferir a íntegra da Portaria no DOU e validar a descrição institucional. Publicação exige autorização expressa por peça/canal. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
