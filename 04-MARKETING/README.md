@@ -143,3 +143,11 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes oficiais consultadas: Código de Defesa do Consumidor; Lei nº 11.343/2006, art. 26-A; Anvisa (conceitos, permanência voluntária e Nota Técnica nº 14/2025); Procon-SP; MDS sobre a Portaria nº 1.233/2026, respeitando o escopo específico informado pelo Ministério.
 - Salvaguardas: não indicar percentual universal de multa ou fórmula geral de reembolso; não generalizar o direito de arrependimento de sete dias; distinguir a saída voluntária das obrigações financeiras eventualmente discutidas; não confundir Comunidade Terapêutica Acolhedora com clínica médica; não generalizar a Portaria MDS nº 1.233/2026.
 - Estado: minuta v1.0 integrada à `main` pelo PR #51, merge commit `94db46fc3951f58f362d79fc31749a2a51f973d1`. Não publicada; aprovação da pauta e integração no repositório não autorizam publicação, anúncio, campanha, captação ou contato externo. Revisões jurídica, técnica, editorial e institucional permanecem pendentes.
+
+
+## Conteúdo P1-12 — privacidade e proteção de dados no acolhimento (2026-12-22)
+- Após a resposta “AS”, foi aprovada a pauta **Privacidade e proteção de dados no acolhimento: documentos, informações de saúde e direitos da pessoa acolhida**.
+- Criada a minuta `CONTEUDO-P1-12-PRIVACIDADE-PROTECAO-DADOS-ACOLHIMENTO-V1.md`, abordando coleta mínima de dados, informações de saúde como dados sensíveis, acesso interno, compartilhamento com familiares, fotos e depoimentos, direitos do titular e providências diante de incidentes.
+- Fontes oficiais: LGPD (Lei nº 13.709/2018); ANPD (direitos dos titulares, hipóteses legais, petição de titular e comunicação de incidentes); Resolução CD/ANPD nº 15/2024.
+- Salvaguardas: consentimento não é a única base legal; a hipótese de tutela da saúde do art. 11, II, “f”, é restrita a procedimentos realizados por profissionais de saúde, serviços de saúde ou autoridade sanitária; familiar ou pagador não tem acesso automático e irrestrito; autorização para registro interno não equivale automaticamente a autorização para publicidade.
+- Estado: minuta v1.0 preparada em branch para revisão por pull request. Não publicada. Revisões jurídica, técnica, editorial e institucional pendentes; publicação depende de autorização específica.
