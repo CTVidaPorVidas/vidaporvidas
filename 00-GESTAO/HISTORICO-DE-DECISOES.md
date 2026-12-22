@@ -301,3 +301,11 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O conteúdo explica UBS, CAPS/CAPS AD, UPA/pronto-socorro e SAMU, sem prescrever condutas clínicas ou substituir avaliação profissional.
 - O documento foi criado na branch `marketing/conteudo-p1-sus-rede-atencao-v1`; permanece como minuta sujeita a revisão técnica de saúde mental e aprovação editorial.
 - Não foram criadas páginas locais nem declarados endereços, horários ou cobertura sem confirmação. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+
+## Atualização — conteúdo P1-02 de apoio a familiares (2026-12-22)
+- Após a confirmação do merge do PR #41, foi preparada na branch `marketing/conteudo-p1-02-apoio-familiares-v1` a minuta `04-MARKETING/CONTEUDO-P1-02-COMO-FAMILIARES-PODEM-BUSCAR-APOIO-V1.md`.
+- O conteúdo orienta familiares e pessoas próximas a buscar apoio para si, apresenta UBS e CAPS/CAPS AD como caminhos de orientação/apoio e diferencia acompanhamento de situações de urgência.
+- A abordagem foi fundamentada em páginas e materiais oficiais do Ministério da Saúde sobre RAPS, CAPS, acesso à saúde mental no SUS e Linha de Cuidado para transtornos por uso de álcool.
+- A pauta complementa o P1-01 (onde buscar ajuda pelo SUS) e não duplica o P0-02 (familiar diante da recusa de ajuda).
+- Estado: minuta não publicada; depende de revisão técnica de saúde mental, revisão editorial e aprovação institucional. Não autoriza campanha, contato externo, contratação, coleta de dados ou piloto.
