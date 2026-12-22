@@ -387,3 +387,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Merge commit confirmado: `94db46fc3951f58f362d79fc31749a2a51f973d1`.
 - O PR incorporou cinco arquivos: minuta P1-11, registro da aprovação, atualização de status, histórico de decisões e índice de marketing; 243 adições e nenhuma exclusão.
 - A integração ao repositório não representa liberação para publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
+
+
+## Aprovação e desenvolvimento da pauta P1-12 — 2026-12-22
+- O responsável respondeu “AS” à pauta **Privacidade e proteção de dados no acolhimento: documentos, informações de saúde e direitos da pessoa acolhida**, autorizando o desenvolvimento da minuta editorial.
+- A pauta complementa P1-11 (contratos, custos e regras de permanência), abordando proteção de documentos e informações pessoais durante o acolhimento, com atenção especial a dados de saúde, acesso, compartilhamento com familiares, imagens e direitos.
+- Pesquisa consultou a Lei nº 13.709/2018 (LGPD), especialmente arts. 5º, 6º, 9º, 11, 17, 18, 46, 47 e 48; materiais oficiais da ANPD sobre titulares, direitos, hipóteses legais, petição de titular e comunicação de incidentes; e Resolução CD/ANPD nº 15/2024.
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-12-PRIVACIDADE-PROTECAO-DADOS-ACOLHIMENTO-V1.md`, o registro `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-12.md` e o status `00-GESTAO/ATUALIZACAO-STATUS-P1-12-2026-12-22.md`.
+- Salvaguardas: dados de saúde são sensíveis; consentimento não é a única base legal; a hipótese de tutela da saúde do art. 11, II, “f”, tem escopo restrito; familiar ou responsável financeiro não tem acesso automático e irrestrito; autorização para registro interno não equivale a autorização geral para publicidade; eliminação e revogação dependem das bases legais e deveres de conservação; incidentes seguem critérios específicos da LGPD e da Resolução CD/ANPD nº 15/2024.
+- A aprovação “AS” autorizou a pauta e a minuta, não parecer jurídico, validação institucional final ou publicação. O conteúdo permanece não publicado e depende de revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
+- Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
