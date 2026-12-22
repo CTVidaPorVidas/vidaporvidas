@@ -30,3 +30,9 @@ Organizar ativos por marca, unidade, campanha e data. Categorias: identidade, ap
 
 ## Atualização transversal — serviços e equipe terapêutica (2026-12-20)
 A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
+
+## Pesquisa de demanda e SEO (2026-12-22)
+- Criado `PESQUISA-DEMANDA-SEO-CONCORRENCIA-V1.md`, com agrupamentos iniciais de palavras-chave por intenção, necessidades de familiares, amostra exploratória de concorrentes, restrição atual do Google Ads para serviços de reabilitação de álcool e drogas no Brasil e arquitetura editorial recomendada.
+- Volumes publicados por fornecedor são tratados como estimativas de terceiro, não como dados extraídos diretamente da conta do projeto nem como demanda validada.
+- Prioridade de aquisição para a Frente A: conteúdo útil, SEO e presença orgânica, sem contornar políticas de mídia paga.
+- Frente B permanece em pesquisa separada por serviço e necessidade; divulgação depende de prontidão e validação de capacidade.
