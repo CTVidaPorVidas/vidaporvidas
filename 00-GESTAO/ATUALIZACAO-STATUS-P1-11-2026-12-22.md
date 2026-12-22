@@ -31,4 +31,4 @@ A minuta não oferece parecer jurídico, não define percentual universal de mul
 
 ## Integração no repositório
 
-A minuta e os registros foram preparados na branch `marketing/conteudo-p1-11-contratos-custos-permanencia-v1` para revisão via pull request. A criação do PR e a confirmação do estado no GitHub serão registradas após a operação.
+PR #51 aberto para revisão: https://github.com/CTVidaPorVidas/vidaporvidas/pull/51. O GitHub confirma o PR aberto, com cinco arquivos alterados, 243 adições, sem exclusões e estado `mergeable: true`. Ainda não foi integrado à `main`.
