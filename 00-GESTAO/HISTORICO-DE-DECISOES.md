@@ -335,3 +335,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Base normativa e documental definida: Lei nº 11.343/2006, art. 26-A; Resolução CONAD nº 1/2015; Guia MDS/UFF 2026; RDC Anvisa nº 29/2011, sujeita a conferência de vigência; parecer da Defensoria Pública de SP como referência complementar delimitada.
 - Diretriz de precisão: distinguir Comunidade Terapêutica Acolhedora de estabelecimento de saúde e não generalizar a Portaria MDS nº 1.233/2026 para entidades não contratadas pelo Ministério.
 - Registro de execução: `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-05.md` e minuta `04-MARKETING/CONTEUDO-P1-05-DIREITOS-PESSOA-ACOLHIDA-V1.md`.
+
+
+## Aprovação e desenvolvimento da pauta P1-06 — 2026-12-22
+- O responsável respondeu “AS” à proposta P1-06 — **Recomeço após o acolhimento: rede de apoio, rotina e reinserção social**.
+- Decisão: aprovada a pauta e autorizada a elaboração de minuta sobre continuidade do cuidado, rotina, vínculos familiares, estudo/trabalho, participação comunitária, rede de apoio e busca de ajuda em situações de dificuldade ou retorno ao uso.
+- Pesquisa consultada: Ministério da Saúde (RAPS, CAPS e Saúde Mental) e Guia de Acolhimento à Crise em Saúde Mental. As fontes sustentam a articulação em rede, a continuidade do cuidado, o apoio psicossocial e a reinserção comunitária; o texto não apresenta essas orientações como garantia de resultado individual.
+- Criada a minuta P1-06 e o registro REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-06.md.
+- A aprovação da pauta não equivale à aprovação técnica, jurídica ou institucional do texto final nem autoriza publicação, campanha, anúncio, captação ou contato externo.
+- Pendências: revisão técnica de saúde mental, revisão editorial e institucional, conferência de dados territoriais e aprovação específica para publicação.

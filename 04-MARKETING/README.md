@@ -93,3 +93,9 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes consultadas: Lei nº 11.343/2006, art. 26-A; Resolução CONAD nº 1/2015; Guia de Direitos e Deveres do MDS/UFF (2026); RDC Anvisa nº 29/2011; parecer da Defensoria Pública de SP como referência complementar e de alcance institucional delimitado.
 - Salvaguardas: não confundir acolhimento voluntário em Comunidade Terapêutica com internação em serviço de saúde; não tratar a minuta como aconselhamento jurídico individual; não generalizar a Portaria MDS nº 1.233/2026, cujo regulamento divulgado se dirige às entidades contratadas pelo Ministério.
 - Estado: minuta não publicada. Revisão jurídica especializada, técnica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação, contato externo ou publicação foi autorizada.
+
+
+## Conteúdo P1-06 — recomeço após o acolhimento (2026-12-22)
+- Criada a minuta CONTEUDO-P1-06-RECOMECO-POS-ACOLHIMENTO-REDE-APOIO-ROTINA-REINSERCAO-V1.md, sobre continuidade do cuidado, rotina, vínculos, estudo/trabalho, participação comunitária e rede de apoio após o acolhimento.
+- O texto usa fontes do Ministério da Saúde sobre RAPS, CAPS e cuidado em rede. Inclui orientação para procurar avaliação em caso de retorno ao uso e para acionar urgência diante de sinais de risco, sem substituir avaliação profissional.
+- Estado: minuta não publicada, sujeita a revisão técnica de saúde mental, revisão editorial e validação institucional. Não autoriza campanha, anúncio, captação ou contato externo.
