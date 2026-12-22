@@ -82,4 +82,4 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - [Conteúdo P0-02 — Como ajudar alguém que não aceita ajuda — v1.1](04-MARKETING/CONTEUDO-P0-02-FAMILIAR-NAO-ACEITA-AJUDA-V1.1.md)
 - [Conteúdo P0-03 — Comunidade Terapêutica e clínica médica — v1.1](04-MARKETING/CONTEUDO-P0-03-COMUNIDADE-TERAPEUTICA-E-CLINICA-MEDICA-V1.1.md)
 - [Conteúdo P0-04 — O que é a Vida por Vidas — v1.1](04-MARKETING/CONTEUDO-P0-04-O-QUE-E-VIDA-POR-VIDAS-V1.1.md)
-- [Plano editorial P0 — v1.1](04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTЕUDOS-V1.1.md)
+- [Plano editorial P0 — v1.1](04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.1.md)
