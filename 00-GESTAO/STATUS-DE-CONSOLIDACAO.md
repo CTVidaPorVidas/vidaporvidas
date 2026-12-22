@@ -275,3 +275,13 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - A revisão v0.4 recebeu atualização de rastreabilidade para refletir o PR #34 e o PR #35 e o novo registro T-09E.
 - Salvaguardas mantidas: sem dados reais, contato externo, oferta comercial, contratação ou piloto.
 - Próxima direção após aprovação do T-09E: encerrar a rodada de retestes de autorização e retornar ao desenvolvimento de conteúdo de negócio de maior valor, priorizando pesquisa de demanda, SEO e conteúdo informativo, sem iniciar outra auditoria sem hipótese ou risco novo.
+
+## Atualização — PR #36 merged e retomada de pesquisa/marketing (2026-12-22)
+- PR #36 — “N3-02: retestar autorização negada e consolidar rastreabilidade” — confirmado como merged na `main`, merge commit `6839381485761e03252cc29a450a6ef2989e993f`.
+- O reteste T-09E foi incorporado: cenário fictício de autorização expressamente negada, resultado “Atende” exclusivamente no exercício documental. A rodada pontual de retestes N3-02 está encerrada; não representa teste de software, validação operacional ou autorização para piloto.
+- Conforme a direção consolidada, o foco retorna à produção de conteúdo de negócio de maior valor, começando por pesquisa de demanda, SEO e concorrência.
+- Criado na branch `pesquisa/demanda-seo-conteudo-v1` o documento `04-MARKETING/PESQUISA-DEMANDA-SEO-CONCORRENCIA-V1.md`, com sinais públicos de palavras-chave, intenção de busca, necessidades de familiares, amostra de concorrentes, política de mídia paga, arquitetura editorial e limitações da pesquisa.
+- O documento diferencia estimativas de terceiro de dados validados pelo projeto. Não houve acesso ao Planejador de Palavras-chave ou Search Console do projeto, nem extração de série histórica do Google Trends.
+- O README de Marketing foi atualizado para localizar a pesquisa e registrar a prioridade de aquisição orgânica para a Frente A, respeitando a política do Google Ads.
+- Próxima entrega recomendada: pacote editorial P0 com quatro conteúdos-base — escolha de instituição, orientação a familiares quando a pessoa recusa ajuda, diferenças entre modalidades institucionais e explicação transparente sobre o papel da central.
+- Permanecem obrigatórias as validações técnicas/jurídicas para conteúdos de saúde e acolhimento, bem como a confirmação de cobertura institucional antes de páginas locais. Nenhuma publicação, campanha, entrevista, contato externo ou piloto foi autorizado por esta atualização.

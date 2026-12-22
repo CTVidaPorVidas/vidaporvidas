@@ -42,6 +42,7 @@ Este repositório é a **fonte central de verdade** do projeto. Conversas com GP
 - [Protótipo responsivo da página inicial v1 — não publicado](02-MARCA/PROTOTIPO-HOME-VIDA-POR-VIDAS-V1.html)
 - [Cadastro e status das unidades](03-UNIDADES/README.md)
 - [Marketing e conteúdo](04-MARKETING/README.md)
+- [Pesquisa de demanda, SEO e concorrência — v1](04-MARKETING/PESQUISA-DEMANDA-SEO-CONCORRENCIA-V1.md)
 - [Tecnologia](05-TECNOLOGIA/README.md)
 - [Atendimento e CRM](06-ATENDIMENTO-COMERCIAL/README.md)
 - [Minuta de autorização interna para consulta documental a fornecedores de CRM — não aprovada](06-ATENDIMENTO-COMERCIAL/AUTORIZACAO-INTERNA-CONSULTA-FORNECEDORES-CRM-V1.md)
