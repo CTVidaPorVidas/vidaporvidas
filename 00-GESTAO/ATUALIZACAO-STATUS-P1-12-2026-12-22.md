@@ -2,7 +2,7 @@
 
 **Data:** 2026-12-22  
 **Pauta:** Privacidade e proteção de dados no acolhimento: documentos, informações de saúde e direitos da pessoa acolhida.  
-**Situação:** pauta aprovada (“AS”); minuta editorial v1.0 preparada para revisão por pull request.
+**Situação:** pauta aprovada (“AS”); PR #52 integrado à `main` em 2026-12-22. Minuta editorial v1.0 permanece não publicada.
 
 ## Relevância para o projeto
 
@@ -39,4 +39,9 @@ O tema reforça a missão da Frente A como central independente de informação 
 
 ## Integração no repositório
 
-A minuta e os registros foram preparados em branch própria para revisão por pull request. A integração à `main`, quando aprovada e concluída, não equivale à liberação para publicação.
+- PR #52: https://github.com/CTVidaPorVidas/vidaporvidas/pull/52
+- Estado confirmado no GitHub: `closed` e `merged: true`.
+- Merge commit: `fafc2a28865c298435eda145e21afc8b69ed03c1`.
+- Cinco arquivos integrados, 251 adições e nenhuma exclusão.
+- Após a confirmação do merge, o responsável respondeu “AS”, aprovando editorialmente o conteúdo e determinando o avanço para a próxima pauta.
+- A integração e a aprovação editorial não liberam publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicar.
