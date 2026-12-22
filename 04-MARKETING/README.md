@@ -57,3 +57,8 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Ajustes principais: perguntas de verificação documental mais objetivas; reforço da voluntariedade do acolhimento em Comunidade Terapêutica Acolhedora; distinção entre acolhimento residencial e internação em serviço de saúde; CAPS e SAMU como referências públicas; separação entre Frente A e Frente B; remoção de linguagem que pudesse sugerir capacidade ou oferta já disponível.
 - Fontes públicas consultadas: Lei nº 11.343/2006, Anvisa (Nota Técnica nº 14/2025 e conceitos), MDS (notícia sobre Portaria nº 1.233/2026) e Ministério da Saúde (CAPS/SAMU).
 - A leitura integral da Portaria no DOU e revisões técnica, jurídica e institucional permanecem pendentes. As versões 1.1 não estão liberadas para publicação.
+
+## Conteúdo P1 — caminhos de atendimento no SUS (2026-12-22)
+- Criada a minuta `CONTEUDO-P1-01-ONDE-BUSCAR-AJUDA-SUS-ALCOOL-OUTRAS-DROGAS-V1.md`, explicando UBS, CAPS/CAPS AD, UPA, pronto-socorro e SAMU 192, com base em fontes oficiais do Ministério da Saúde.
+- O texto diferencia acompanhamento na rede pública de situações de urgência e não apresenta a Vida por Vidas como serviço de saúde ou emergência.
+- Conteúdo permanece em minuta, sujeito a revisão técnica de saúde mental e validação editorial. Endereços, horários e áreas de referência locais não devem ser publicados sem confirmação atual.
