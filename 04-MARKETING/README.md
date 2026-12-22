@@ -99,3 +99,12 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Criada a minuta CONTEUDO-P1-06-RECOMECO-POS-ACOLHIMENTO-REDE-APOIO-ROTINA-REINSERCAO-V1.md, sobre continuidade do cuidado, rotina, vínculos, estudo/trabalho, participação comunitária e rede de apoio após o acolhimento.
 - O texto usa fontes do Ministério da Saúde sobre RAPS, CAPS e cuidado em rede. Inclui orientação para procurar avaliação em caso de retorno ao uso e para acionar urgência diante de sinais de risco, sem substituir avaliação profissional.
 - Estado: minuta não publicada, sujeita a revisão técnica de saúde mental, revisão editorial e validação institucional. Não autoriza campanha, anúncio, captação ou contato externo.
+
+
+## Conteúdo P1-07 — apoio familiar, limites e autocuidado (2026-12-22)
+- Após a resposta “AS”, foi aprovada a pauta **Como a família pode ajudar na recuperação: apoio, limites e cuidado sem culpa**.
+- Criada a minuta `CONTEUDO-P1-07-APOIO-FAMILIA-LIMITES-CUIDADO-SEM-CULPA-V1.md`, com orientações gerais sobre apoio sem julgamento, limites possíveis, comunicação, autocuidado dos familiares, participação respeitosa e procura de ajuda.
+- A pauta complementa P1-06 sem repetir seu foco: concentra-se no papel da família e na proteção de todos, antes e durante o cuidado.
+- Fontes consultadas: Ministério da Saúde (Linha de Cuidado para transtornos por uso de álcool e Cadernos de Atenção Básica nº 34), material educativo da PUCRS e SAMHSA TIP 39.
+- Salvaguardas: não culpabilizar famílias; não rotular; não substituir profissionais; não orientar desintoxicação em casa ou alterações de medicamentos; respeitar segurança, vontade da pessoa e confidencialidade.
+- Estado: minuta submetida a revisão por pull request. Não publicada; revisão técnica de saúde mental, revisão editorial, validação institucional e autorização específica de publicação permanecem pendentes.
