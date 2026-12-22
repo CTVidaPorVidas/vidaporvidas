@@ -326,3 +326,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A pesquisa usou a Linha de Cuidado do Ministério da Saúde para transtornos por uso de álcool, a página “Sou Paciente”, RAPS, CAPS e SAMU 192. Como a fonte clínica detalhada se refere ao álcool, os critérios específicos não foram apresentados como universais para outras substâncias.
 - Criada a minuta `04-MARKETING/CONTEUDO-P1-04-SINAIS-DE-ALERTA-E-QUANDO-BUSCAR-AJUDA-V1.md` na branch `marketing/conteudo-p1-04-sinais-alerta-v1`; atualizados os índices de marketing e o README principal, além deste histórico e do status.
 - Salvaguardas: sem autodiagnóstico, rotulação ou desintoxicação doméstica; orientação de avaliação profissional e urgência; nenhuma publicação, campanha, contato externo, captação, contratação ou piloto foi autorizado.
+
+
+## Aprovação da pauta P1-05 — direitos da pessoa acolhida (2026-12-22)
+- O responsável respondeu “AS” à proposta de pauta P1-05 — **Direitos da pessoa acolhida: voluntariedade, dignidade e proteção durante o acolhimento**.
+- Decisão: aprovada a pauta e autorizada a elaboração de minuta editorial, com escopo em voluntariedade, dignidade, não discriminação, privacidade, liberdade de crença, sigilo, participação no PAS, acesso à rede de saúde, recursos financeiros e proteção contra violações.
+- A aprovação da pauta não equivale à aprovação do texto final, parecer jurídico, validação institucional ou autorização de publicação.
+- Base normativa e documental definida: Lei nº 11.343/2006, art. 26-A; Resolução CONAD nº 1/2015; Guia MDS/UFF 2026; RDC Anvisa nº 29/2011, sujeita a conferência de vigência; parecer da Defensoria Pública de SP como referência complementar delimitada.
+- Diretriz de precisão: distinguir Comunidade Terapêutica Acolhedora de estabelecimento de saúde e não generalizar a Portaria MDS nº 1.233/2026 para entidades não contratadas pelo Ministério.
+- Registro de execução: `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-05.md` e minuta `04-MARKETING/CONTEUDO-P1-05-DIREITOS-PESSOA-ACOLHIDA-V1.md`.
