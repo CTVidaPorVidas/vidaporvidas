@@ -116,3 +116,11 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes oficiais: Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos, licenciamento e fiscalização); SIVISA/SP; Guia de Direitos e Deveres MDS/UFF (2026).
 - Salvaguardas: não confundir Comunidade Terapêutica Acolhedora com clínica médica; não tratar licença como garantia de adequação; não certificar instituições nem prometer resultados; não apresentar a Vida por Vidas como serviço de saúde ou órgão fiscalizador.
 - Estado: minuta submetida a revisão por pull request. Não publicada. Revisão técnica, jurídica, editorial e validação institucional pendentes; publicação depende de autorização específica.
+
+
+## Conteúdo P1-09 — primeiro contato com instituição (2026-12-22)
+- Após aprovação “AS”, criada a minuta `CONTEUDO-P1-09-PRIMEIRO-CONTATO-INSTITUICAO-ACOLHIMENTO-V1.md`, explicando como iniciar a conversa, compreender a modalidade, perguntar sobre avaliação, critérios, voluntariedade, direitos, rotina, custos, documentos e proteção de dados.
+- A pauta complementa P1-08: depois de orientar a escolha segura, explica o primeiro contato e os próximos passos sem presumir um fluxo universal.
+- Fontes consultadas: Lei nº 11.343/2006, art. 26-A; Anvisa (conceitos de Comunidades Terapêuticas Acolhedoras); Ministério da Saúde (CAPS e Unidades de Acolhimento).
+- Salvaguardas: o contato inicial não é admissão nem avaliação clínica; a central não decide admissões; urgências devem ser encaminhadas à rede de saúde; a minuta não está liberada para publicação.
+- Estado: minuta em branch para revisão técnica, jurídica, editorial e validação institucional.
