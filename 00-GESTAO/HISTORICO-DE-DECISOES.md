@@ -294,3 +294,10 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A íntegra do ato no DOU não foi conferida nesta etapa; a validação integral permanece pendente antes de análise normativa detalhada.
 - Criado plano editorial v1.1 e atualizados índices, status e histórico na branch `marketing/pacote-editorial-p0-v1-1`, a ser submetida como PR #40.
 - As novas minutas permanecem sujeitas a revisão técnica, jurídica e institucional e aprovação específica antes de publicação. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+## Produção de conteúdo P1 — caminhos de atendimento no SUS (2026-12-22)
+- Após o merge do PR #40 (pacote P0 v1.1; commit `127e27ca7f17108d764ada4892e8d8f7b0a19a4c`), foi criada a minuta P1-01 sobre onde buscar ajuda pelo SUS para problemas relacionados ao uso de álcool e outras drogas.
+- A pauta foi fundamentada em páginas oficiais do Ministério da Saúde sobre RAPS, CAPS, saúde mental no SUS e SAMU 192; a página da Secretaria Municipal da Saúde de São Paulo foi usada apenas como referência territorial específica.
+- O conteúdo explica UBS, CAPS/CAPS AD, UPA/pronto-socorro e SAMU, sem prescrever condutas clínicas ou substituir avaliação profissional.
+- O documento foi criado na branch `marketing/conteudo-p1-sus-rede-atencao-v1`; permanece como minuta sujeita a revisão técnica de saúde mental e aprovação editorial.
+- Não foram criadas páginas locais nem declarados endereços, horários ou cobertura sem confirmação. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
