@@ -134,3 +134,12 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Merge commit: `7fb6faaf560ef2f958f5398b4fa799483002fc45`.
 
 - **Integração no repositório:** PR #50 confirmado como merged na `main`, commit `7fb6faaf560ef2f958f5398b4fa799483002fc45`. A integração não autoriza publicação; revisões técnica, jurídica, editorial e institucional permanecem pendentes.
+
+
+
+## Conteúdo P1-11 — contratos, custos e regras de permanência (2026-12-22)
+- Após a resposta “AS”, aprovada a pauta **Contratos, custos e regras de permanência: o que a família precisa entender antes de contratar** e autorizada a elaboração da minuta.
+- Criada `CONTEUDO-P1-11-CONTRATOS-CUSTOS-REGRAS-PERMANENCIA-V1.md`, com roteiro de leitura contratual, discriminação de valores, despesas adicionais, duração, permanência voluntária, saída, cancelamento, multas e reembolso.
+- Fontes oficiais consultadas: Código de Defesa do Consumidor; Lei nº 11.343/2006, art. 26-A; Anvisa (conceitos, permanência voluntária e Nota Técnica nº 14/2025); Procon-SP; MDS sobre a Portaria nº 1.233/2026, respeitando o escopo específico informado pelo Ministério.
+- Salvaguardas: não indicar percentual universal de multa ou fórmula geral de reembolso; não generalizar o direito de arrependimento de sete dias; distinguir a saída voluntária das obrigações financeiras eventualmente discutidas; não confundir Comunidade Terapêutica Acolhedora com clínica médica; não generalizar a Portaria MDS nº 1.233/2026.
+- Estado: minuta v1.0 para revisão jurídica, técnica, editorial e institucional. Não publicada; aprovação da pauta não autoriza publicação, anúncio, campanha, captação ou contato externo.
