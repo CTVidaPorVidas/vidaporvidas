@@ -108,3 +108,11 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes consultadas: Ministério da Saúde (Linha de Cuidado para transtornos por uso de álcool e Cadernos de Atenção Básica nº 34), material educativo da PUCRS e SAMHSA TIP 39.
 - Salvaguardas: não culpabilizar famílias; não rotular; não substituir profissionais; não orientar desintoxicação em casa ou alterações de medicamentos; respeitar segurança, vontade da pessoa e confidencialidade.
 - Estado: minuta submetida a revisão por pull request. Não publicada; revisão técnica de saúde mental, revisão editorial, validação institucional e autorização específica de publicação permanecem pendentes.
+
+
+## Conteúdo P1-08 — escolha segura de instituição (2026-12-22)
+- Após a resposta “AS”, foi aprovada a pauta **Como escolher uma instituição de acolhimento com segurança: o que perguntar antes de decidir**.
+- Criada a minuta `CONTEUDO-P1-08-ESCOLHER-INSTITUICAO-ACOLHIMENTO-SEGURANCA-V1.md`, com roteiro prático para verificar modalidade, identificação, licença sanitária, programa de acolhimento, avaliação, plano individual, equipe, direitos, voluntariedade, contrato, custos, visita e sinais de alerta.
+- Fontes oficiais: Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos, licenciamento e fiscalização); SIVISA/SP; Guia de Direitos e Deveres MDS/UFF (2026).
+- Salvaguardas: não confundir Comunidade Terapêutica Acolhedora com clínica médica; não tratar licença como garantia de adequação; não certificar instituições nem prometer resultados; não apresentar a Vida por Vidas como serviço de saúde ou órgão fiscalizador.
+- Estado: minuta submetida a revisão por pull request. Não publicada. Revisão técnica, jurídica, editorial e validação institucional pendentes; publicação depende de autorização específica.
