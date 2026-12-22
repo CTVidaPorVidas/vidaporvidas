@@ -36,3 +36,10 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Volumes publicados por fornecedor são tratados como estimativas de terceiro, não como dados extraídos diretamente da conta do projeto nem como demanda validada.
 - Prioridade de aquisição para a Frente A: conteúdo útil, SEO e presença orgânica, sem contornar políticas de mídia paga.
 - Frente B permanece em pesquisa separada por serviço e necessidade; divulgação depende de prontidão e validação de capacidade.
+
+
+## Pacote editorial P0 — quatro conteúdos-base (2026-12-22)
+- Criados quatro rascunhos com SEO on-page inicial, estrutura editorial, perguntas frequentes, CTA informativo e fontes: escolha de instituição; orientação a familiares quando a pessoa não aceita ajuda; diferenças entre Comunidade Terapêutica Acolhedora e clínica médica especializada; apresentação institucional da central independente.
+- Criado `PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.md`, com matriz de conteúdos, fontes oficiais, critérios e fluxo de revisão.
+- Todos os materiais estão em estado de minuta. Exigem revisão editorial, técnica/jurídica conforme o tema e aprovação humana. Não foram publicados no site.
+- Conteúdos preservam a separação entre Frente A (central independente) e Frente B (serviços profissionais); não presumem unidades, credenciais, preços, vagas, cobertura ou disponibilidade.

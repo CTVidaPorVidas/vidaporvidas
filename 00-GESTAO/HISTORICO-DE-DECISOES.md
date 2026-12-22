@@ -268,3 +268,10 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A revisão v0.4 também foi atualizada para refletir o status aprovado/merged e a rastreabilidade dos retestes. A atualização está na mesma branch do T-09E e aguarda revisão.
 - Limites: nenhum teste de software, validação operacional, dado pessoal/clínico real, contato externo, oferta, contratação ou piloto. A aprovação do documento não poderá ser interpretada como liberação comercial.
 - Direção de trabalho aprovada para a sequência: após concluir esta lacuna pontual, priorizar pesquisa e conteúdo de negócio (demanda, SEO e conteúdo informativo), evitando ciclos de auditoria sem nova hipótese relevante.
+
+## Produção do pacote editorial P0 — 2026-12-22
+- Após a aprovação da pesquisa de demanda e SEO (PR #37, merged), foram redigidas quatro minutas prioritárias: escolha de instituição; orientação a familiares quando a pessoa não aceita ajuda; diferenças entre Comunidade Terapêutica Acolhedora e clínica médica especializada; apresentação institucional da central Vida por Vidas.
+- Criado o plano editorial `04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.md`, que organiza intenção de busca, critérios editoriais, fontes oficiais e portões de revisão/publicação.
+- Os conteúdos incluem fontes da Anvisa, MDS, Ministério da Saúde e legislação federal; os trechos sobre saúde, direitos, voluntariedade e enquadramento exigem revisão técnica e jurídica atualizada, inclusive quanto à Portaria MDS nº 1.233/2026.
+- Estado: minutas preparadas em branch para revisão. Nenhuma publicação de site, campanha, contato externo, contratação ou piloto foi autorizado.
+- Diretriz aplicada: manter a central como agente independente de informação/conexão e separar a Frente B de serviços profissionais; não afirmar oferta, capacidade, vaga, preço, cobertura, parceria ou credencial sem evidência.

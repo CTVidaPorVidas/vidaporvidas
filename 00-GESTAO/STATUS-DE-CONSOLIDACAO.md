@@ -285,3 +285,16 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - O README de Marketing foi atualizado para localizar a pesquisa e registrar a prioridade de aquisição orgânica para a Frente A, respeitando a política do Google Ads.
 - Próxima entrega recomendada: pacote editorial P0 com quatro conteúdos-base — escolha de instituição, orientação a familiares quando a pessoa recusa ajuda, diferenças entre modalidades institucionais e explicação transparente sobre o papel da central.
 - Permanecem obrigatórias as validações técnicas/jurídicas para conteúdos de saúde e acolhimento, bem como a confirmação de cobertura institucional antes de páginas locais. Nenhuma publicação, campanha, entrevista, contato externo ou piloto foi autorizado por esta atualização.
+
+
+## Atualização — pacote editorial P0 produzido (2026-12-22)
+- Após o merge do PR #37 (pesquisa de demanda, SEO e concorrência; merge commit `b10c9aab20ca6dc62e5a72aaa843ac279f434bf8`), foram produzidas quatro minutas editoriais P0 em `04-MARKETING/`:
+  1. Como escolher uma instituição de acolhimento ou tratamento.
+  2. Como ajudar alguém que não aceita ajuda.
+  3. Diferenças entre Comunidade Terapêutica Acolhedora e clínica médica especializada.
+  4. O que é a Vida por Vidas e como funciona a central independente.
+- Criado `04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.md`, com matriz de revisão, fontes oficiais e fluxo de aprovação.
+- As minutas contêm estrutura SEO, perguntas frequentes, CTA informativo e referências. Os temas de saúde, direitos e modalidades foram apoiados em fontes oficiais do Ministério da Saúde, Anvisa, MDS e legislação federal.
+- O conteúdo não presume disponibilidade, vagas, cobertura, profissionais, credenciais, preços ou capacidade. A central não é apresentada como prestadora clínica ou administradora das instituições.
+- Estado: material preparado para revisão; nenhuma peça foi publicada no site. Revisão técnica/jurídica, validação institucional e aprovação humana permanecem pendentes. O PR desta entrega está aberto para revisão.
+- Próximo passo: avaliar o pacote e, após aprovação, ajustar cada conteúdo ao site/protótipo, criar links internos e metadados. Publicação depende de autorização separada.
