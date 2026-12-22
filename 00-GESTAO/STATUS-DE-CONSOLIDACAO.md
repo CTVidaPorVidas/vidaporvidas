@@ -266,3 +266,12 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Salvaguardas mantidas: cenários e papéis fictícios; sem dados pessoais/reais, contato externo, oferta comercial, contratação ou piloto.
 - Status: entrega preparada para revisão humana por pull request. Não declarar a etapa consolidada na `main` antes do merge.
 - Próxima etapa após aprovação: atualizar o status consolidado de N3-02 e identificar a próxima lacuna documental prioritária, sem liberar piloto externo.
+
+## Atualização — PR #35 merged e reteste T-09E (2026-12-22)
+- PR #35 — “N3-02: registrar reteste complementar T-09D1 e T-09D2” — confirmado como merged na `main`, merge commit `a7a307e219e56fda2f8dc349486205d7284ac803`. Os três arquivos previstos foram incorporados: registro T-09D1/D2, status e histórico.
+- Resultado documental fictício consolidado: T-09D1 — Atende; T-09D2 — Atende. Isso fecha a lacuna A-06 no nível dos registros simulados, sem demonstrar execução ou eficácia em contexto real.
+- Lacuna residual priorizada: a v0.4 determina expressamente que autorização negada não produz reabertura, mas esse ramo ainda não tinha reteste isolado. Para cobri-lo, criado `01-ESTRATEGIA/N3-02-REGISTRO-RETESTE-T09E-NEGATIVA-AUTORIZACAO-V1.md`, na branch `n3-02/reteste-t09e-negativa-autorizacao-v1`.
+- Resultado do T-09E: Atende no exercício documental fictício. O registro está submetido à revisão humana por PR; não considerar consolidado na `main` antes do merge.
+- A revisão v0.4 recebeu atualização de rastreabilidade para refletir o PR #34 e o PR #35 e o novo registro T-09E.
+- Salvaguardas mantidas: sem dados reais, contato externo, oferta comercial, contratação ou piloto.
+- Próxima direção após aprovação do T-09E: encerrar a rodada de retestes de autorização e retornar ao desenvolvimento de conteúdo de negócio de maior valor, priorizando pesquisa de demanda, SEO e conteúdo informativo, sem iniciar outra auditoria sem hipótese ou risco novo.
