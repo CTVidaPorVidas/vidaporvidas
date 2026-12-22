@@ -404,3 +404,13 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O PR integrou cinco arquivos, com 251 adições e nenhuma exclusão: conteúdo P1-12, registro da aprovação, atualização de status, histórico de decisões e índice de Marketing.
 - Em seguida, o responsável respondeu “AS”, aprovando editorialmente o conteúdo P1-12 e determinando o avanço para a próxima pauta.
 - A aprovação editorial e a integração no repositório não equivalem à autorização de publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
+
+
+## Aprovação da pauta e preparação da minuta P1-13 — 2026-12-22
+- O responsável respondeu “AS” à proposta **P1-13 — Como agir diante de violência, ameaça ou violação de direitos durante o acolhimento: caminhos de proteção e canais competentes**, autorizando o desenvolvimento da minuta editorial.
+- Escopo aprovado: reconhecer situações de proteção imediata; agir diante de ameaça, violência ou possível impedimento indevido de saída; registrar fatos e preservar informações com segurança; diferenciar pedido de socorro, denúncia e reclamação administrativa; identificar canais públicos competentes; buscar ajuda sem aumentar riscos.
+- A pauta complementa P1-05 (direitos da pessoa acolhida) e P1-12 (privacidade e proteção de dados), avançando da explicação de direitos e proteção de informações para caminhos práticos de proteção e encaminhamento.
+- Pesquisa inicial em fontes oficiais: Ministério dos Direitos Humanos e da Cidadania (Disque 100), Ministério da Saúde (SAMU 192), Polícia Militar de SP (190), Defensoria Pública de SP, Ministério Público de SP, SIVISA/SP e Procon-SP.
+- Criados a minuta `04-MARKETING/CONTEUDO-P1-13-PROTECAO-DIREITOS-VIOLENCIA-ACOLHIMENTO-V1.md`, o registro `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-13.md` e a atualização `00-GESTAO/ATUALIZACAO-STATUS-P1-13-2026-12-22.md`.
+- Salvaguardas: 190 para emergência policial/crime em andamento; 192 para urgência médica; Disque 100 para denúncias de violações de direitos humanos. Não orientar confronto ou coleta perigosa de provas. Não atribuir à central poder fiscalizatório, policial, emergencial ou jurídico.
+- “AS” aprovou a pauta e autorizou a minuta, não o texto final, parecer jurídico, validação institucional ou publicação. Revisões jurídica, técnica, editorial e institucional e autorização específica de publicação permanecem pendentes. Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
