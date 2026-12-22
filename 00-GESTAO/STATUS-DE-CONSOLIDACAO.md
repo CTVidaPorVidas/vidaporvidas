@@ -375,3 +375,11 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Conteúdo: apoio sem julgamento, limites possíveis, comunicação, autocuidado dos familiares, participação respeitosa e caminhos de ajuda. Complementa P1-06 sem repetir o foco da reinserção social.
 - Fontes: Ministério da Saúde, PUCRS e SAMHSA TIP 39.
 - Estado: submetido a revisão por PR; não publicado. Revisão técnica de saúde mental, revisão editorial e validação institucional pendentes. Publicação exige autorização específica.
+
+
+## Atualização — conteúdo P1-08 preparado (2026-12-22)
+- A pauta P1-08 foi aprovada pelo responsável com “AS”: **Como escolher uma instituição de acolhimento com segurança: o que perguntar antes de decidir**.
+- Criada a minuta `04-MARKETING/CONTEUDO-P1-08-ESCOLHER-INSTITUICAO-ACOLHIMENTO-SEGURANCA-V1.md` e o registro do chat/decisão em `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-08.md`.
+- Pesquisa baseada em fontes oficiais: Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos e fiscalização); SIVISA/SP; Guia de Direitos e Deveres MDS/UFF (2026).
+- O material contém checklist verificável, perguntas frequentes, distinção entre modalidades, orientações sobre documentos, voluntariedade, contrato, equipe, emergência e sinais de alerta.
+- Estado: minuta submetida a revisão por PR. Não publicada. Revisão técnica, jurídica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
