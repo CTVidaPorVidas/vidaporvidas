@@ -309,3 +309,11 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A abordagem foi fundamentada em páginas e materiais oficiais do Ministério da Saúde sobre RAPS, CAPS, acesso à saúde mental no SUS e Linha de Cuidado para transtornos por uso de álcool.
 - A pauta complementa o P1-01 (onde buscar ajuda pelo SUS) e não duplica o P0-02 (familiar diante da recusa de ajuda).
 - Estado: minuta não publicada; depende de revisão técnica de saúde mental, revisão editorial e aprovação institucional. Não autoriza campanha, contato externo, contratação, coleta de dados ou piloto.
+
+
+## Atualização — conteúdo P1-03 sobre conversa sem julgamento (2026-12-22)
+- Após o merge do PR #42, foi preparada na branch `marketing/conteudo-p1-03-conversa-sem-julgamento-v1` a minuta `04-MARKETING/CONTEUDO-P1-03-COMO-CONVERSAR-SOBRE-USO-DE-ALCOOL-E-OUTRAS-DROGAS-V1.md`.
+- A pauta aborda comunicação respeitosa com pessoa próxima que enfrenta problemas relacionados ao uso de álcool ou outras drogas: escolha de momento seguro, linguagem sem rótulos, perguntas abertas, escuta, oferta de apoio sem impor decisões e limites de segurança.
+- A referência principal é a Linha de Cuidado do Ministério da Saúde para transtornos por uso de álcool; foram consultados materiais complementares da UFMG e SAMHSA.
+- O conteúdo distingue conversa familiar de intervenção clínica e não promete que o diálogo resulte em mudança ou adesão ao tratamento.
+- Estado: minuta não publicada, sujeita a revisão técnica de saúde mental, revisão editorial e aprovação institucional. Nenhuma campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.

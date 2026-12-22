@@ -69,3 +69,10 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - O conteúdo aborda busca de apoio pela própria família, UBS, CAPS/CAPS AD, limites do papel familiar e acesso à urgência; não repete o foco do P0-02 (recusa de ajuda) nem apresenta a Vida por Vidas como serviço de saúde.
 - Fontes principais: Ministério da Saúde (RAPS, CAPS, acesso ao SUS e Linha de Cuidado para transtornos por uso de álcool).
 - Estado: minuta sujeita a revisão técnica de saúde mental, revisão editorial e aprovação institucional. Não publicada; não autoriza campanha, contato externo ou captação.
+
+
+## Conteúdo P1-03 — conversa sem julgamento (2026-12-22)
+- Criada a minuta `CONTEUDO-P1-03-COMO-CONVERSAR-SOBRE-USO-DE-ALCOOL-E-OUTRAS-DROGAS-V1.md`, com orientações gerais para iniciar conversas respeitosas, escolher momento seguro, falar sobre fatos e preocupações, escutar e oferecer apoio sem impor decisões.
+- Inclui limites de segurança, situações em que a conversa deve ceder lugar à procura por atendimento e caminhos para a própria família buscar orientação.
+- Referências: Ministério da Saúde (Linha de Cuidado para transtornos por uso de álcool, RAPS e CAPS), UFMG e SAMHSA como fonte complementar.
+- Estado: minuta não publicada, sujeita a revisão técnica de saúde mental e revisão editorial. Não autoriza campanha, contato externo ou captação.
