@@ -77,3 +77,9 @@ A versão Markdown de referência está em 01-ESTRATEGIA/CURRICULO-PROPOSTA-THAL
 A oferta da rede deve ser estruturada por serviços e necessidades dos públicos, não por uma lista fixa de profissionais. Thales Wallison e Rodrigo Tumas também atuam como terapeutas; Coutinho já havia sido identificado como terapeuta. Esses nomes não representam necessariamente toda a rede: o responsável informa que a relação completa está distribuída em grupos de WhatsApp e contatos e ainda precisa ser consolidada. Não inventar integrantes, especialidades, credenciais, disponibilidade ou serviços. Apresentar profissionais somente após validação individual e compatibilidade com o serviço procurado.
 
 - [Revisão editorial e regulatória do pacote P0 — v1](04-MARKETING/REVISAO-EDITORIAL-REGULATORIA-PACOTE-P0-V1.md)
+
+- [Conteúdo P0-01 — Como escolher uma instituição — v1.1](04-MARKETING/CONTEUDO-P0-01-COMO-ESCOLHER-INSTITUICAO-V1.1.md)
+- [Conteúdo P0-02 — Como ajudar alguém que não aceita ajuda — v1.1](04-MARKETING/CONTEUDO-P0-02-FAMILIAR-NAO-ACEITA-AJUDA-V1.1.md)
+- [Conteúdo P0-03 — Comunidade Terapêutica e clínica médica — v1.1](04-MARKETING/CONTEUDO-P0-03-COMUNIDADE-TERAPEUTICA-E-CLINICA-MEDICA-V1.1.md)
+- [Conteúdo P0-04 — O que é a Vida por Vidas — v1.1](04-MARKETING/CONTEUDO-P0-04-O-QUE-E-VIDA-POR-VIDAS-V1.1.md)
+- [Plano editorial P0 — v1.1](04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.1.md)

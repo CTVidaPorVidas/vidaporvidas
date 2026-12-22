@@ -285,3 +285,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - A leitura integral do PDF oficial da Portaria no DOU permanece pendente, pois o link oficial exigiu autenticação nesta consulta. A notícia do MDS foi usada apenas para os fatos gerais que ela declara.
 - Próximo passo: aplicar a matriz de revisão às quatro minutas e preparar versão 1.1, mantendo revisão técnica/jurídica, validação institucional e autorização específica antes de publicação.
 - Limites: nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
+
+## Aprovação da revisão regulatória e preparação das minutas P0 v1.1 — 2026-12-22
+- O responsável respondeu “AS” ao PR #39. Consulta ao GitHub confirmou o merge na `main`, commit `c67b95fb4a2b05ded813a543fa20618a7ebf6c2d`.
+- Em continuidade, foram aplicados os critérios da revisão aos quatro conteúdos-base, criando versões v1.1 separadas. As versões v1.0 foram preservadas para rastreabilidade histórica.
+- A revisão considerou Lei nº 11.343/2006, art. 26-A; Nota Técnica nº 14/2025 e conceitos da Anvisa; notícia oficial do MDS sobre a Portaria nº 1.233/2026; e páginas do Ministério da Saúde sobre CAPS e SAMU.
+- A Portaria MDS nº 1.233/2026 foi descrita segundo o escopo informado pelo MDS: Comunidades Terapêuticas Acolhedoras contratadas pelo Ministério, com prazo de 180 dias divulgado para entidades com contratos vigentes. Não generalizar automaticamente o regulamento contratual a todas as instituições.
+- A íntegra do ato no DOU não foi conferida nesta etapa; a validação integral permanece pendente antes de análise normativa detalhada.
+- Criado plano editorial v1.1 e atualizados índices, status e histórico na branch `marketing/pacote-editorial-p0-v1-1`, a ser submetida como PR #40.
+- As novas minutas permanecem sujeitas a revisão técnica, jurídica e institucional e aprovação específica antes de publicação. Nenhuma publicação, campanha, contato externo, contratação, coleta de dados ou piloto foi autorizado.
