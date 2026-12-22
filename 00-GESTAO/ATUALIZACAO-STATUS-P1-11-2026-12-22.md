@@ -31,4 +31,4 @@ A minuta não oferece parecer jurídico, não define percentual universal de mul
 
 ## Integração no repositório
 
-PR #51 aberto para revisão: https://github.com/CTVidaPorVidas/vidaporvidas/pull/51. O GitHub confirma o PR aberto, com cinco arquivos alterados, 243 adições, sem exclusões e estado `mergeable: true`. Ainda não foi integrado à `main`.
+PR #51 confirmado como `closed` e `merged` na `main`: https://github.com/CTVidaPorVidas/vidaporvidas/pull/51. Merge commit: `94db46fc3951f58f362d79fc31749a2a51f973d1`. Foram incorporados cinco arquivos, com 243 adições e nenhuma exclusão. A aprovação “AS” do responsável foi registrada; a integração não libera publicação.
