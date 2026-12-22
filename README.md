@@ -85,3 +85,4 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - [Plano editorial P0 — v1.1](04-MARKETING/PLANO-EDITORIAL-P0-QUATRO-CONTEUDOS-V1.1.md)
 
 - [Conteúdo P1-01 — Onde buscar ajuda pelo SUS para álcool e outras drogas](04-MARKETING/CONTEUDO-P1-01-ONDE-BUSCAR-AJUDA-SUS-ALCOOL-OUTRAS-DROGAS-V1.md)
+- [Conteúdo P1-02 — Como familiares podem buscar apoio](04-MARKETING/CONTEUDO-P1-02-COMO-FAMILIARES-PODEM-BUSCAR-APOIO-V1.md)
