@@ -131,3 +131,7 @@ O responsável confirmou Thales Wallison e Rodrigo Tumas como profissionais que 
 
 ## Atualização da capacidade profissional — 2026-12-20
 O responsável confirmou Thales Wallison e Rodrigo Tumas como profissionais que também atuam como terapeutas; Coutinho já havia sido identificado nessa condição. Considerar os três nomes na etapa inicial de cadastro, sem presumir especialidades, credenciais, escopo ou disponibilidade. Validar individualmente antes de incluir qualquer profissional em catálogo, proposta ou campanha. A rede permanece aberta a outros terapeutas, psicanalistas e psicopedagogos.
+
+
+## Atualização de formalização — 2026-12-30
+A prioridade de trabalho foi atualizada para formalizar a relação entre Thales e Rodrigo. Consultar FORMALIZACAO-PARCERIA-THALES-RODRIGO-V1.md. O modelo operacional da central independente e a separação entre a receita de encaminhamento e os serviços profissionais permanecem vigentes como desenho estratégico; titularidade, participação, poderes, alçadas, remuneração e instrumentos contratuais continuam sujeitos à conferência e validação. Esta atualização não altera contratos nem constitui decisão societária.
