@@ -383,3 +383,20 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Pesquisa baseada em fontes oficiais: Lei nº 11.343/2006, art. 26-A; Anvisa (Nota Técnica nº 14/2025, conceitos e fiscalização); SIVISA/SP; Guia de Direitos e Deveres MDS/UFF (2026).
 - O material contém checklist verificável, perguntas frequentes, distinção entre modalidades, orientações sobre documentos, voluntariedade, contrato, equipe, emergência e sinais de alerta.
 - Estado: minuta submetida a revisão por PR. Não publicada. Revisão técnica, jurídica, editorial e validação institucional pendentes. Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
+
+
+## Atualização de prioridade e execução — 2026-12-30
+**Nova prioridade aprovada:** formalização do negócio e dos papéis de Thales e Rodrigo, seguida do desenvolvimento editorial de P1-14. Esta atualização substitui, para a sequência de trabalho atual, as instruções históricas que mantinham a formalização para fase posterior; não apaga o histórico nem transforma pendências em acordos.
+
+- [x] Registrar a aprovação contextual “ASAS” para as duas frentes e sua ordem.
+- [x] Criar 01-ESTRATEGIA/FORMALIZACAO-PARCERIA-THALES-RODRIGO-V1.md, com fatos relatados, alternativas de relação, matriz de responsabilidades, decisões pendentes, documentos necessários e pesquisa normativa inicial.
+- [x] Registrar o chat em 00-GESTAO/REGISTRO-CHAT-2026-12-30-APROVACAO-ASAS-FORMALIZACAO-E-P1-14.md.
+- [ ] Conferir contrato social, CNPJ, quadro societário, poderes e documentos atuais da Vida por Vidas.
+- [ ] Thales e Rodrigo validarem os fatos relatados e escolherem o modelo de relação (sociedade, prestação de serviços ou híbrido).
+- [ ] Definir e aprovar responsabilidades, alçadas, ativos, despesas, remuneração e regras de indicação.
+- [ ] Submeter a estrutura escolhida à revisão jurídica e contábil antes de assinar ou registrar instrumentos.
+- [ ] Após a primeira rodada de formalização, desenvolver P1-14. A pauta está aprovada; o texto editorial ainda não foi iniciado.
+
+**P1-13:** PR #53 permanece aberto e não mesclado (MS pendente). A aprovação editorial “AS” não é autorização para merge ou publicação.
+
+**Relevância:** esta etapa estabelece clareza sobre governança, execução, finanças, ativos e relações comerciais antes de ampliar a operação.
