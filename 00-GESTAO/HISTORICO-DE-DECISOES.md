@@ -404,3 +404,12 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - O PR integrou cinco arquivos, com 251 adições e nenhuma exclusão: conteúdo P1-12, registro da aprovação, atualização de status, histórico de decisões e índice de Marketing.
 - Em seguida, o responsável respondeu “AS”, aprovando editorialmente o conteúdo P1-12 e determinando o avanço para a próxima pauta.
 - A aprovação editorial e a integração no repositório não equivalem à autorização de publicação. Permanecem pendentes revisão jurídica, técnica, editorial e institucional, além de autorização específica para publicação.
+
+
+## Atualização de prioridade — aprovação “ASAS” (2026-12-30)
+- O responsável respondeu “ASAS” após a apresentação de duas frentes. A resposta foi interpretada, conforme a convenção “AS” = aprovado, como aprovação de ambas na seguinte ordem: (1) formalização do negócio e dos papéis de Thales e Rodrigo; (2) desenvolvimento editorial da pauta P1-14 — Plano de Atendimento Singular (PAS).
+- Esta decisão atualiza a prioridade anterior que reservava a formalização para uma fase posterior. A atualização muda a sequência de trabalho, mas não altera automaticamente a titularidade, a participação societária, os poderes, as remunerações ou os contratos existentes.
+- Criados o documento de trabalho 01-ESTRATEGIA/FORMALIZACAO-PARCERIA-THALES-RODRIGO-V1.md e o registro de chat 00-GESTAO/REGISTRO-CHAT-2026-12-30-APROVACAO-ASAS-FORMALIZACAO-E-P1-14.md.
+- A minuta separa governança da central, funções operacionais, área financeira, prestação de serviços de Thales, indicações comerciais e contratos com unidades. Não define percentuais nem constitui contrato ou parecer jurídico.
+- Pesquisa normativa inicial: Código Civil (sociedade, prestação de serviços e agência), CLT (elementos da relação de emprego) e LGPD (tratamento de dados). Fontes oficiais estão listadas na minuta.
+- P1-14 permanece aprovada como pauta e será desenvolvida após a primeira rodada de formalização. P1-13 continua no PR #53 aberto e não mesclado; aprovação editorial não equivale a merge ou autorização de publicação.
