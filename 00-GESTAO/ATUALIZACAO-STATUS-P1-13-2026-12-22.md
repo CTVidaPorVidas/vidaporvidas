@@ -36,3 +36,9 @@ Fontes oficiais consultadas: Ministério dos Direitos Humanos e da Cidadania (Di
 - Revisão editorial final e aprovação específica de publicação.
 
 **Nenhuma publicação, campanha, anúncio, captação ou contato externo foi autorizado.**
+
+
+## Atualização — aprovação editorial posterior (2026-12-30)
+- O responsável respondeu “AS” após avaliar a minuta P1-13, aprovando editorialmente o conteúdo e orientando avançar para a próxima pauta.
+- **PR #53 continua aberto e não integrado à `main`**. A aprovação editorial não foi tratada como merge. A integração deverá ser registrada somente após confirmação real do GitHub.
+- A aprovação editorial não libera publicação. Revisão jurídica especializada, validação técnica e institucional e autorização específica de publicação permanecem pendentes.
