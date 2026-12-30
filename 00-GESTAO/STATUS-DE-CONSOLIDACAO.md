@@ -392,3 +392,9 @@ Registrar responsável, data, evidência e status. A ausência de evidência man
 - Fontes oficiais consultadas: MDHC (Disque 100), Ministério da Saúde (SAMU 192), Polícia Militar de SP (190), Defensoria Pública de SP, MPSP, SIVISA/SP e Procon-SP.
 - Salvaguardas: não esperar resposta administrativa em emergência; não orientar confronto ou coleta perigosa de provas; não confundir as modalidades institucionais; a Vida por Vidas não fiscaliza, investiga, presta emergência ou representa juridicamente pessoas.
 - Estado: minuta v1.0 em branch para revisão; não publicada. Revisão jurídica, técnica, editorial e institucional e autorização específica de publicação pendentes.
+
+
+## Aprovação editorial P1-13 — 2026-12-30
+- O responsável confirmou “AS” para o conteúdo P1-13, aprovando editorialmente a minuta e autorizando o avanço à pauta seguinte.
+- PR #53: permanece aberto, não integrado à `main`. A aprovação editorial não foi registrada como merge; aguarda-se integração técnica separada.
+- O conteúdo continua não publicado. Revisão jurídica especializada, validação técnica e institucional e autorização específica de publicação permanecem pendentes.
