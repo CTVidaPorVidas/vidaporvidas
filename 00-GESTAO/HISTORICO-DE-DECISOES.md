@@ -414,3 +414,9 @@ A central deve ser descrita como independente, mas não se deve afirmar que essa
 - Criados a minuta `04-MARKETING/CONTEUDO-P1-13-PROTECAO-DIREITOS-VIOLENCIA-ACOLHIMENTO-V1.md`, o registro `00-GESTAO/REGISTRO-CHAT-2026-12-22-APROVACAO-PAUTA-P1-13.md` e a atualização `00-GESTAO/ATUALIZACAO-STATUS-P1-13-2026-12-22.md`.
 - Salvaguardas: 190 para emergência policial/crime em andamento; 192 para urgência médica; Disque 100 para denúncias de violações de direitos humanos. Não orientar confronto ou coleta perigosa de provas. Não atribuir à central poder fiscalizatório, policial, emergencial ou jurídico.
 - “AS” aprovou a pauta e autorizou a minuta, não o texto final, parecer jurídico, validação institucional ou publicação. Revisões jurídica, técnica, editorial e institucional e autorização específica de publicação permanecem pendentes. Nenhuma campanha, anúncio, captação ou contato externo foi autorizado.
+
+
+## Aprovação editorial P1-13 e avanço de pauta — 2026-12-30
+- O responsável respondeu “AS” à minuta P1-13 — **Como agir diante de violência, ameaça ou violação de direitos durante o acolhimento**, aprovando editorialmente o conteúdo e orientando seguir para a próxima pauta.
+- A aprovação foi registrada como decisão editorial, sem confundi-la com integração técnica: o PR #53 permanece aberto e ainda não foi integrado à `main`. A sigla “AS” significa aprovado; “MS” será usada somente após confirmação de merge.
+- A aprovação não equivale a autorização de publicação, campanha, anúncio, captação ou contato externo. Permanecem pendentes revisão jurídica especializada, validação técnica e institucional e autorização específica de publicação.
