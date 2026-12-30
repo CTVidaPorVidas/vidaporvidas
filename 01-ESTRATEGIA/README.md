@@ -1,3 +1,5 @@
+> **Prioridade atual (2026-12-30):** formalizar documentalmente a relação entre Thales e Rodrigo, distinguindo governança da central, responsabilidades, serviços profissionais e indicações comerciais. A etapa está em desenvolvimento e não presume sociedade, percentuais, remuneração ou poderes. Depois desta primeira rodada, avançar para a pauta editorial P1-14 já aprovada. A pesquisa de mercado continua como referência estratégica e não foi descartada.
+
 > **Prioridade atual:** pesquisa de mercado e análise estratégica antes de qualquer cadastro de profissionais, formalização societária ou levantamento/negociação de parcerias. Documento em andamento: [Pesquisa de mercado e análise estratégica](PESQUISA-MERCADO-ANALISE-ESTRATEGICA.md). O plano empresarial permanece como documento central: [Plano de negócio e apresentação institucional](PLANO-DE-NEGOCIO-APRESENTACAO.md).
 
 # Estratégia e modelo de negócio
