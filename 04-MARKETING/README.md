@@ -162,3 +162,6 @@ A oferta da rede deve ser estruturada por serviços e necessidades dos públicos
 - Fontes oficiais consultadas: Ministério dos Direitos Humanos e da Cidadania (Disque 100), Ministério da Saúde (SAMU 192), Polícia Militar de SP (190), Defensoria Pública de SP, Ministério Público de SP, SIVISA/SP e Procon-SP.
 - Salvaguardas: emergência policial 190; urgência médica 192; Disque 100 para denúncias de violações de direitos humanos; não aguardar protocolo administrativo em risco imediato; não orientar confronto nem coleta perigosa de provas; não atribuir à Vida por Vidas função fiscalizatória, policial, emergencial ou jurídica.
 - Estado: minuta v1.0 em branch para revisão. Não publicada. Revisão jurídica, técnica, editorial e institucional pendentes; publicação depende de autorização específica.
+
+
+- **Aprovação editorial P1-13:** após avaliação da minuta no PR #53, o responsável respondeu “AS”, aprovando editorialmente o conteúdo e determinando o avanço para a próxima pauta. O PR #53 permanece aberto e não integrado à `main`; “AS” não equivale a “MS”. A aprovação editorial não autoriza publicação. Revisões jurídica, técnica e institucional e autorização específica de publicação permanecem pendentes.
